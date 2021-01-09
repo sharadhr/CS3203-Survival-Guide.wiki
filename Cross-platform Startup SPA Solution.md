@@ -28,7 +28,7 @@ Please note that there is **no difference in grading** when choosing one of the 
 
 The files provided contain the AutoTester libraries needed and used for final testing in CS3203. Please make sure that you read the documentation about the AutoTester to be able to integrate your code with the AutoTester.
 
-Download [CP_StartupSPASolution.zip](https://github.com/AnuKritiW/CS3203-wiki/tree/master/CP_StartupSPASolution) and unzip it to your local directory. The archive contains:
+Download [CP_StartupSPASolution.zip](tree/master/CP_StartupSPASolution) and unzip it to your local directory. The archive contains:
 * This documentation about 
     * how to install cmake and other tools needed for the project
     * StartupSPASolution for Visual Studio 2019
@@ -61,7 +61,7 @@ Depending on which tools you choose to use for your development, you will need t
 If you plan to use the simple GUI we provide to help you system-test your SPA as early as possible in an user-friendly way, you should install QT **before** coming to the Tools lab. Note that the usage of the use of the GUI is not mandatory for your final SPA testing. You can modify these GUI according to your need. Well-designed and highly functional GUIs might receive bonus marks. 
 
 * Download QT 5.11.1 from one of the [mirrors](https://download.qt.io/archive/qt/5.11/5.11.1/) or (for Windows only) from the following [Google drive folder](https://drive.google.com/drive/folders/1FOkwrlMv4fiSx2Z_CbJFnfgmlVJS3wpT?usp=sharing) which may be faster to download.
-* If you are using QT under Windows (with Cmake), you may want to check Section 1.2 in the [documentation for Windows Startup SPA Solution](https://github.com/AnuKritiW/CS3203-wiki/wiki/Windows-Startup-SPA-Solution).
+* If you are using QT under Windows (with Cmake), you may want to check Section 1.2 in the [documentation for Windows Startup SPA Solution](wiki/Windows-Startup-SPA-Solution).
 * Depending on which platform you are on, and the default location you installed QT to, cmake might not be able to find QT by itself. Then you need to change specify qt location at src/autotester_gui/CMakeLists.txt and changing CMAKE_PREFIX_PATH.
 
 **Downloading the packages and installing might take more than one hour!**
