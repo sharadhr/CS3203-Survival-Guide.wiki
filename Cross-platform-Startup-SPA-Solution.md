@@ -58,10 +58,10 @@ Depending on which tools you choose to use for your development, you will need t
 
 ## 1.2. Installing QT Framework 
 
-If you plan to use the simple GUI we provide to help you system-test your SPA as early as possible in an user-friendly way, you should install QT **before** coming to the Tools lab. Note that the usage of the use of the GUI is not mandatory for your final SPA testing. You can modify these GUI according to your need. Well-designed and highly functional GUIs might receive bonus marks. 
+If you plan to use the simple GUI we provide to help you system-test your SPA as early as possible in an user-friendly way, you should install QT **before** coming to the Tools lab. Note that the usage of the use of the GUI is **not mandatory** for your final SPA testing. You can modify these GUI according to your need.
 
-* Download QT 5.11.1 from one of the [mirrors](https://download.qt.io/archive/qt/5.11/5.11.1/) or (for Windows only) from the following [Google drive folder](https://drive.google.com/drive/folders/1FOkwrlMv4fiSx2Z_CbJFnfgmlVJS3wpT?usp=sharing) which may be faster to download.
-* If you are using QT under Windows (with Cmake), you may want to check Section 1.2 in the [documentation for Windows Startup SPA Solution](wiki/Windows-Startup-SPA-Solution).
+* Download QT 5.14.2 from one of the [mirrors](https://download.qt.io/archive/qt/5.14/5.14.2/)
+* If you are using QT under Windows (with Cmake), you may want to check Section 1.2 in the [documentation for Windows Startup SPA Solution](Windows-Startup-SPA-Solution).
 * Depending on which platform you are on, and the default location you installed QT to, cmake might not be able to find QT by itself. Then you need to change specify qt location at src/autotester_gui/CMakeLists.txt and changing CMAKE_PREFIX_PATH.
 
 **Downloading the packages and installing might take more than one hour!**
