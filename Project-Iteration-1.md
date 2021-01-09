@@ -5,14 +5,14 @@
     * 2.2 [PKB contents](#22-pkb-contents)
     * 2.3 [PQL queries and Query Processor for the prototype](#23-pql-queries-and-query-processor-for-the-prototype)
 * 3\. [Discover and document abstract APIs for design abstractions](#3-discover-and-document-abstract-apis-for-design-abstractions)
-    * 3.1 [Parser ProcTable, ParserVarTable](#31-parser-proctable-parservartable)
-    * 3.2 [ParserAST](#32-parser-ast)
-    * 3.3 [ParserFollows, ParserParent](#33-parser-follows-parser-parent)
-    * 3.4 [Query ProcessorAST, Query ProcessorVarTable](#34-query-processorast-query-processorvartable)
-    * 3.5 [Query ProcessorFollows](#35-query-processorfollows)
-    * 3.6 [Query ProcessorParent](#36-query-processorparent)
-    * 3.7 [ParserModifies for assignment statements](#37-parsermodifies-for-assignment-statements)
-    * 3.8 [Query ProcessorModifies for assignment statements](#38-query-processormodifies-for-assignment-statements)
+    * 3.1 [Parser → ProcTable, Parser → VarTable](#31-parser-→-proctable-parser-→-vartable)
+    * 3.2 [Parser → AST](#32-parser-→-ast)
+    * 3.3 [Parser → Follows, Parser → Parent](#33-parser-→-follows-parser-→-parent)
+    * 3.4 [Query Processor → AST, Query Processor → VarTable](#34-query-processor-→-ast-query-processor-→-vartable)
+    * 3.5 [Query Processor → Follows](#35-query-processor-→-follows)
+    * 3.6 [Query Processor → Parent](#36-query-processor-→-parent)
+    * 3.7 [Parser → Modifies for assignment statements](#37-parser-→-modifies-for-assignment-statements)
+    * 3.8 [Query Processor → Modifies for assignment statements](#38-query-processor-→-modifies-for-assignment-statements)
 * 4\. [Suggested iteration phases](#4-suggested-iteration-phases)
 * 5\. [Testing your prototype](#5-testing-your-prototype)
 * 6\. [Bonus points](#6-bonus-points)
@@ -23,8 +23,8 @@
 * 8\. [Report](#8-report)
 * 9\. [Rough marking scheme](#9-rough-marking-scheme)
     * 9.1 [AutoTester Evaluation](#91-autotester-evaluation)
-    * 9.2 [Report](#92-report)
-    * 9.3 [Additional Notes](#93-additional-notes)
+    <!-- * 9.2 [Report](#92-report) -->
+    * 9.2 [Additional Notes](#92-additional-notes)
 * [Appendix A: Project Report Format](#appendix-a-project-report-format)
     * 1\. [Scope of the prototype implementation](#1-scope-of-the-prototype-implementation)
     * 2\. [Development plan](#2-development-plan)
@@ -54,9 +54,9 @@
 
 **Submission**:
 
-1. **Code**: Create one folder, named **Code<XX>**, where <XX> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with Autotester) that we will build, run and test.
-2. **Test Cases**: Create one folder, named "Tests<XX>", where <XX> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
-3. Place the report and the two folders in another folder named **Team<XX>**, and archive it in a file named **Team<XX>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1**.
+1. **Code**: Create one folder, named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with Autotester) that we will build, run and test.
+2. **Test Cases**: Create one folder, named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
+3. Place the report and the two folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1**.
 4. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
 5. Each team should submit only **one** copy of the code. For multiple submissions received from the same team, we will mark the most recent one.
 6. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
@@ -70,8 +70,8 @@
 
 **Submission**:
 
-1. **Report**: Create a PDF file, named **Team<XX>.pdf**, where <XX> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).) The PDF file should include **the team number**, as well as **the full names, email addresses and phone numbers of the team members**. (We may need to contact you during testing).
-2. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 Report Draft**
+1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).) The PDF file should include **the team number**, as well as **the full names, email addresses and phone numbers of the team members**. (We may need to contact you during testing).
+2. Submit the archive to **LumiNUS -\> CS3203 -\> Files -\> Student Submission -\> Iteration 1 Report Draft**
 5. Detailed guidelines for LumiNUS submission are given in [**Appendix B**]
 6. Each team should submit only **one** copy of the report.
 
@@ -303,7 +303,7 @@ assign a; statement s; variable v;
 * **Select** v **such that** Modifies (1, v)
 * **Select** a **such that** Modifies (a, “x”)
 
-## 3.1 Parser ProcTable, ParserVarTable
+## 3.1 Parser → ProcTable, Parser → VarTable
 
 Write a sequence of steps describing how Parser works with ProcTable and VarTable.
 
@@ -312,13 +312,13 @@ For example:
 1. Insert “main” to ProcTable, return index
 2. Insert “x” to the VarTable, return index
 
-## 3.2 ParserAST
+## 3.2 Parser → AST
 
 Write a sequence of steps describing how Parser builds an AST when parsing procedure Main.
 
 Hint: Continue with the example discussed in the lecture.
 
-## 3.3 ParserFollows, ParserParent
+## 3.3 Parser → Follows, Parser → Parent
 
 Describe how Parser works with Follows and Parent.
 
@@ -326,7 +326,7 @@ For example:
 
 Parser must set Follows (1, 2)
 
-## 3.4 Query ProcessorAST, Query ProcessorVarTable
+## 3.4 Query Processor → AST, Query Processor → VarTable
 
 Describe how Query Processor works with AST and VarTable when evaluating query Q1.
 
@@ -339,19 +339,19 @@ For example, you could start off as follows:
 3. isMatch (p, “assign”) – no
 etc.
 
-## 3.5 Query ProcessorFollows
+## 3.5 Query Processor → Follows
 
 Describe how Query Processor works with Follows when evaluating Q2, Q3, Q4 and Q5.
 
-## 3.6 Query ProcessorParent
+## 3.6 Query Processor → Parent
 
 Describe how Query Processor works with Parent when evaluating Q6, Q7, Q8 and Q9.
 
-## 3.7 ParserModifies for assignment statements
+## 3.7 Parser → Modifies for assignment statements
 
 Describe how Parser works with Modifies when parsing statements 1 and 4.
 
-## 3.8 Query ProcessorModifies for assignment statements
+## 3.8 Query Processor → Modifies for assignment statements
 
 Describe how Query Processor works with Modifies when evaluating Q10 and Q11.
 
@@ -437,16 +437,16 @@ All submissions are evaluated by AutoTester with a short (< 100 lines) but compl
 
 The failed test cases will be analyzed to identify the number of unique errors and determine the severity of the errors. For example, if a system outputs an extra punctuation in the output, which causes multiple test cases to fail, it is still counted as one minor error since it is just an output (but not logical) issue. In contrast, if a system goes into an infinite loop for a particular type of queries due to a logical issue, it is counted as one major error.
 
-## 9.2 Report
+<!-- ## 9.2 Report
 
 The reports are marked based on the following criteria:
 
 * Overall quality - Make your report clear and readable.
 * Content - Cover all important issues as outlined in [Appendix A](#appendix-a-project-report-format). Include any other content information you consider useful for understanding your prototype. Make it as concise as possible but complete. Use good examples to illustrate your design.
 * Level of details - Provide enough (but not too much) details. A description which is too abstract is not informative, whereas one with too much detail makes it difficult to see the main points.
-* PKB API documentation - Show concise yet complete set of PKB APIs and document them properly.
+* PKB API documentation - Show concise yet complete set of PKB APIs and document them properly. -->
 
-## 9.3 Additional Notes
+## 9.2 Additional Notes
 
 * The marking process is not mark-for-mark but ranking-based. In other words, having 1 unique minor error from AutoTester Evaluation or 1 piece of information missing from the report does not directly cause a certain number of marks to be deducted. Instead, the issues identified will be used to rank the submissions and the marks will be derived from the ranking. The teaching team will make sure that all submissions are evaluated in a consistent and fair manner.
 * Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss about such matters.
@@ -563,7 +563,7 @@ For your convenience (optional, not mandatory), we have provided a python script
 
 **How to submit:**
 
-Create a folder called **Team<XX>** with your code, documentation and supplementary information. Archive this folder in an archive called **Team<XX>.zip**, where <XX> is your team's number.
+Create a folder called **Team\<XX\>** with your code, documentation and supplementary information. Archive this folder in an archive called **Team\<XX\>.zip**, where \<XX\> is your team's number.
 
 Submit the archive via LumiNUS:
 
@@ -571,16 +571,16 @@ Submit the archive via LumiNUS:
 
 **What to submit:**
 
-Please include the following inside the folder **Team<XX>**:
+Please include the following inside the folder **Team\<XX\>**:
 
-1. **Team<XX>.pdf**: Your team’s report, in PDF format.
-2. **Tests<XX>**: Folder containing at least THREE test cases, written in AutoTester format. Each test case should be a pair of files: SIMPLE program and its corresponding query file, as described below. You should be able to run Autotester using these files as argument, ie: exe Sample\_source.txt Sample\_queries.txt out.xml
+1. **Team\<XX\>.pdf**: Your team’s report, in PDF format.
+2. **Tests\<XX\>**: Folder containing at least THREE test cases, written in AutoTester format. Each test case should be a pair of files: SIMPLE program and its corresponding query file, as described below. You should be able to run Autotester using these files as argument, ie: exe Sample\_source.txt Sample\_queries.txt out.xml
 
-    &nbsp;&nbsp;&nbsp;  a. **<TEST-DESCRIPTION>\_queries.txt**: Queries file that is written in the AutoTester format, each queries.txt includes comprehensive testing for each type of query condition (at least 3 for Follows, at least 3 for Modifies, etc…) and 10 queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
+    &nbsp;&nbsp;&nbsp;  a. **\<TEST-DESCRIPTION\>\_queries.txt**: Queries file that is written in the AutoTester format, each queries.txt includes comprehensive testing for each type of query condition (at least 3 for Follows, at least 3 for Modifies, etc…) and 10 queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
 
-    &nbsp;&nbsp;&nbsp; b. **<TEST-DESCRIPTION>\_source.txt**: Source file for SIMPLE program, corresponding to the queries file.
+    &nbsp;&nbsp;&nbsp; b. **\<TEST-DESCRIPTION\>\_source.txt**: Source file for SIMPLE program, corresponding to the queries file.
     
-3. **Code<XX>: Visual Studio solution folder** containing (at least):
+3. **Code\<XX\>: Visual Studio solution folder** containing (at least):
 
     &nbsp;&nbsp;&nbsp; a. **source**: Folder containing the source code of SPA.
 
@@ -625,7 +625,7 @@ You may wish (optional, not mandatory) to run a python script to check if your s
 
 ![figure-5](images/fig5.png)
 
-* Copy **check-submission.py** to the folder containing **Team<XX>**.
+* Copy **check-submission.py** to the folder containing **Team\<XX\>**.
 
 ![figure-6](images/fig6.png)
 
