@@ -50,24 +50,34 @@
 
 # Submission Instructions
 
-<!-- TODO: change date -->
-*Deadline*: **Fri, 21 Feb, 2pm.**
+*Code & Test Cases Deadline*: **Mon, 22 Feb, 2pm**
 
 **Submission**:
 
-1. **Report**: Create a PDF file, named **Team<XX>.pdf**, where <XX> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).) The PDF file should include **the team number**, as well as **the full names, email addresses and phone numbers of the team members**. (We may need to contact you during testing).
 2. **Code**: Create one folder, named **Code<XX>**, where <XX> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with Autotester) that we will build, run and test.
 3. **Test Cases**: Create one folder, named "Tests<XX>", where <XX> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
 4. Place the report and the two folders in another folder named **Team<XX>**, and archive it in a file named **Team<XX>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1**.
 5. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
-6. Each team should submit only **one** copy of the report and code. For multiple submissions received from the same team, we will mark the most recent one.
+6. Each team should submit only **one** copy of the code. For multiple submissions received from the same team, we will mark the most recent one.
 7. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
 8. This iteration accounts for 20% of the final grade. See [**Section 9**](#9-rough-marking-scheme) for the rough marking scheme.
 
 **Late Submission Policy:**
-* Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 100)
 * Penalty for **code** submission within 24 hours after the deadline: 15 points (out of 100)
-* We will **not** accept your report and/or code after **2pm on 22 Feb**. <!-- TODO:change date -->
+* We will **not** accept your code after **Tue, 23 Feb, 2pm**.
+
+*Report Draft Deadline*: **Wed, 3 Mar, 2pm**
+
+**Submission**:
+
+1. **Report**: Create a PDF file, named **Team<XX>.pdf**, where <XX> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).) The PDF file should include **the team number**, as well as **the full names, email addresses and phone numbers of the team members**. (We may need to contact you during testing).
+2. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 Report Draft**
+5. Detailed guidelines for LumiNUS submission are given in [**Appendix B**]
+6. Each team should submit only **one** copy of the report.
+
+**Late Submission Policy:**
+* Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 100)
+* We will **not** accept your report after **Wed, 3 Mar, 2pm**.
 
 # 1.  General requirements for SPA prototype
 
@@ -264,14 +274,13 @@ To help you discover your APIs for PKB and Query Evaluator, you may start by ans
 
 Note: Feel free to shorten or abbreviate repetitive steps. For each interaction, continue description until you feel you are ready to switch to document a given API. Include as many steps in your answers as you think is enough for you to get useful feedback.
 
-<!-- TODO: brackets don't match? -->
 ```
     procedure main {
 01        read x;
 02        read y;
 03        while (y != 0) {
 04              x = x / y;
-05              read y; }}
+05              read y; }
 06        print x;
     }
 ```
