@@ -25,8 +25,6 @@ Please note that there is **no difference in grading** when choosing one of the 
 
 The files provided contain the AutoTester libraries needed and used for final testing in CS3203. Please make sure that you read the documentation about the AutoTester to be able to integrate your code with the AutoTester.
 
-<!-- TODO: change links with repository change -->
-
 Download [WIN_StartupSPASolution.zip](../tree/main/WIN_StartupSPASolution/WIN_StartupSPASolution.zip) and unzip it to your local directory. The archive contains:
 
 * This documentation about 
