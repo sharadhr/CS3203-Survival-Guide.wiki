@@ -44,11 +44,11 @@ As there are limits for GitHub Actions usage for organizations, and there is cur
 The following are sample workflows that you can use for Github Actions.
 
 <!-- Need to upload the files and correct the links -->
-[Workflow for building on Windows CMake solution](link)
+[Workflow for building on Windows CMake solution](../tree/main/github-actions-yml-files/build-cp-windows.yml)
 
-[Workflow for building on MacOS](link)
+[Workflow for building on MacOS](../tree/main/github-actions-yml-files/build-cp-mac.yml)
 
-[Workflow for building on Linux](link)
+[Workflow for building on Linux](../tree/main/github-actions-yml-files/build-cp-linux.yml)
 
 **Notes:**
 1. If you are using Windows Visual Studio Startup solution, please consider not using GitHub Actions, as building on local machine is trivial.
