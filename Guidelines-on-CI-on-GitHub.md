@@ -1,9 +1,9 @@
 * [Continuous Integration](#continuous-integration)
-* 1\. [Warning](#2-warning)
-* 2\. [GitHub Actions](#3-github-actions)
-    * 2.1. [GitHub Actions Usage Guidelines](#31-github-actions-usage-guidelines)
-    * 2.2. [Sample GitHub Actions Workflow](#32-sample-github-actions-workflow)
-* 3\. [Other CI Tools](#4-other-ci-tools)
+* 1\. [Warning](#1-warning)
+* 2\. [GitHub Actions](#2-github-actions)
+    * 2.1. [GitHub Actions Usage Guidelines](#21-github-actions-usage-guidelines)
+    * 2.2. [Sample GitHub Actions Workflow](#22-sample-github-actions-workflow)
+* 3\. [Other CI Tools](#3-other-ci-tools)
 
 # Continuous Integration
 
