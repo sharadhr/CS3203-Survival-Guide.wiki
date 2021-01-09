@@ -105,7 +105,7 @@ LETTER  : A-Z | a-z -- capital or small letter
 
 DIGIT   : 0-9
 
-NAME    : LETTER (LETTER | DIGIT)* -- procedure names and variables are strings of letters, and digits, starting with a letter
+NAME    : LETTER (LETTER | DIGIT)\* -- procedure names and variables are strings of letters, and digits, starting with a letter
 
 INTEGER : DIGIT+ -- constants are sequences of digits
 
@@ -115,7 +115,7 @@ INTEGER : DIGIT+ -- constants are sequences of digits
 
 program: procedure
 
-procedure: ‘procedure’ proc_name ‘{‘ stmtLst ‘}’
+procedure: ‘procedure’ proc\_name ‘{‘ stmtLst ‘}’
 
 stmtLst: stmt+
 
@@ -123,38 +123,38 @@ stmtLst: stmt+
 
 stmt: read | print | while | if | assign
 
-read: ‘read’ var_name;
+read: ‘read’ var\_name;
 
-print: ‘print’ var_name;
+print: ‘print’ var\_name;
 
-while: ‘while’ ‘(’ cond_expr ‘)’ ‘{‘ stmtLst ‘}’
+while: ‘while’ ‘(’ cond\_expr ‘)’ ‘{‘ stmtLst ‘}’
 
-if: ‘if’ ‘(’ cond_expr ‘)’ ‘then’ ‘{‘ stmtLst ‘}’ ‘else’ ‘{‘ stmtLst ‘}’
+if: ‘if’ ‘(’ cond\_expr ‘)’ ‘then’ ‘{‘ stmtLst ‘}’ ‘else’ ‘{‘ stmtLst ‘}’
 
-assign: var_name ‘=’ expr ‘;’
+assign: var\_name ‘=’ expr ‘;’
 
 <br/><br/> 
 
-cond_expr: rel_expr | ‘!’ ‘(’ cond_expr ‘)’ | ‘(’ cond_expr ‘)’ ‘&&’ ‘(’ cond_expr ‘)’ |
-‘(’ cond_expr ‘)’ ‘||’ ‘(’ cond_expr ‘)’
+cond\_expr: rel\_expr | ‘!’ ‘(’ cond\_expr ‘)’ | ‘(’ cond\_expr ‘)’ ‘&&’ ‘(’ cond\_expr ‘)’ |
+‘(’ cond\_expr ‘)’ ‘||’ ‘(’ cond\_expr ‘)’
 
-rel_expr: rel_factor ‘>’ rel_factor | rel_factor ‘>=’ rel_factor | rel_factor ‘<’ rel_factor | rel_factor ‘<=’   rel_factor | rel_factor ‘==’ rel_factor | rel_factor ‘!=’ rel_factor
+rel\_expr: rel\_factor ‘>’ rel\_factor | rel\_factor ‘>=’ rel\_factor | rel\_factor ‘<’ rel\_factor | rel\_factor ‘<=’   rel\_factor | rel\_factor ‘==’ rel\_factor | rel\_factor ‘!=’ rel\_factor
 
-rel_factor: var_name | const_value | expr
+rel\_factor: var\_name | const\_value | expr
 
 <br/><br/> 
 
 expr: expr ‘+’ term | expr ‘-’ term | term
 
-term: term ‘*’ factor | term ‘/’ factor | term ‘%’ factor | factor
+term: term ‘\*’ factor | term ‘/’ factor | term ‘%’ factor | factor
 
-factor: var_name | const_value | ‘(’ expr ‘)’
+factor: var\_name | const\_value | ‘(’ expr ‘)’
 
 <br/><br/> 
 
-var_name, proc_name: NAME
+var\_name, proc\_name: NAME
 
-const_value: INTEGER
+const\_value: INTEGER
 
 <br/><br/> 
 
@@ -170,25 +170,25 @@ Queries include optional **such that** and **pattern** clauses. Each of these cl
 
 assign a; while w;
 
-**Select** a **such that** Follows (w, a) **pattern** a ("x", _)
+**Select** a **such that** Follows (w, a) **pattern** a ("x", \_)
 
 **such that** clause can involve the following relationships:
 
-Follows, Follows*, Parent, Parent*                        
+Follows, Follows\*, Parent, Parent\*                        
 
 Modifies, and Uses (for statements)
 
 **pattern** clause can contain pattern specification for assignments of the form:  a (entRef, expression-spec), where:
 
-entRef: synonym | ‘_’ | ‘"’ IDENT ‘"’
+entRef: synonym | ‘\_’ | ‘"’ IDENT ‘"’
 
-expression-spec:   ‘_’ ‘"’ factor ‘"’ ‘_’ | ‘_’
+expression-spec:   ‘\_’ ‘"’ factor ‘"’ ‘\_’ | ‘\_’
 
-factor: var_name | const_value
+factor: var\_name | const\_value
 
-var_name: NAME
+var\_name: NAME
 
-const_value: INTEGER
+const\_value: INTEGER
 
 Query Evaluator should produce results for any query. In particular, in case a query refers to program line numbers or names of variables that do not exist in a SIMPLE source, Query Evaluator should return an empty result. You may also print informative error message for your own convenience.
 
@@ -202,9 +202,9 @@ LETTER: A-Z | a-z -- capital or small letter
 
 DIGIT: 0-9
 
-IDENT: LETTER (LETTER | DIGIT)*
+IDENT: LETTER (LETTER | DIGIT)\*
 
-NAME: LETTER (LETTER | DIGIT)*
+NAME: LETTER (LETTER | DIGIT)\*
 
 INTEGER: DIGIT+
 
@@ -212,17 +212,17 @@ INTEGER: DIGIT+
 
 synonym: IDENT
 
-stmtRef: synonym | ‘_’ | INTEGER
+stmtRef: synonym | ‘\_’ | INTEGER
 
-entRef: synonym | ‘_’ | ‘"’ IDENT ‘"’
+entRef: synonym | ‘\_’ | ‘"’ IDENT ‘"’
 
 <br/><br/>
 
 **Grammar rules:**
 
-select-cl: declaration* ‘**Select**’ synonym [ suchthat-cl ]   [ pattern-cl ]
+select-cl: declaration\* ‘**Select**’ synonym [ suchthat-cl ]   [ pattern-cl ]
 
-declaration: design-entity synonym (‘,’ synonym)* ‘;’
+declaration: design-entity synonym (‘,’ synonym)\* ‘;’
 
 design-entity: ‘stmt’ | ‘read’ | ‘print’ | ‘while’ | ‘if’ | ‘assign’ | ‘variable’ | ‘constant’ | ‘procedure’
 
@@ -240,11 +240,11 @@ UsesS: ‘Uses’ ‘(’ stmtRef ‘,’ entRef ‘)’
 
 Parent: ‘Parent’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-ParentT: ‘Parent*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
+ParentT: ‘Parent\*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
 Follows: ‘Follows’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-FollowsT: ‘Follows*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
+FollowsT: ‘Follows\*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
 <br/><br/>
 
@@ -252,15 +252,15 @@ pattern-cl: ‘**pattern**’ syn-assign ‘(‘entRef ’,’ expression-spec �
 
 // syn-assign must be declared as synonym of assignment (design entity ‘assign’).
 
-entRef: synonym | ‘_’ | ‘"’ IDENT ‘"’
+entRef: synonym | ‘\_’ | ‘"’ IDENT ‘"’
 
-expression-spec:    ‘_’ ‘"’ factor ‘"’ ‘_’ | ‘_’
+expression-spec:    ‘\_’ ‘"’ factor ‘"’ ‘\_’ | ‘\_’
 
-factor: var_name | const_value
+factor: var\_name | const\_value
 
-var_name: NAME
+var\_name: NAME
 
-const_value: INTEGER
+const\_value: INTEGER
 
 <br/><br/>
 
@@ -291,15 +291,15 @@ Base your answers on the following SIMPLE source and PQL queries.
 
 assign a; statement s; variable v;
 
-* **Select** a **pattern** a (“x”, _“y”_)
+* **Select** a **pattern** a (“x”, \_“y”\_)
 * **Select** s **such that** Follows (1, s)
 * **Select** s **such that** Follows (s, 3)
-* **Select** s **such that** Follows* (1, s)
-* **Select** s **such that** Follows* (s, 3)
+* **Select** s **such that** Follows\* (1, s)
+* **Select** s **such that** Follows\* (s, 3)
 * **Select** s **such that** Parent (3, s)
 * **Select** s **such that** Parent (s, 5)
-* **Select** s **such that** Parent* (3, s)
-* **Select** s **such that** Parent* (s, 5)
+* **Select** s **such that** Parent\* (3, s)
+* **Select** s **such that** Parent\* (s, 5)
 * **Select** v **such that** Modifies (1, v)
 * **Select** a **such that** Modifies (a, “x”)
 
@@ -464,14 +464,16 @@ Describe here any bonus features you have implemented.
 
 Plan the tasks and activities for each team member. Activity is a smaller work unit than Task. For example, you may have an activity such as testing the interface to AST. Tasks consist of activities. Define activities of a size that you feel comfortable planning with. **Indicate when each activity is carried out by whom** and **explain the rationale behind your plan.**
 
-<!-- TODO: change to screenshot if the rest remain as screenshots -->
+![figure-16](images/fig16.png)
+
+<!-- TODO: change to screenshot if the rest remain as screenshots
 | | Iteration 1| | | | |
 |-|------------|-|-|-|-|
 |Team member | Activity 1 | Activity 2| Activity 3| Activity 4| ... |
-|Mary| * | | * | | |
-|John| | * | | | |
+|Mary| \* | | \* | | |
+|John| | \* | | | |
 |Suzan| | | | | |
-|Jack| | | | | |
+|Jack| | | | | | -->
 
 # 3. SPA design
 
@@ -551,7 +553,7 @@ Write APIs for the design abstractions listed below. After drafting your initial
 
 Comments:
 
-* APIs for Follows, Follows*, Parent, Parent* can be defined separately from AST, or as part of AST API.
+* APIs for Follows, Follows\*, Parent, Parent\* can be defined separately from AST, or as part of AST API.
 * Please follow the examples from the course materials to document your API. Remember to use **abstract types**, and describe **normal and abnormal behaviors**.
 * Appendix might contain the answers for Section 3 of this document (Discover Abstract APIs for design abstractions).
 
@@ -572,11 +574,11 @@ Submit the archive via LumiNUS:
 Please include the following inside the folder **Team<XX>**:
 
 1. **Team<XX>.pdf**: Your team’s report, in PDF format.
-2. **Tests<XX>**: Folder containing at least THREE test cases, written in AutoTester format. Each test case should be a pair of files: SIMPLE program and its corresponding query file, as described below. You should be able to run Autotester using these files as argument, ie: exe Sample_source.txt Sample_queries.txt out.xml
+2. **Tests<XX>**: Folder containing at least THREE test cases, written in AutoTester format. Each test case should be a pair of files: SIMPLE program and its corresponding query file, as described below. You should be able to run Autotester using these files as argument, ie: exe Sample\_source.txt Sample\_queries.txt out.xml
 
-    &nbsp;&nbsp;&nbsp;  a. **<TEST-DESCRIPTION>_queries.txt**: Queries file that is written in the AutoTester format, each queries.txt includes comprehensive testing for each type of query condition (at least 3 for Follows, at least 3 for Modifies, etc…) and 10 queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
+    &nbsp;&nbsp;&nbsp;  a. **<TEST-DESCRIPTION>\_queries.txt**: Queries file that is written in the AutoTester format, each queries.txt includes comprehensive testing for each type of query condition (at least 3 for Follows, at least 3 for Modifies, etc…) and 10 queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
 
-    &nbsp;&nbsp;&nbsp; b. **<TEST-DESCRIPTION>_source.txt**: Source file for SIMPLE program, corresponding to the queries file.
+    &nbsp;&nbsp;&nbsp; b. **<TEST-DESCRIPTION>\_source.txt**: Source file for SIMPLE program, corresponding to the queries file.
     
 3. **Code<XX>: Visual Studio solution folder** containing (at least):
 
@@ -620,17 +622,22 @@ You may wish (optional, not mandatory) to run a python script to check if your s
 * Download the latest version of Python from https://www.python.org/downloads/. You may download any version of Python, the script is written to work with both Python 2 and 3.
 
 * Install Python by double clicking on the executable that you have downloaded. You can install with default options, and you would not need to disable path length limits. Once complete you will reach this screen:
+
 ![figure-5](images/fig5.png)
 
 * Copy **check-submission.py** to the folder containing **Team<XX>**.
+
 ![figure-6](images/fig6.png)
 
 **How to use the tool:**
 * Right click on **check-submission.py** and select Edit with IDLE 3.7 (32-bit). Your options may defer by the python version.
+
 ![figure-7](images/fig7.png)
 
 * In IDLE, select Run > Run Module. You will see a similar output to the screenshot provided below:
+
 ![figure-8](images/fig8.png)
 
 * Follow the recommendations to fix your submission, and rerun again (step 2). If successful, the output of the last line will be *Project conforms to basic submission requirements*.
+
 ![figure-9](images/fig9.png)

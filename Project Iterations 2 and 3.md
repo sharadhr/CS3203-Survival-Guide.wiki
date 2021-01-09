@@ -443,7 +443,6 @@ Describe your plan for the whole project, for this development iteration and the
 
 Plan your task assignment during the project. **Tasks** correspond to considerably large work units such as: design parser for subset of SIMPLE, design PKB API, etc. Define tasks of such size that you feel comfortable with planning. Indicate when each activity is carried out by whom and **explain the rationale behind your plan**.
 
-<!-- TODO: make table in md -->
 ![figure-10](images/fig10.png)
 
 ### Plan for this development iteration
