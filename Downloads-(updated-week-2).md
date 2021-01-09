@@ -8,13 +8,13 @@ In addition, the file packages for the start up solutions are mainly for you to 
 
 [WIN_StartupSPASolution.zip](../tree/master/WIN_StartupSPASolution/WIN_StartupSPASolution.zip) (updated to include the command arguments for AutoTester when running from VS)
 
-Related page: [Windows Startup SPA Solution](wiki/Windows-Startup-SPA-Solution)
+Related page: [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
 
 ## Cross-platform Startup SPA Solution
 
 [CP_StartupSPASolution.zip](../tree/master/CP_StartupSPASolution/CP_StartupSPASolution.zip)  (updated the CMakeLists.txt file)
 
-Related page: [Cross-platform Startup SPA Solution](wiki/Cross-platform-Startup-SPA-Solution)
+Related page: [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-Solution)
 
 ## Slides for Tools Lab (To be conducted in Week 2)
 
