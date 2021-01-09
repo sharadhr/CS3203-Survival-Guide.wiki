@@ -139,7 +139,7 @@ If you don't use Clion and you mainly work in terminal,you can follow the instru
 If you are an open source fanatic and manage to convince your whole team to switch to Fedora, the instructions are pretty simple for Fedora 28 using GCC:
 
 1. Install all the dependencies:
-# dnf install cmake make gcc-c++
+$ dnf install cmake make gcc-c++
 2. Unzip the cmake project into your desired directory.
 3. Create a new folder called build:
 $ mkdir build
