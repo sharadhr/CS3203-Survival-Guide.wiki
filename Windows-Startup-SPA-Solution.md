@@ -27,7 +27,7 @@ The files provided contain the AutoTester libraries needed and used for final te
 
 <!-- TODO: change links with repository change -->
 
-Download [WIN_StartupSPASolution.zip](tree/master/WIN_StartupSPASolution) and unzip it to your local directory. The archive contains:
+Download [WIN_StartupSPASolution.zip](../tree/main/WIN_StartupSPASolution/WIN_StartupSPASolution.zip) and unzip it to your local directory. The archive contains:
 
 * This documentation about 
     * how to install Visual Studio 2019 and other tools needed for the project
