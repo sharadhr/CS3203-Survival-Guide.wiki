@@ -55,20 +55,24 @@ When you start your installation you will be asked to choose what to install. Yo
 
 ## 1.2. Installing QT Framework 
 
-If you plan to use the simple GUI we provide to help you system-test your SPA as early as possible in an user-friendly way, you should install QT **before** coming to the Tools lab. Note that the usage of the use of the GUI is **not mandatory** for your final SPA testing. You can modify these GUI according to your need. Well-designed and highly functional GUIs might receive bonus marks. 
+If you plan to use the simple GUI we provide to help you system-test your SPA as early as possible in an user-friendly way, you should install QT **before** coming to the Tools lab. Note that the usage of the use of the GUI is **not mandatory** for your final SPA testing. You can modify these GUI according to your need.
 
 <!-- TODO: mirrors link not working... check this -->
-* Download QT 5.11.1 from one of the [mirrors](https://download.qt.io/archive/qt/5.11/5.11.1/) or from the following [Google drive folder](https://drive.google.com/drive/folders/1FOkwrlMv4fiSx2Z_CbJFnfgmlVJS3wpT?usp=sharing) which may be faster to download.
-* During the installation of QT, please ensure that MSVC 2015 32-bit is checked. Although we are using Visual Studio 2019, binaries built for Visual Studio 2015 are compatible with it. 
-* Install QT Visual Studio Tools. QT Visual Studio Tools can be installed by **Extensions -> Manage Extensions -> Online** and searching for Qt Visual Studio Tools. The version used is **2.4.3**.
+* Download QT 5.14.2 from one of the [mirrors](https://download.qt.io/archive/qt/5.14/5.14.2/)
+* During the installation of QT, please ensure that MSVC 2017 32-bit is checked. Although we are using Visual Studio 2019, binaries built for Visual Studio 2015 are compatible with it. 
+* Install QT Visual Studio Tools. QT Visual Studio Tools can be installed by **Extensions -> Manage Extensions -> Online** and searching for Qt Visual Studio Tools. The version used is **2.5.2.1**.
 
 These are required to effectively work with QT as it automates such things as automoccing (generate additional C++ code for QObject system, more details [here](http://doc.qt.io/archives/qt-4.8/moc.html) or code generation for UI forms and selecting QT dependencies without fiddling with Visual Studio property pages.
 
 * Set the QT dependencies in VS by navigating to Extensions -> QT VS Tools → QT Options -> Add. 
 
-Paste the file path of the QT binaries C:\Qt\Qt5.11.1\5.11.1\msvc2015 or using the file browsing functionality, navigate to your QT folder installation.
+Paste the file path of the QT binaries C:\Qt\Qt5.14.2\5.14.2\msvc2017 or using the file browsing functionality, navigate to your QT folder installation.
 
-* Add QT folder installation (C:\Qt\Qt5.11.1\5.11.1\msvc2015\bin) to %PATH% environment variable via System Properties->Environment Variables
+* Add QT folder installation (C:\Qt\Qt5.14.2\5.14.2\msvc2017\bin) to %PATH% environment variable via System Properties->Environment Variables
+
+Ensure that the following is done as well:
+
+* Right-click on Gui project > Qt Project Settings > Qt Modules tab, ensure that the checkbox for Core, GUI and Widgets are checked.
 
 **Downloading the packages and installing might take more than one hour!**
 
