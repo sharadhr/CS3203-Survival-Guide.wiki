@@ -8,6 +8,7 @@
 * [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
 * [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-Solution)
 * [Version Control System and Code Repository](Version-Control-System-and-Code-Repository)
+* [Guidelines on GitHub Actions as CI](Guidelines-on-GitHub-Actions-as-CI)
     
 [**SPA requirements**](SPA-Requirements)
 * [Basic SPA requirements](Basic-SPA-Requirements)
