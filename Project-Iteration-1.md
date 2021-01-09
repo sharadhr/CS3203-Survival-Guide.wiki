@@ -65,7 +65,7 @@
 * Penalty for **code** submission within 24 hours after the deadline: 15 points (out of 100)
 * We will **not** accept your code after **Tue, 23 Feb, 2pm**.
 
-*Report Draft Deadline*: **Wed, 3 Mar, 2pm**
+*Report Draft Deadline*: **Week 7 Consultation**
 
 **Submission**:
 
