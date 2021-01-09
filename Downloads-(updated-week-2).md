@@ -12,7 +12,7 @@ Related page: [Windows Startup SPA Solution](wiki/Windows-Startup-SPA-Solution)
 
 ## Cross-platform Startup SPA Solution
 
-[CP_StartupSPASolution.zip](tree/master/CP_StartupSPASolution)  (updated the CMakeLists.txt file)
+[CP_StartupSPASolution.zip](../tree/master/CP_StartupSPASolution)  (updated the CMakeLists.txt file)
 
 Related page: [Cross-platform Startup SPA Solution](wiki/Cross-platform-Startup-SPA-Solution)
 
