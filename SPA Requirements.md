@@ -1,1 +1,0 @@
-The **Basic SPA Requirements** (which are a subset of the full requirements) will be introduced in Week 1, while the **Full SPA Requirements** will be released by the end of Week 3 and introduced in Week 4.
