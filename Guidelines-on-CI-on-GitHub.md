@@ -33,4 +33,33 @@ As there are limits for GitHub Actions usage for organizations, and there is cur
 
 3. **Type of platform**: You should also automate build processes on only one target platform.
 
-4. 
+4. **Events that can trigger workflow**: You should configure all workflow to start after pushing commits or merging a pull request to the remote Git repository’s master branch. You should not configure your workflow to start after any pushes or merges.
+
+5. **Frequency of triggering workflow**: You should only run your workflow at most twice a day on average. If you are doing triggering your workflow from pushes or merging more than twice a day on average, please execute your workflow on a schedule instead.
+
+6. **Time limit for workflow**: You should configure your workflow such that for each job (build, stylistic check), it should only run at most 3 minutes per job. You should also configure your workflow such that it runs at most 5 minutes for all workflow(s). If a workflow exceeds 5 minutes, consider increasing the time limit for the job, while decreasing the frequency of triggering the workflow.
+
+## 2.2. Sample GitHub Actions Workflow
+
+The following are sample workflows that you can use for Github Actions.
+
+<!-- Need to upload the files and correct the links -->
+[Workflow for building on Windows CMake solution](link)
+
+[Workflow for building on MacOS](link)
+
+[Workflow for building on Linux](link)
+
+**Notes:**
+1. If you are using Windows Visual Studio Startup solution, please consider not using GitHub Actions, as building on local machine is trivial.
+2. Please note that the sample workflow only helps to automate build processes, but it does not consist of a linter to check for stylistic errors.
+3. The scheduling (commented) on Windows/Linux will trigger the workflow at 0900hrs and 2300hrs, and the scheduling on MacOS will trigger the workflow at 2300hrs. Please feel free to change the scheduling that suits your project team.
+4. If you are building on Linux, please also note that the sample workflow for Linux is build for Ubuntu, but not Fedora. GitHub Actions do not support Fedora at the time of writing. Please use it with discretion.
+5. If you are building on Linux for GitHub Actions, you should also add the line at line 4 of Team00/Code00/src/autotester/CMakeLists.txt:
+target_link_options(autotester PUBLIC "-no-pie")
+
+# 4. Other CI tools
+
+If you wish to automate additional processes such as testing, please make use of other CI tools instead, such as TravisCI or AppVeyor.
+
+Please note that these CI tools requires a paid account to automate processes on private repositories.
