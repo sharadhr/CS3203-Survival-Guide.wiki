@@ -1,7 +1,7 @@
 A software team needs a set of good tools to build a product. For CS3203 we recommend the following tools:
 
 * **C++ compiler**: Visual Studio 2019. This is a requirement since the other tools used in the course depend on this. Please avoid using other versions of Visual Studio because you may have problems integrating with AutoTester. 
-* **Version control system**: It is required that you use a Version Control System (VCS) and update it regularly with your code. <!-- TODO: check/change date --> **(For AY20/21 Semester 2, all teams are required to use Git with the GitHub repo provided.)**
+* **Version control system**: It is required that you use a Version Control System (VCS) and update it regularly with your code. <!-- TODO: check/change date --> **(For AY19/20 Semester 2 onwards, all teams are required to use Git with the GitHub repo provided.)**
 * **Unit Testing Framework**: You can use VS Unit Testing, cppUnit, or any other frameworks. You may even write your own framework.
 * **Project Management Tools**: You are encouraged to pick up at least one tool for project management, such as Asana, Trello, Github issues and NUSCollab.
 * **Documentation**: Doxygen or other documentation tools.
