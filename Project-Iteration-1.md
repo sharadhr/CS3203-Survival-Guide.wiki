@@ -23,7 +23,6 @@
 * 8\. [Report](#8-report)
 * 9\. [Rough marking scheme](#9-rough-marking-scheme)
     * 9.1 [AutoTester Evaluation](#91-autotester-evaluation)
-    <!-- * 9.2 [Report](#92-report) -->
     * 9.2 [Additional Notes](#92-additional-notes)
 * [Appendix A: Project Report Format](#appendix-a-project-report-format)
     * 1\. [Scope of the prototype implementation](#1-scope-of-the-prototype-implementation)
@@ -437,15 +436,6 @@ All submissions are evaluated by AutoTester with a short (< 100 lines) but compl
 
 The failed test cases will be analyzed to identify the number of unique errors and determine the severity of the errors. For example, if a system outputs an extra punctuation in the output, which causes multiple test cases to fail, it is still counted as one minor error since it is just an output (but not logical) issue. In contrast, if a system goes into an infinite loop for a particular type of queries due to a logical issue, it is counted as one major error.
 
-<!-- ## 9.2 Report
-
-The reports are marked based on the following criteria:
-
-* Overall quality - Make your report clear and readable.
-* Content - Cover all important issues as outlined in [Appendix A](#appendix-a-project-report-format). Include any other content information you consider useful for understanding your prototype. Make it as concise as possible but complete. Use good examples to illustrate your design.
-* Level of details - Provide enough (but not too much) details. A description which is too abstract is not informative, whereas one with too much detail makes it difficult to see the main points.
-* PKB API documentation - Show concise yet complete set of PKB APIs and document them properly. -->
-
 ## 9.2 Additional Notes
 
 * The marking process is not mark-for-mark but ranking-based. In other words, having 1 unique minor error from AutoTester Evaluation or 1 piece of information missing from the report does not directly cause a certain number of marks to be deducted. Instead, the issues identified will be used to rank the submissions and the marks will be derived from the ranking. The teaching team will make sure that all submissions are evaluated in a consistent and fair manner.
@@ -479,10 +469,6 @@ Describe your main SPA component in detail. Include at least the following infor
 1. **SPA Source Processor design**: Describe how you parse and validate SIMPLE source code. Explain when and how your PKB is populated by Parser / Design Extractor.
 2. **PKB design**: Explain the structure of your PKB, as well as when and how it is used.
 3. **Query processing**: Explain how you parse and validate the queries, the data representation for the queries, and how you evaluate the queries.
-
-<!-- Explain your query validation. A sample query validation rule is: "Check if all relationships have the correct number and types of arguments". DO NOT provide procedural description (pseudocode) of how Query Pre-processor checks the rules. Very briefly, describe how you encode validation rules, and how you perform query validation.
-
-Describe your design and implementation of Query Evaluator - describe the data representation for program queries (query tree) and how your Query Evaluator works.  -->
 
 ## 3.3 Component interactions
 
@@ -571,7 +557,7 @@ Please include the following inside the folder **Team\<XX\>**:
 
     2. **\<TEST-DESCRIPTION\>\_source.txt**: Source file for SIMPLE program, corresponding to the queries file.
     
-3. **Code\<XX\>: Visual Studio solution folder** containing (at least):
+2. **Code\<XX\>: Visual Studio solution folder** containing (at least):
 
     1. **source**: Folder containing the source code of SPA.
 
@@ -581,7 +567,7 @@ Please include the following inside the folder **Team\<XX\>**:
 
     4. **Contact.csv**: CSV file containing your team’s contacts (Name, Mobile, Email).
 
-4. **bonus**: Folder to contain the code and tests for extra features implemented:
+3. **bonus**: Folder to contain the code and tests for extra features implemented:
     * **source**: Folder to contain the source code for the SPA with bonus features, if it is different from the basic SPA.
     * **txt**: Readme with instructions on how to compile and run your SPA, and any other information we may need in order to test your SPA, with test cases provided by you and our own test cases.
     * **Tests**: Folder to contain test cases in Autotester format (See point B).
