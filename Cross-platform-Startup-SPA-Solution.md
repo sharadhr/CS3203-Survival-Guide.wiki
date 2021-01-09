@@ -28,7 +28,7 @@ Please note that there is **no difference in grading** when choosing one of the 
 
 The files provided contain the AutoTester libraries needed and used for final testing in CS3203. Please make sure that you read the documentation about the AutoTester to be able to integrate your code with the AutoTester.
 
-Download [CP_StartupSPASolution.zip](tree/master/CP_StartupSPASolution) and unzip it to your local directory. The archive contains:
+Download [CP_StartupSPASolution.zip](../tree/main/CP_StartupSPASolution/CP_StartupSPASolution.zip) and unzip it to your local directory. The archive contains:
 * This documentation about 
     * how to install cmake and other tools needed for the project
     * StartupSPASolution for Visual Studio 2019
