@@ -1,5 +1,5 @@
 * [Submission Instructions](#submission-instructions)
-* 1\.  [General requirements for SPA prototype](#1-general-requirements-for-spa-prototype)
+* 1\.  [General requirements for SPA prototype](#1--general-requirements-for-spa-prototype)
 * 2\. [The scope of prototype implementation](#2-the-scope-of-prototype-implementation)
     * 2.1 [Implement the (almost) full specification of SIMPLE:](#21-implement-the-almost-full-specification-of-simple)
     * 2.2 [PKB contents](#22-pkb-contents)
@@ -17,7 +17,7 @@
 * 5\. [Testing your prototype](#5-testing-your-prototype)
 * 6\. [Bonus points](#6-bonus-points)
 * 7\. [A checklist of implementation issues](#7-a-checklist-of-implementation-issues)
-    * 7.1 [SPA Source Processor / PKB](#71-spa-source-processor--pkb)
+    * 7.1 [SPA Source Processor and PKB](#71-spa-source-processor-and-pkb)
     * 7.2 [Query Processor](#72-query-processor)
     * 7.3 [User Interface](#73-user-interface)
 * 8\. [Report](#8-report)
@@ -159,9 +159,9 @@ const\_value: INTEGER
 
 ## 2.2 PKB contents
 
-Design abstractions: AST (with Follows, Parent), Modifies, and Uses (for statements)
+Design abstractions: Follows/Follows\*, Parent/Parent\*, Modifies (for statements) and Uses (for statements).
 
-Others: You may include additional data structures that you find useful in implementing SPA. Implementations that do not contain an AST are acceptable, as long as Follows, Parent, and pattern matching are stored and computed correctly.
+Others: You may use any data structures that you find useful in implementing SPA. Implementations that do not contain an AST are acceptable, as long as all design abstractions and pattern matching are stored and computed correctly.
 
 ## 2.3 PQL queries and Query Processor for the prototype
 
@@ -273,6 +273,8 @@ To help you discover your APIs for PKB and Query Evaluator, you may start by ans
 
 Note: Feel free to shorten or abbreviate repetitive steps. For each interaction, continue description until you feel you are ready to switch to document a given API. Include as many steps in your answers as you think is enough for you to get useful feedback.
 
+Base your answers on the following SIMPLE source and PQL queries.
+
 ```
     procedure main {
 01        read x;
@@ -283,23 +285,32 @@ Note: Feel free to shorten or abbreviate repetitive steps. For each interaction,
 06        print x;}
 ```
 
-Base your answers on the following SIMPLE source and PQL queries.
-
 **Queries:**
 
 assign a; statement s; variable v;
 
-* **Select** a **pattern** a (“x”, \_“y”\_)
-* **Select** s **such that** Follows (1, s)
-* **Select** s **such that** Follows (s, 3)
-* **Select** s **such that** Follows\* (1, s)
-* **Select** s **such that** Follows\* (s, 3)
-* **Select** s **such that** Parent (3, s)
-* **Select** s **such that** Parent (s, 5)
-* **Select** s **such that** Parent\* (3, s)
-* **Select** s **such that** Parent\* (s, 5)
-* **Select** v **such that** Modifies (1, v)
-* **Select** a **such that** Modifies (a, “x”)
+Q1. **Select** a **pattern** a (“x”, \_“y”\_)
+
+Q2. **Select** s **such that** Follows (1, s)
+
+Q3. **Select** s **such that** Follows (s, 3)
+
+Q4. **Select** s **such that** Follows\* (1, s)
+
+Q5. **Select** s **such that** Follows\* (s, 3)
+
+Q6. **Select** s **such that** Parent (3, s)
+
+Q7. **Select** s **such that** Parent (s, 5)
+
+Q8. **Select** s **such that** Parent\* (3, s)
+
+Q9. **Select** s **such that** Parent\* (s, 5)
+
+Q10. **Select** v **such that** Modifies (1, v)
+
+Q11. **Select** a **such that** Modifies (a, “x”)
+
 
 ## 3.1 Parser → ProcTable, Parser → VarTable
 
@@ -338,6 +349,7 @@ For example, you could start off as follows:
 
 etc.
 
+<!-- TODO: make the 'query processor works with ____' phrasing clearer -->
 ## 3.5 Query Processor → Follows
 
 Describe how Query Processor works with Follows when evaluating Q2, Q3, Q4 and Q5.
@@ -390,12 +402,12 @@ Discuss your ideas for bonus points with your consultation tutor before starting
 
 This section is not a sequence of development activities. It is a checklist of issues you should address, for your reference only.
 
-## 7.1 SPA Source Processor / PKB
+## 7.1 SPA Source Processor and PKB
 
 * Parser for the required set of SIMPLE.
     1. The predictive (recursive descent, top-down) parser is the simplest solution for the prototype.
-    2. When your parser encounters the first error, it should print meaningful error messages and terminate execution. Production parsers perform error recovery which allows them to continue parsing after finding an error. Your parser does not have to do error recovery.
-    3. When your parser encounters an error in the source program, it should print meaningful error message and terminate parser execution. Query evaluation should not be allowed.
+    2. When your parser encounters the first error in the source program, it should print meaningful error messages and terminate parser execution. Query evaluation should not be allowed. 
+        * Note: Production parsers perform error recovery which allows them to continue parsing after finding an error. Your parser does not have to do error recovery. 
 * VarTable and VarTable generation actions:
     1. Based on the abstract VarTable API, write a concrete VarTable API, i.e., a public interface for a class implementing VarTable.
     2. Choose a data representation for VarTable, justify your choice, and implement its public interface operations.
@@ -410,7 +422,7 @@ This section is not a sequence of development activities. It is a checklist of i
 
 ## 7.2 Query Processor
 * Write down validation rules for queries.
-* Split Query Processor into Query Pre-processor and Query E
+* Split Query Processor into Query Pre-processor and Query Evaluator.
 * Query Pre-processor parses and validates each query, and then generates an internal representation (e.g., a query tree) for the query. Implement Query Pre-processor in a similar way as the parser for SIMPLE.
 * Query Evaluator receives the internal representation of the query and evaluates it, consulting PKB when necessary.
 
@@ -536,7 +548,7 @@ Comments:
 
 # Appendix B: Guidelines for LumiNUS Submission
 
-For your convenience (optional, not mandatory), we have provided a python script which will perform some (not all) of the submission requirements. The python script and its accompanying instructions are as described in [Appendix C](#appendix-c-running-check-submission-py). Nonetheless, you are responsible for ensuring that your submission adheres to the guidelines.
+For your convenience (optional, not mandatory), we have provided a python script which will perform some (not all) of the submission requirements. The python script and its accompanying instructions are as described in [Appendix C](#appendix-c-running-check-submissionpy). Nonetheless, you are responsible for ensuring that your submission adheres to the guidelines.
 
 **How to submit:**
 
@@ -585,7 +597,7 @@ Please do not include any unnecessary files such as temporary files or binaries:
 
 * We use **AutoTester** to test your submission. Ensure that your code is integrated and works correctly with AutoTester.
 * We will test your implementation with a set of SIMPLE source codes and PQL queries. Failed test cases will be discussed at your first consultation after the submission.
-* Please use the **sample SIMPLE code** from the [Downloads (updated week 2)](wiki/Downloads-(updated-week-2)) page to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
+* Please use the **sample SIMPLE code** from the [Downloads (updated week 2)](Downloads-(updated-week-2)) page to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
 * If the SPA does not return an answer for a PQL query after **5,000ms**, we assume an 'infinite loop' situation and the test case is considered failed.
 
 # Appendix C: Running check-submission.py
@@ -594,7 +606,7 @@ You may wish (optional, not mandatory) to run a python script to check if your s
 
 **Installing and setup:**
 
-* Download the script check-submission.py from the [Downloads (updated week 2)](wiki/Downloads-(updated-week-2))  page.
+* Download the script check-submission.py from the [Downloads (updated week 2)](Downloads-(updated-week-2))  page.
 
 * Download the latest version of Python from https://www.python.org/downloads/. You may download any version of Python, the script is written to work with both Python 2 and 3.
 
