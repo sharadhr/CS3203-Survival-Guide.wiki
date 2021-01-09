@@ -17,7 +17,7 @@
 * 5\. [Testing your prototype](#5-testing-your-prototype)
 * 6\. [Bonus points](#6-bonus-points)
 * 7\. [A checklist of implementation issues](#7-a-checklist-of-implementation-issues)
-    * 7.1 [SPA Source Processor / PKB](#71-spa-front-source-processor--pkb)
+    * 7.1 [SPA Source Processor / PKB](#71-spa-source-processor--pkb)
     * 7.2 [Query Processor](#72-query-processor)
     * 7.3 [User Interface](#73-user-interface)
 * 8\. [Report](#8-report)
@@ -465,15 +465,6 @@ Describe here any bonus features you have implemented.
 Plan the tasks and activities for each team member. Activity is a smaller work unit than Task. For example, you may have an activity such as testing the interface to AST. Tasks consist of activities. Define activities of a size that you feel comfortable planning with. **Indicate when each activity is carried out by whom** and **explain the rationale behind your plan.**
 
 ![figure-16](images/fig16.png)
-
-<!-- TODO: change to screenshot if the rest remain as screenshots
-| | Iteration 1| | | | |
-|-|------------|-|-|-|-|
-|Team member | Activity 1 | Activity 2| Activity 3| Activity 4| ... |
-|Mary| \* | | \* | | |
-|John| | \* | | | |
-|Suzan| | | | | |
-|Jack| | | | | | -->
 
 # 3. SPA design
 
