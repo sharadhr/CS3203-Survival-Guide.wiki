@@ -24,10 +24,14 @@ Related page: [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-S
 
 [prototype_sample_SIMPLE_source.txt](../tree/main/Sample_SIMPLE_source_program/prototype_sample_SIMPLE_source.txt)
 
+Note that you will need to remove "\\x" in your source program as it is only used for your understanding.
+
 Related page: [Project Iteration 1#Appendix B](Project-Iteration-1#appendix-b-guidelines-for-luminus-submission)
 
 ## Python script for checking the format of the submissions (included in the Startup Solutions)
 
 [check-submission.py](../tree/main/check_submission_script/check-submission.py)
+
+Note that this is outdated for Iteration 1 usage.
 
 Related page: [Project Iteration 1#Appendix C](Project-Iteration-1#appendix-c-running-check-submission-script)
