@@ -54,13 +54,13 @@
 
 **Submission**:
 
-2. **Code**: Create one folder, named **Code<XX>**, where <XX> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with Autotester) that we will build, run and test.
-3. **Test Cases**: Create one folder, named "Tests<XX>", where <XX> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
-4. Place the report and the two folders in another folder named **Team<XX>**, and archive it in a file named **Team<XX>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1**.
-5. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
-6. Each team should submit only **one** copy of the code. For multiple submissions received from the same team, we will mark the most recent one.
-7. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
-8. This iteration accounts for 15% of the final grade. See [**Section 9**](#9-rough-marking-scheme) for the rough marking scheme.
+1. **Code**: Create one folder, named **Code<XX>**, where <XX> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with Autotester) that we will build, run and test.
+2. **Test Cases**: Create one folder, named "Tests<XX>", where <XX> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
+3. Place the report and the two folders in another folder named **Team<XX>**, and archive it in a file named **Team<XX>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1**.
+4. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
+5. Each team should submit only **one** copy of the code. For multiple submissions received from the same team, we will mark the most recent one.
+6. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
+7. This iteration accounts for 15% of the final grade. See [**Section 9**](#9-rough-marking-scheme) for the rough marking scheme.
 
 **Late Submission Policy:**
 * Penalty for **code** submission within 24 hours after the deadline: 15 points (out of 100)
