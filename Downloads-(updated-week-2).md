@@ -1,5 +1,3 @@
-<!-- TODO: change links with repository change -->
-
 This page provides the links to the project-related files. For the downloading and installing of software packages (e.g., VS and QT), please refer to the specific guide in the Wiki.
 
 In addition, the file packages for the start up solutions are mainly for you to try out and decide which one your team will use. They will be available in the Git repo provided as described in [Version Control System and Repository](Version-Control-System-and-Code-Repository).
