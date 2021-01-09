@@ -3,7 +3,7 @@
 
 [**Team formation**](Team-formation)
 
-[**Tools**](wiki/Tools)
+[**Tools**](Tools)
 * [Downloads (updated week 2)](wiki/Downloads-(updated-week-2))
 * [Windows Startup SPA Solution](wiki/Windows-Startup-SPA-Solution)
 * [Cross-platform Startup SPA Solution](wiki/Cross-platform-Startup-SPA-Solution)
