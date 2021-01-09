@@ -5,19 +5,19 @@
     * 2.2 [PKB contents](#22-pkb-contents)
     * 2.3 [PQL queries and Query Processor for the prototype](#23-pql-queries-and-query-processor-for-the-prototype)
 * 3\. [Discover and document abstract APIs for design abstractions](#3-discover-and-document-abstract-apis-for-design-abstractions)
-    * 3.1 [Parser → ProcTable, Parser → VarTable](#31-parser-→-proctable-parser-→-vartable)
-    * 3.2 [Parser → AST](#32-parser-→-ast)
-    * 3.3 [Parser → Follows, Parser → Parent](#33-parser-→-follows-parser-→-parent)
-    * 3.4 [Query Processor → AST, Query Processor → VarTable](#34-query-processor-→-ast-query-processor-→-vartable)
-    * 3.5 [Query Processor → Follows](#35-query-processor-→-follows)
-    * 3.6 [Query Processor → Parent](#36-query-processor-→-parent)
-    * 3.7 [Parser → Modifies for assignment statements](#37-parser-→-modifies-for-assignment-statements)
-    * 3.8 [Query Processor → Modifies for assignment statements](#38-query-processor-→-modifies-for-assignment-statements)
+    * 3.1 [Parser → ProcTable, Parser → VarTable](#31-parser--proctable-parser--vartable)
+    * 3.2 [Parser → AST](#32-parser--ast)
+    * 3.3 [Parser → Follows, Parser → Parent](#33-parser--follows-parser--parent)
+    * 3.4 [Query Processor → AST, Query Processor → VarTable](#34-query-processor--ast-query-processor--vartable)
+    * 3.5 [Query Processor → Follows](#35-query-processor--follows)
+    * 3.6 [Query Processor → Parent](#36-query-processor--parent)
+    * 3.7 [Parser → Modifies for assignment statements](#37-parser--modifies-for-assignment-statements)
+    * 3.8 [Query Processor → Modifies for assignment statements](#38-query-processor--modifies-for-assignment-statements)
 * 4\. [Suggested iteration phases](#4-suggested-iteration-phases)
 * 5\. [Testing your prototype](#5-testing-your-prototype)
 * 6\. [Bonus points](#6-bonus-points)
 * 7\. [A checklist of implementation issues](#7-a-checklist-of-implementation-issues)
-    * 7.1 [SPA Front-end / PKB](#71-spa-front-end-/-pkb)
+    * 7.1 [SPA Source Processor / PKB](#71-spa-front-source-processor--pkb)
     * 7.2 [Query Processor](#72-query-processor)
     * 7.3 [User Interface](#73-user-interface)
 * 8\. [Report](#8-report)
@@ -55,8 +55,8 @@
 **Submission**:
 
 1. **Code**: Create one folder, named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with Autotester) that we will build, run and test.
-2. **Test Cases**: Create one folder, named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
-3. Place the report and the two folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1**.
+2. **Test Cases**: Create one folder, named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e.g., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
+3. Place the report and the two folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 Code**.
 4. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
 5. Each team should submit only **one** copy of the code. For multiple submissions received from the same team, we will mark the most recent one.
 6. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
@@ -70,9 +70,9 @@
 
 **Submission**:
 
-1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).) The PDF file should include **the team number**, as well as **the full names, email addresses and phone numbers of the team members**. (We may need to contact you during testing).
-2. Submit the archive to **LumiNUS -\> CS3203 -\> Files -\> Student Submission -\> Iteration 1 Report Draft**
-5. Detailed guidelines for LumiNUS submission are given in [**Appendix B**]
+1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).) The PDF file should include **the team number**, as well as **the full names and matriculation numbers of the team members.**. (We may need to contact you during testing).
+2. Submit the archive to **LumiNUS -\> CS3203 -\> Files -\> Student Submission -\> Iteration 1 Report Draft**.
+5. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
 6. Each team should submit only **one** copy of the report.
 
 **Late Submission Policy:**
@@ -91,7 +91,7 @@ Use naming conventions to make this correspondence visible. In particular, imple
 
 Integrate Autotester with your program. Use Autotester to reuse test cases and automate testing. This will save you a lot of time.
 
-**The above are compulsory requirements for organizing your C/C++ programs for SPA. You are not allowed to use parser generators or additional libraries, such as Bison/Flex/Boost, for parsing SIMPLE source.**
+**The above are compulsory requirements for organizing your C/C++ programs for SPA. You are _not_ allowed to use parser generators or additional libraries, such as Bison/Flex/Boost, for parsing SIMPLE source.**
 
 ![figure-1](images/fig1.png)
 
@@ -228,7 +228,7 @@ design-entity: ‘stmt’ | ‘read’ | ‘print’ | ‘while’ | ‘if’ | 
 
 <br/><br/>
 
-suchthat-cl: ‘such that’ relRef
+suchthat-cl: ‘**such that**’ relRef
 
 <br/><br/>
 
@@ -281,8 +281,7 @@ Note: Feel free to shorten or abbreviate repetitive steps. For each interaction,
 03        while (y != 0) {
 04              x = x / y;
 05              read y; }
-06        print x;
-    }
+06        print x;}
 ```
 
 Base your answers on the following SIMPLE source and PQL queries.
@@ -337,6 +336,7 @@ For example, you could start off as follows:
 1. Get root of procedure main, return p
 2. Get first child of p, return p
 3. isMatch (p, “assign”) – no
+
 etc.
 
 ## 3.5 Query Processor → Follows
@@ -383,7 +383,7 @@ We will test your SPA at the end of the project using **AutoTester**. Plan for t
 
 Be sure that you implement well-tested basic functionality of the prototype before you attempt any extension for bonus points.
 
-There are plenty of possible extensions as your prototype implements only a small subset of PQL. On SPA Front-end side, you could extend SIMPLE and/or add more design abstractions. It is up to you to extend SPA Front-end, be sure that you also extend PQL and Query Processor accordingly. On Query Processor side, you could add **and** in query specifications.
+There are plenty of possible extensions as your prototype implements only a small subset of PQL. On SPA Source Processor side, you could extend SIMPLE and/or add more design abstractions. It is up to you to extend SPA Source Processor, be sure that you also extend PQL and Query Processor accordingly. On Query Processor side, you could add **and** in query specifications.
 
 Discuss your ideas for bonus points with your consultation tutor before starting to work on them.
 
@@ -391,7 +391,7 @@ Discuss your ideas for bonus points with your consultation tutor before starting
 
 This section is not a sequence of development activities. It is a checklist of issues you should address, for your reference only.
 
-## 7.1 SPA Front-end / PKB
+## 7.1 SPA Source Processor / PKB
 
 * Parser for the required set of SIMPLE.
     1. The predictive (recursive descent, top-down) parser is the simplest solution for the prototype.
@@ -429,7 +429,7 @@ Avoid repeating material contained in the Handout. If necessary, simply make a r
 
 # 9. Rough marking scheme
 
-Iteration 1 accounts for 20% of the final grade. The maximum mark for Iteration 1 is **100** marks: **80** from AutoTester Evaluation and **20** from Report. (Weightage is subject to change without prior notice.)
+Iteration 1 accounts for **15%** of the final grade. The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation. (Weightage is subject to change without prior notice.)
 
 ## 9.1 AutoTester Evaluation
 
@@ -485,9 +485,9 @@ Give an overview of your main SPA components and briefly describe the way they i
 
 Describe your main SPA component in detail. Include at least the following information:
 
-1. **SPA front-end design** - Describe how you parse and validate SIMPLE source code. Explain when and how your PKB is populated by Parser / Design Extractor.
-2. **PKB design** - Explain the structure of your PKB, as well as when and how it is used.
-3. **Query processing**
+1. **SPA Source Processor design**: Describe how you parse and validate SIMPLE source code. Explain when and how your PKB is populated by Parser / Design Extractor.
+2. **PKB design**: Explain the structure of your PKB, as well as when and how it is used.
+3. **Query processing**: Explain how you parse and validate the queries, the data representation for the queries, and how you evaluate the queries.
 
 <!-- Explain your query validation. A sample query validation rule is: "Check if all relationships have the correct number and types of arguments". DO NOT provide procedural description (pseudocode) of how Query Pre-processor checks the rules. Very briefly, describe how you encode validation rules, and how you perform query validation.
 
@@ -516,7 +516,7 @@ Your test plan should explain the activities you have conducted during all phase
 (This is in addition to the system acceptance tests you submit with your SPA code.)
 
 * Unit Testing
-    1. Provide TWO samples of specific unit test cases for SPA Front-end, and two for Query Processor.
+    1. Provide TWO samples of specific unit test cases for SPA Source Processor, and two for Query Processor.
     2. If you have used assertions, describe how and show examples.
 * System (Validation) Testing
     1. Provide TWO sample test cases in the AutoTester format.
@@ -573,22 +573,22 @@ Submit the archive via LumiNUS:
 
 Please include the following inside the folder **Team\<XX\>**:
 
-1. **Team\<XX\>.pdf**: Your team’s report, in PDF format.
-2. **Tests\<XX\>**: Folder containing at least THREE test cases, written in AutoTester format. Each test case should be a pair of files: SIMPLE program and its corresponding query file, as described below. You should be able to run Autotester using these files as argument, ie: exe Sample\_source.txt Sample\_queries.txt out.xml
+<!-- 1. **Team\<XX\>.pdf**: Your team’s report, in PDF format. -->
+1. **Tests\<XX\>**: Folder containing at least THREE test cases, written in AutoTester format. Each test case should be a pair of files: SIMPLE program and its corresponding query file, as described below. You should be able to run Autotester using these files as argument, ie: exe Sample\_source.txt Sample\_queries.txt out.xml
 
-    &nbsp;&nbsp;&nbsp;  a. **\<TEST-DESCRIPTION\>\_queries.txt**: Queries file that is written in the AutoTester format, each queries.txt includes comprehensive testing for each type of query condition (at least 3 for Follows, at least 3 for Modifies, etc…) and 10 queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
+    1. **\<TEST-DESCRIPTION\>\_queries.txt**: Queries file that is written in the AutoTester format, each queries.txt includes comprehensive testing for each type of query condition (at least 3 for Follows, at least 3 for Modifies, etc…) and 10 queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
 
-    &nbsp;&nbsp;&nbsp; b. **\<TEST-DESCRIPTION\>\_source.txt**: Source file for SIMPLE program, corresponding to the queries file.
+    2. **\<TEST-DESCRIPTION\>\_source.txt**: Source file for SIMPLE program, corresponding to the queries file.
     
 3. **Code\<XX\>: Visual Studio solution folder** containing (at least):
 
-    &nbsp;&nbsp;&nbsp; a. **source**: Folder containing the source code of SPA.
+    1. **source**: Folder containing the source code of SPA.
 
-    &nbsp;&nbsp;&nbsp; b. **sln**: Visual Studio 2019 Solution file (and its additional project files and directories). The solution (and all project included) should build without errors in "Release" configuration.
+    2. **sln**: Visual Studio 2019 Solution file (and its additional project files and directories). The solution (and all project included) should build without errors in "Release" configuration.
 
-    &nbsp;&nbsp;&nbsp; c. **txt**: Readme with basic instructions on how to compile and run the AutoTester on your SPA, the name of your solution that has to be built, the path to the executable produced. Mention also which Visual Studio version to use and which configuration to use (Release/Debug). In case no VS version and configuration are mentioned, we will build and run using VS2019 in Release configuration. Do ensure that the solution files from your submission build and produce the correct executable.
+    3. **txt**: Readme with basic instructions on how to compile and run the AutoTester on your SPA, the name of your solution that has to be built, the path to the executable produced. Mention also which Visual Studio version to use and which configuration to use (Release/Debug). In case no VS version and configuration are mentioned, we will build and run using VS2019 in Release configuration. Do ensure that the solution files from your submission build and produce the correct executable.
 
-    &nbsp;&nbsp;&nbsp; d. **Contact.csv**: CSV file containing your team’s contacts (Name, Mobile, Email).
+    4. **Contact.csv**: CSV file containing your team’s contacts (Name, Mobile, Email).
 
 4. **bonus**: Folder to contain the code and tests for extra features implemented:
     * **source**: Folder to contain the source code for the SPA with bonus features, if it is different from the basic SPA.
