@@ -95,7 +95,7 @@ All the other four projects depend on this project. Hence, when building any of 
 2. **AutoTester**: This is a Visual C++ Windows Console Application (without precompiled headers). This project integrates your SPA implementation with the AutoTester. Currently, only a few file are needed and added in this project. The files belonging to project AutoTester are located under folder “StartupSPASolution\AutoTester\source”.
 
 <!-- TODO: AutoTester link not working... check this -->
-Follow the comments in StartupSPASolution\AutoTester\source\TestWrapper.cpp and the instructions given for [AutoTester](https://docs.google.com/document/d/1rHOVYE-doWU20iI_IE8m-tJKGEZdGO46g2pMG3OVRbs/edit#heading=h.rkuk2c6gd6st) to fill in this file with the calls to your SPA (SPA.lib).
+Follow the comments in StartupSPASolution\AutoTester\source\TestWrapper.cpp and the instructions given for AutoTester to fill in this file with the calls to your SPA (SPA.lib).
 
 The folder “StartupSPASolution\Tests” contains your SIMPLE code files and query files, in the format specified in the AutoTester documentation.This project depends on SPA project (SPA.lib) and on AutoTester library. The sample already contains the AutoTester libraries (under StartupSPASolution\lib).
 
