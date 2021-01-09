@@ -6,13 +6,13 @@ In addition, the file packages for the start up solutions are mainly for you to 
 
 ## Windows Startup SPA Solution
 
-[WIN_StartupSPASolution.zip](tree/master/WIN_StartupSPASolution) (updated to include the command arguments for AutoTester when running from VS)
+[WIN_StartupSPASolution.zip](../tree/master/WIN_StartupSPASolution/WIN_StartupSPASolution.zip) (updated to include the command arguments for AutoTester when running from VS)
 
 Related page: [Windows Startup SPA Solution](wiki/Windows-Startup-SPA-Solution)
 
 ## Cross-platform Startup SPA Solution
 
-[CP_StartupSPASolution.zip](../tree/master/CP_StartupSPASolution)  (updated the CMakeLists.txt file)
+[CP_StartupSPASolution.zip](../tree/master/CP_StartupSPASolution/CP_StartupSPASolution.zip)  (updated the CMakeLists.txt file)
 
 Related page: [Cross-platform Startup SPA Solution](wiki/Cross-platform-Startup-SPA-Solution)
 
