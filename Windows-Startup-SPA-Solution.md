@@ -57,7 +57,6 @@ When you start your installation you will be asked to choose what to install. Yo
 
 If you plan to use the simple GUI we provide to help you system-test your SPA as early as possible in an user-friendly way, you should install QT **before** coming to the Tools lab. Note that the usage of the use of the GUI is **not mandatory** for your final SPA testing. You can modify these GUI according to your need.
 
-<!-- TODO: mirrors link not working... check this -->
 * Download QT 5.14.2 from one of the [mirrors](https://download.qt.io/archive/qt/5.14/5.14.2/)
 * During the installation of QT, please ensure that MSVC 2017 32-bit is checked. Although we are using Visual Studio 2019, binaries built for Visual Studio 2015 are compatible with it. 
 * Install QT Visual Studio Tools. QT Visual Studio Tools can be installed by **Extensions -> Manage Extensions -> Online** and searching for Qt Visual Studio Tools. The version used is **2.5.2.1**.
@@ -94,7 +93,6 @@ All the other four projects depend on this project. Hence, when building any of 
 
 2. **AutoTester**: This is a Visual C++ Windows Console Application (without precompiled headers). This project integrates your SPA implementation with the AutoTester. Currently, only a few file are needed and added in this project. The files belonging to project AutoTester are located under folder “StartupSPASolution\AutoTester\source”.
 
-<!-- TODO: AutoTester link not working... check this -->
 Follow the comments in StartupSPASolution\AutoTester\source\TestWrapper.cpp and the instructions given for AutoTester to fill in this file with the calls to your SPA (SPA.lib).
 
 The folder “StartupSPASolution\Tests” contains your SIMPLE code files and query files, in the format specified in the AutoTester documentation.This project depends on SPA project (SPA.lib) and on AutoTester library. The sample already contains the AutoTester libraries (under StartupSPASolution\lib).
@@ -157,8 +155,7 @@ To build (compile + link) your AutoTester, right click the project AutoTester in
 
 Important: The 'main' method is located in the AutoTester library (which is already linked in the Autotester project). Therefore, you should not change the AutoTester source files to add a method main. 
 
-<!-- TODO: 'earlier' link not working... check this -->
-To run the AutoTester from a command prompt (as explained [earlier](https://docs.google.com/document/d/1rHOVYE-doWU20iI_IE8m-tJKGEZdGO46g2pMG3OVRbs/edit#heading=h.knqm4c1f5lsk)), navigate to the executable file and input: 
+To run the AutoTester from a command prompt, navigate to the executable file and input: 
 
 > AutoTester ..\Tests\Sample_source.txt ..\Tests\Sample_queries.txt ..\Tests\out.xml
 
