@@ -18,7 +18,7 @@ Related page: [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-S
 
 ## Slides for Tools Lab (To be conducted in Week 2)
 
-[CS3203-TOOLS-AY2019_20 S2.pdf](tree/master/Slides_for_Tools_Lab)
+[CS3203-TOOLS.pdf](../tree/master/Slides_for_Tools_Lab)
 
 ## Sample SIMPLE source program for testing Iteration 1 parser (included in the Startup Solutions)
 
