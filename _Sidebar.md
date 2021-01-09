@@ -4,7 +4,7 @@
 [**Team formation**](Team-formation)
 
 [**Tools**](Tools)
-* [Downloads (updated week 2)](wiki/Downloads-(updated-week-2))
+* [Downloads (updated week 2)](Downloads-(updated-week-2))
 * [Windows Startup SPA Solution](wiki/Windows-Startup-SPA-Solution)
 * [Cross-platform Startup SPA Solution](wiki/Cross-platform-Startup-SPA-Solution)
 * [Version Control System and Code Repository](wiki/Version-Control-System-and-Code-Repository)
