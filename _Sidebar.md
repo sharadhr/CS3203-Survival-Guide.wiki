@@ -1,5 +1,5 @@
 <!-- TODO: change links with repository change -->
-[**Home**](wiki)
+[**Home**](.)
 
 [**Team formation**](wiki/Team-formation)
 
