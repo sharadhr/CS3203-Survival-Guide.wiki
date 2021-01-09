@@ -55,7 +55,7 @@
 
 1. **Code**: Create one folder, named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with Autotester) that we will build, run and test.
 2. **Test Cases**: Create one folder, named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e.g., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
-3. Place the report and the two folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 Code**.
+3. Place the two folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 Code**.
 4. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
 5. Each team should submit only **one** copy of the code. For multiple submissions received from the same team, we will mark the most recent one.
 6. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
@@ -69,7 +69,7 @@
 
 **Submission**:
 
-1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).) The PDF file should include **the team number**, as well as **the full names and matriculation numbers of the team members.**. (We may need to contact you during testing).
+1. **Report Draft**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).) The PDF file should include **the team number**, as well as **the full names and matriculation numbers of the team members.**. (We may need to contact you during testing).
 2. Submit the archive to **LumiNUS -\> CS3203 -\> Files -\> Student Submission -\> Iteration 1 Report Draft**.
 5. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
 6. Each team should submit only **one** copy of the report.
