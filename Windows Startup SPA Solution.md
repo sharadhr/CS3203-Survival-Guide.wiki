@@ -55,7 +55,7 @@ When you start your installation you will be asked to choose what to install. Yo
 
 ## 1.2. Installing QT Framework 
 
-If you plan to use the simple GUI we provide to help you system-test your SPA as early as possible in an user-friendly way, you should install QT **before** coming to the Tools lab. Note that the usage of the use of the GUI is not mandatory for your final SPA testing. You can modify these GUI according to your need. Well-designed and highly functional GUIs might receive bonus marks. 
+If you plan to use the simple GUI we provide to help you system-test your SPA as early as possible in an user-friendly way, you should install QT **before** coming to the Tools lab. Note that the usage of the use of the GUI is **not mandatory** for your final SPA testing. You can modify these GUI according to your need. Well-designed and highly functional GUIs might receive bonus marks. 
 
 <!-- TODO: mirrors link not working... check this -->
 * Download QT 5.11.1 from one of the [mirrors](https://download.qt.io/archive/qt/5.11/5.11.1/) or from the following [Google drive folder](https://drive.google.com/drive/folders/1FOkwrlMv4fiSx2Z_CbJFnfgmlVJS3wpT?usp=sharing) which may be faster to download.

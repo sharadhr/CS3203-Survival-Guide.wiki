@@ -60,7 +60,7 @@
 5. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
 6. Each team should submit only **one** copy of the code. For multiple submissions received from the same team, we will mark the most recent one.
 7. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
-8. This iteration accounts for 20% of the final grade. See [**Section 9**](#9-rough-marking-scheme) for the rough marking scheme.
+8. This iteration accounts for 15% of the final grade. See [**Section 9**](#9-rough-marking-scheme) for the rough marking scheme.
 
 **Late Submission Policy:**
 * Penalty for **code** submission within 24 hours after the deadline: 15 points (out of 100)

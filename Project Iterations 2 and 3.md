@@ -90,7 +90,7 @@ Here is a list of suggested activities for this revision stage:
 
 # Iteration 2 Submission Instructions
 
-**_Deadline_: Fri, 20 Mar, 2pm.**                      
+**_Deadline_: Mon, 22 Mar, 2pm.**                      
 
 **Submission:**
 
@@ -105,7 +105,7 @@ Here is a list of suggested activities for this revision stage:
 **Late Submission Policy:**
 
 Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 25)
-We will **not** accept your report after **2pm on 21 Mar**.
+We will **not** accept your report after **Tue, 23 Mar, 2pm**.
 
 # 1. The scope of implementation in Iteration 2
 
@@ -319,7 +319,7 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 
 # Iteration 3 Submission Instructions
 
-**_Deadline_: Mon, 13 Apr, 8am.**
+**_Deadline_: Fri, 16 Apr, 2pm.**
 
 **Submission**:
 
@@ -331,13 +331,13 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 6. Each team should submit only one copy of the report and code. For multiple submissions received from the same team, we will mark the most recent one.
 7. Your code submitted on LumiNUS will be reviewed and graded. The grade for this code review counts towards the final grade.
 8. You are required to give a project presentation in Week 13. See [**Appendix B**](#appendix-b-guidelines-for-luminus-submission-and-presentation-for-iteration-3) for guidelines. A schedule will be posted in LumiNUS one week before.
-9. This iteration accounts for 40% of the final grade. See [**Section 6**](#6-rough-marking-scheme) below for details.
+9. This iteration accounts for 45% of the final grade. See [**Section 6**](#6-rough-marking-scheme) below for details.
 
 **Late Submission Policy:**
 
 * Penalty for report submission within 24 hours after the deadline: 2 points (out of 40)
 * Penalty for code submission within 24 hours after the deadline: 6 points (out of 40)
-* We will not accept your report and/or code after **8am on 14 Apr**. If you do not submit before **8am on 14 Apr your score for Iteration 3 will be 0**. 
+* We will not accept your report and/or code after **Sat, 17 Nov, 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
 
 # 4. Suggested scope of implementation in Iteration 3
 
@@ -379,7 +379,7 @@ Do not forget to update the write-up on the extensions and the documentation for
 
 # 6. Rough marking scheme
 
-Iteration 3 accounts for **40%** of the final grade. The maximum mark for Iteration 3 is **40** marks: **23** from AutoTester Evaluation, **5** from Report, **2** from Code Review, **6** from Presentation and **4** from Extensions. (Weightage is subject to change without prior notice.)
+Iteration 3 accounts for **45%** of the final grade. The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation, **5** from Report, **2** from Code Review, **6** from Presentation and **4** from Extensions. (Weightage is subject to change without prior notice.)
 
 ## 6.1 AutoTester Evaluation
 
