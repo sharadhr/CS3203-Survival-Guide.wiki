@@ -58,7 +58,7 @@ The following are sample workflows that you can use for Github Actions.
 5. If you are building on Linux for GitHub Actions, you should also add the line at line 4 of Team00/Code00/src/autotester/CMakeLists.txt:
 target_link_options(autotester PUBLIC "-no-pie")
 
-# 4. Other CI tools
+# 3. Other CI tools
 
 If you wish to automate additional processes such as testing, please make use of other CI tools instead, such as TravisCI or AppVeyor.
 
