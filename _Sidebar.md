@@ -1,7 +1,7 @@
 <!-- TODO: change links with repository change -->
 [**Home**](.)
 
-[**Team formation**](wiki/Team-formation)
+[**Team formation**](Team-formation)
 
 [**Tools**](wiki/Tools)
 * [Downloads (updated week 2)](wiki/Downloads-(updated-week-2))
