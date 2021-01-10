@@ -25,25 +25,6 @@
     * 9.1 [AutoTester Evaluation](#91-autotester-evaluation)
     * 9.2 [Additional Notes](#92-additional-notes)
 * [Appendix A: Project Report Format](#appendix-a-project-report-format)
-    * 1\. [Scope of the prototype implementation](#1-scope-of-the-prototype-implementation)
-    * 2\. [Development plan](#2-development-plan)
-    * 3\. [SPA design](#3-spa-design)
-        * 3.1 [Overview](#31-overview)
-        * 3.2 [Design of SPA components](#32-design-of-spa-components)
-        * 3.3 [Component interactions](#33-component-interactions)
-    * 4\. [Documentation and coding standards](#4-documentation-and-coding-standards)
-    * 5\. [Testing](#5-testing)
-        * 5.1 [Test plan](#51-test-plan)
-        * 5.2 [Examples of test cases of different categories](#52-examples-of-test-cases-of-different-categories)
-    * 6\. [Discussion](#6-discussion)
-    * 7\. [Documentation of abstract APIs](#7-documentation-of-abstract-apis)
-        * 7.1 [VarTable](#71-vartable)
-        * 7.2 [ProcTable](#72-proctable)
-        * 7.3 [AST](#73-ast)
-        * 7.4 [Follows, Follows*](#74-follows-follows)
-        * 7.5 [Parent, Parent*](#75-parent-parent)
-        * 7.6 [Modifies for assignment statements](#76-modifies-for-assignment-statements)
-        * 7.7 [Uses for assignment statements](#77-uses-for-assignment-statements)
 * [Appendix B: Guidelines for LumiNUS Submission](#appendix-b-guidelines-for-luminus-submission)
 * [Appendix C: Running check-submission.py](#appendix-c-running-check-submissionpy)
 
@@ -456,95 +437,7 @@ The failed test cases will be analyzed to identify the number of unique errors a
 
 # Appendix A: Project Report Format
 
-# 1. Scope of the prototype implementation
-
-Indicate whether you have met basic requirements for the prototype described in the assignment.
-
-Describe here any bonus features you have implemented.
-
-# 2. Development plan     
-
-Plan the tasks and activities for each team member. Activity is a smaller work unit than Task. For example, you may have an activity such as testing the interface to AST. Tasks consist of activities. Define activities of a size that you feel comfortable planning with. **Indicate when each activity is carried out by whom** and **explain the rationale behind your plan.**
-
-![figure-16](images/fig16.png)
-
-# 3. SPA design
-
-## 3.1 Overview
-
-Give an overview of your main SPA components and briefly describe the way they interact. Do not repeat information from the course materials. Use UML diagrams when needed.
-
-## 3.2 Design of SPA components
-
-Describe your main SPA component in detail. Include at least the following information:
-
-1. **SPA Source Processor design**: Describe how you parse and validate SIMPLE source code. Explain when and how your PKB is populated by Parser / Design Extractor.
-2. **PKB design**: Explain the structure of your PKB, as well as when and how it is used.
-3. **Query processing**: Explain how you parse and validate the queries, the data representation for the queries, and how you evaluate the queries.
-
-## 3.3 Component interactions
-
-Include any UML diagram that you have found useful. For each diagram, explain how you have used it (e.g., in project planning, communication, test planning or in other situations), and comment on the value it has added to your project.
-
-# 4. Documentation and coding standards
-
-* Summarize your naming conventions and other standards you have adopted for documenting abstract APIs.
-* State the coding standards adopted by your team.
-* Comment on what you have done to enhance the correspondence between abstract APIs, and their concrete API counterparts (C++ classes).
-
-# 5. Testing
-
-Describe your approach to testing. Comment on the testing experience gained from this project. Be sure that you understand the role of the given AutoTester, integrate it with your SPA, and use it to automate regression testing throughout the project.
-
-## 5.1 Test plan
-
-Your test plan should explain the activities you have conducted during all phases of testing and describe when (or how often) these activities were conducted throughout this iteration. Focus more on System testing and explain how you have designed your testcases to cover the SPA requirements. Also, explain about the process used to run these testcases (regression testing, any scripts, bug tracking, etc).
-
-## 5.2 Examples of test cases of different categories
-
-(This is in addition to the system acceptance tests you submit with your SPA code.)
-
-* Unit Testing
-    1. Provide TWO samples of specific unit test cases for SPA Source Processor, and two for Query Processor.
-    2. If you have used assertions, describe how and show examples.
-* System (Validation) Testing
-    1. Provide TWO sample test cases in the AutoTester format.
-
-Document each test case in a standard way as follows:
-
-*Test Purpose*:  Explain what you intend to test in this test case.
-
-*Required Test Inputs*: Explain what program module (or the whole system) you test and what input must be fed to this test case.
-
-*Expected Test Results*:  Specify the expected results for this test case.
-
-# 6.  Discussion
-
-Free format. Here are examples of issues that you might address:
-
-(Do not feel obliged to address all of them and you can discuss issues not mentioned here.)
-
-* What worked fine for you? What was a problem?
-* What would you do differently if you were to start the project again?
-* What management lessons have you learned?
-
-# 7. Documentation of abstract APIs
-
-Write APIs for the design abstractions listed below. After drafting your initial APIs, refine, simplify and consolidate your APIs.
-
-## 7.1 VarTable
-## 7.2 ProcTable
-## 7.3 AST
-## 7.4 Follows, Follows*
-## 7.5 Parent, Parent*
-## 7.6 Modifies for assignment statements
-## 7.7 Uses for assignment statements
-
-Comments:
-
-* APIs for Follows, Follows\*, Parent, Parent\* can be defined separately from AST, or as part of AST API.
-* Please follow the examples from the course materials to document your API. Remember to use **abstract types**, and describe **normal and abnormal behaviors**.
-* Appendix might contain the answers for Section 3 of this document (Discover Abstract APIs for design abstractions).
+Please use the [report template](../tree/main/report-template/report-template.docx) for the format required.
 
 # Appendix B: Guidelines for LumiNUS Submission
 
