@@ -336,13 +336,9 @@ Full SPA requirements as described in the Wiki page Full SPA requirements.
 * System testing for your full SPA
 
 ## 4.2 Extensions
-Students should implement and test in Iteration 3 the extensions of the SPA proposed in Iteration 2. Minor changes to the proposed definition are allowed. Present the details in the report, and submit your code and test cases together with Iteration 3 of the SPA.
-
-Alternatively, students might choose to implement the extension proposed in [Appendix B](#appendix-b-example-of-extension-definition), instead of the proposed extension. Please let your consultation tutor know about your decision.
+Students should implement and test in Iteration 3 the extensions of the SPA proposed in [Appendix B](#appendix-b-example-of-extension-definition). Present the details in the report, and submit your code and test cases together with Iteration 3 of the SPA.
 
 Once the extension is implemented, your system should still follow (and work accordingly) to the main specification of the SPA. **Extensions should only add functionalities, not change functionalities.**
-
-Note that the complexity of the proposed extension might vary from team to team. Your TA will advise you regarding the complexity of your extension. Different complexities will translate into different number of marks awarded to the team (if defined and implemented correctly).
 
 ## 4.3 Constraints
 
