@@ -41,7 +41,7 @@
 
 **Submission**:
 
-1. **Report Draft**: Prepare your shared report document (e.g. OneDrive / Google Docs) and provide the URL for your tutor for comment/edit access.
+1. **Report Draft**: Prepare your shared report document (e.g. OneDrive / Google Docs) and provide the URL for your tutor for comment/edit access. It is recommended to place the report draft in your team channel on Microsoft Teams.
 
 **Late Submission Policy:**
 * Penalty for **report draft** submission after the deadline: 10 points (out of 100)
