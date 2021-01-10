@@ -254,7 +254,7 @@ Refer to Section 8.2 in the [project report template](../raw/main/report-templat
     1. Run system acceptance tests
     2. Write report
 
-You can make use of [sample Iteration 1 sprint](../raw/main/sample-weekly-sprints/sample-weekly-sprints-iteration1.docx).
+You can make use of [sample weekly sprints](../raw/main/sample-weekly-sprints/sample-weekly-sprints-all-iterations.docx) to help plan your iteration phases.
 
 # 5. Testing your prototype
 
