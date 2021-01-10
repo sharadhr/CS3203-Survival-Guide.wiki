@@ -239,7 +239,7 @@ As shown by the grammar, the queries have at most one “such that” and one �
 
 # 3. Discover and document abstract APIs for design abstractions
 
-Refer to Section 8.2 in the [project report template](../tree/main/report-template/report-template.docx).
+Refer to Section 8.2 in the [project report template](../raw/main/report-template/report-template.docx).
 
 # 4. Suggested iteration phases
 
@@ -254,7 +254,7 @@ Refer to Section 8.2 in the [project report template](../tree/main/report-templa
     1. Run system acceptance tests
     2. Write report
 
-You can make use of [sample Iteration 1 sprint](../tree/main/sample-weekly-sprints/sample-weekly-sprints-iteration1.docx).
+You can make use of [sample Iteration 1 sprint](../raw/main/sample-weekly-sprints/sample-weekly-sprints-iteration1.docx).
 
 # 5. Testing your prototype
 
@@ -309,7 +309,7 @@ There is no need to extend the given GUI or implement your own GUI yet. Focus on
 
 # 8. Report Draft
 
-Follow the [Project Report Template](../tree/main/report-template/report-template.docx).
+Follow the [Project Report Template](../raw/main/report-template/report-template.docx).
 
 There is no page limit for the report, and the ideal length highly depends on the writing style of the team. However, having a long report is often a sign of bad report organization. When in doubt, please consult the teaching team for advice.
 
