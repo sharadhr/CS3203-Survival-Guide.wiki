@@ -47,7 +47,11 @@
 4. Each team should submit only **one** copy of the report.
 
 **Late Submission Policy:**
-* Penalty for **report draft** submission after the deadline, or if majority of the sections are not filled up: 10 points (out of 100)
+* Penalty for **report draft** submission after the deadline: 10 points (out of 100)
+
+**Quality Policy:**
+* Penalty for not submitting a draft with quality: 10 points (out of 100)
+* A quality draft should have all the report sections being filled up as required.
 
 # 1.  General requirements for SPA prototype
 
@@ -308,15 +312,15 @@ There is no need to extend the given GUI or implement your own GUI yet. Focus on
 
 # 8. Report
 
-Follow the Project Report Format given in [Appendix A](#appendix-a-project-report-format).
+Follow the [Project Report Template](../tree/main/report-template/report-template.docx).
 
-There is no page limit for the report, and the ideal length highly depends on the writing style of the team. When in doubt, please consult the teaching team for advice.
+There is no page limit for the report, and the ideal length highly depends on the writing style of the team. However, having a long report is often a sign of bad report organization. When in doubt, please consult the teaching team for advice.
 
 Avoid repeating material contained in the Handout. If necessary, simply make a reference to the specific section of the Handout.
 
 # 9. Rough marking scheme
 
-Iteration 1 accounts for **15%** of the final grade. The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation. (Weightage is subject to change without prior notice.)
+Iteration 1 accounts for **15%** of the final grade. The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation. However, not submitting the report draft of a substantial quality before your Week 7 consultation will result in a deduction of 10 marks in Iteration 1. (Weightage is subject to change without prior notice.)
 
 ## 9.1 AutoTester Evaluation
 
