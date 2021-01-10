@@ -315,7 +315,7 @@ There is no page limit for the report, and the ideal length highly depends on th
 
 Avoid repeating material contained in the Handout. If necessary, simply make a reference to the specific section of the Handout.
 
-The report draft will be reviewed by your tutor and/or supertutor so you can perfect your report in subsequent iterations.
+The report draft will be reviewed by your tutor so you can perfect your report in subsequent iterations.
 
 # 9. Rough marking scheme
 
