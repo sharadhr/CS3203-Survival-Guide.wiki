@@ -43,21 +43,20 @@
 7. This iteration accounts for 15% of the final grade. See [**Section 9**](#9-rough-marking-scheme) for the rough marking scheme.
 
 **Late Submission Policy:**
-* Penalty for **code** submission within 24 hours after the deadline: 15 points (out of 100)
+* Penalty for **code & test cases** submission within 24 hours after the deadline: 15 points (out of 100)
 * We will **not** accept your code after **Tue, 23 Feb, 2pm**.
 
-*Report Draft Deadline*: **Week 7 Consultation**
+*Report Draft Deadline*: **Before Week 7 Consultation**
 
 **Submission**:
 
-1. **Report Draft**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).) The PDF file should include **the team number**, as well as **the full names and matriculation numbers of the team members.**. (We may need to contact you during testing).
-2. Submit the archive to **LumiNUS -\> CS3203 -\> Files -\> Student Submission -\> Iteration 1 Report Draft**.
-5. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
-6. Each team should submit only **one** copy of the report.
+1. **Report Draft**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).).
+2. Submit the PDF file to **LumiNUS -\> CS3203 -\> Files -\> Student Submission -\> Iteration 1 Report Draft**.
+3. Prepare your shared report document (e.g. Google Docs) and provide the URL for your tutor for comment/edit access.
+4. Each team should submit only **one** copy of the report.
 
 **Late Submission Policy:**
-* Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 100)
-* We will **not** accept your report after **Wed, 3 Mar, 2pm**.
+* Penalty for **report draft** submission after the deadline, or if majority of the sections are not filled up: 10 points (out of 100)
 
 # 1.  General requirements for SPA prototype
 
