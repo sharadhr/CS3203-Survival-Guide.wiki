@@ -21,29 +21,10 @@
     * 4.3 [Constraints](#43-constraints)
 * 5\. [Report](#5-report)
 * 6\. [Rough marking scheme](#6-rough-marking-scheme)
-* [Appendix A: Project Report Format](#appendix-a-project-report-format)
-    * [Cover page](#cover-page)
-    * 6.1\. [Achievements and problems in this iteration](#61-achievements-and-problems-in-this-iteration)
-    * 6.2\. [Describe project plans](#62-describe-project-plans)
-        * [Plan for the whole project](#plan-for-the-whole-project)
-        * [Plan for this development iteration](#plan-for-this-development-iteration)
-    * 6.3\. [SPA design](#63-spa-design)
-        * 6.3.1 [Overview](#631-overview)
-        * 6.3.2 [Design of SPA components](#632-design-of-spa-components)
-            * a. [Validating program queries](#a-validating-program-queries)
-            * b. [Design and implementation of query evaluator](#b-design-and-implementation-of-query-evaluator)
-        * 6.3.3 [Document important design decisions](#633-document-important-design-decisions)
-    * 6.4\. [Extensions to SPA](#64-extensions-to-spa)
-    * 6.5\. [Coding standards and API development experiences](#65-coding-standards-and-api-development-experiences)
-    * 6.6\. [Testing](#66-testing)
-        * [Describe your test plan for this iteration in detail](#describe-your-test-plan-for-this-iteration-in-detail)
-        * [Provide examples of test cases of different categories](#provide-examples-of-test-cases-of-different-categories)
-    * 6.7\. [Discussion](#67-discussion)
-    * 6.8\. [Abstract API](#68-abstract-api)
-* [Appendix B: Guidelines for LumiNUS Submission and Presentation for Iteration 3](#appendix-b-guidelines-for-luminus-submission-and-presentation-for-iteration-3)
+* [Appendix A: Guidelines for LumiNUS Submission and Presentation for Iteration 3](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3)
     * [LumiNUS Submission](#luminus-submission)
     * [Presentation in Week 13:](#presentation-in-week-13)
-* [Appendix C: Example of Extension Definition](#appendix-c-example-of-extension-definition)
+* [Appendix B: Example of Extension Definition](#appendix-b-example-of-extension-definition)
 
 # Introduction
 
@@ -412,154 +393,7 @@ The extensions are evaluated based on the correctness of the implementation and 
 * The marking process is not mark-for-mark but ranking-based.
 * Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss about such matters.
 
-# Appendix A: Project Report Format
-
-## Cover page
-
-CS3203, date
-
-Project team: team# &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Consultation Hour:
-
-Team members:
-
-Group-PKB:
-
-name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; matric number&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; e-mail
-
-Group-PQL:
-
-name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; matric number&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; e-mail
-
-## 6.1. Achievements and problems in this iteration
-
-* The scope of SPA implemented in this iteration (SIMPLE and PQL grammars).
-* Any special achievements and/or problems.
-
-## 6.2. Describe project plans    
-
-Describe your plan for the whole project, for this development iteration and the timeline of the activities conducted. 
-
-### Plan for the whole project
-
-Plan your task assignment during the project. **Tasks** correspond to considerably large work units such as: design parser for subset of SIMPLE, design PKB API, etc. Define tasks of such size that you feel comfortable with planning. Indicate when each activity is carried out by whom and **explain the rationale behind your plan**.
-
-![figure-10](images/fig10.png)
-
-### Plan for this development iteration
-
-Plan your activity assignment during this development iteration. **_Activity_** is a smaller work unit than task, for example, you may have an activity such as test interface to AST. Tasks consist of activities. Define activities of such size that you feel comfortable with planning. Remember to set deadlines for the activities and include them in your plan.
-
-![figure-11](images/fig11.png)
-
-## 6.3. SPA design
-
-### 6.3.1 Overview
-
-Give an overview of your main SPA components and describe the way they interact. Do not repeat information from the Wiki page. If you use a similar design with the one presented in the Wiki page, explain only the parts that are different or not fully included in the Wiki page.
-
-Use UML diagrams when needed. For each diagram that you draw, explain how you used it (e.g., in project planning, communication, test planning or in other situations), and comment on the value a diagram added to your project.
-
-**_Hint_**: Refine UML sequence diagrams given in examples into more detailed sequence diagrams showing communication between SPA functional components and specific data abstractions in PKB.
-
-### 6.3.2 Design of SPA components
-
-Describe your main SPA component in detail and the important design decisions. Include at least the following information:
-
-* SPA front-end design - Describe how you parse and validate SIMPLE source code. Explain when and how you populate your PKB (design extractor).
-* PKB design - Explain your PKB structure and when/how PKB is used.
-* Query processing - Include at least the following:
-
-#### a. Validating program queries
-
-Describe query validation rules, only in case there is some difference as compared to what you described in your previous assignment. An example of query validation rule is: “checking if all relationships have correct number and types of arguments, as defined in PQL grammar in the Wiki page”. DO NOT provide procedural description (pseudocode) of how Query Pre-processor checks the rules.
-
-If you use a table-driven approach to query validation – show the structure of your tables.
-
-#### b. Design and implementation of query evaluator
-
-* Describe data representation for program queries.
-* Describe your strategy for Basic Query Evaluation (BQE).
-* Describe optimizations.
-* Discuss detailed design decisions regarding BQE and optimizations.
-
-### 6.3.3 Document important design decisions
-
-You may include the documentation of your design decision in the description of the SPA components (Section 3.2), or as a separate subsection.
-
-Follow guidelines in lecture notes and in-class activities to analyze, justify and document detailed design decisions. Pay attention to clarity of the description.
-
-Address detailed design decisions related to data representations for design abstractions (ADTs) in PKB, any other solutions to speed up access to information stored in PKB, algorithms to fetch data from PKB during query evaluation, and any other issues that you consider important, except query evaluation (which is addressed in separate section).
-
-Design patterns provide standardized solutions to design problems. By applying a design pattern, you usually win more flexibility, but an overall program solution may be more complex to work with. Always evaluate carefully the trade-offs involved in terms of expected benefits and the cost of applying a design pattern. Apply a design pattern only if the benefits outweigh the cost.
-
-If you have applied design patterns in implementing SPA, document them in this section:
-
-* Explain the design problem and pattern you applied.
-* Document expected benefits and costs of applying a design pattern.
-* Document the actual benefits and costs of a design pattern that you experienced in the project after applying it.
-
-## 6.4. Extensions to SPA
-
-This section describes the extensions proposed. The section should contain the **definition** of the extensions, a brief overview of the **implementation challenges** (and how they affect the SPA components), the **schedule** for implementing the extension, and the **test plan** to ensure that the extension is correctly implemented.
-
-## 6.5. Coding standards and API development experiences
-
-1. Briefly state (or provide a reference) what kind of coding standards are adopted by your team.
-2. Comment on how you used abstract PKB API to guide design of relevant C++ classes and how you keep abstract and concrete PKB API in sync with other.
-
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. Do you use same naming conventions in abstract PKB API and your C++ program?
-
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b. Do you use typdef to map type names used in abstract PKB API to C++ types?
-
-3. Comment on any experiences - problems and benefits - that you observed working from abstract PKB API towards C++ program.
-
-## 6.6. Testing
-
-Be sure that you understand the role of Autotester released to you, integrate it with your SPA, and use it to automate regression testing throughout the project.
-
-#### Describe your test plan for this iteration in detail
-
-Your test plan should explain the activities you have conducted during all phases of testing and describe when (or how often) these activities were conducted throughout this iteration. Focus more on System testing and explain how you have designed your testcases to cover the SPA requirements. Also, explain about the process used to run these testcases (regression testing, any scripts, bug tracking, etc).
-
-#### Provide examples of test cases of different categories
-
-1. Unit testing:
-    
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. Provide TWO samples of specific unit test cases for PKB and TWO test cases for PQL.
-
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. If you used assertions, show examples.
-
-2. Integration testing
-
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. Show communication among SPA components using UML sequence diagrams. Use sequence diagrams to plan integration testing and to indicate which component integrations you have tested.
-
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. Provide TWO sample integration test cases.
-
-3. System testing
-
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; a. Provide TWO sample test cases in AutoTester format.
-
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; b. Explain in detail your testing strategies, any testing scripts you have used, and your bug tracking methodology.
-
-**Document each test case in standard way as follows:**
-
-_Test Purpose_:  Explain what you intend to test in this test case.
-
-_Required Test Inputs_: Explain what program module (or the whole system) you test and what input must be fed to this test case.
-
-_Expected Test Results_:  Specify the results to be produced when you run this test case.
-
-_Any Other Requirements_: Describe any other requirements for running this test case; for example, to run a test case for a program module in isolation from the rest of the system, you may need to implement a simulated environment to call the test case. 
-
-## 6.7. Discussion
-
-Discuss problems encountered that affected project schedule.  In which areas do you plan to improve in the next iteration/next project?  Discuss any other project experiences and issues.
-
-## 6.8. Abstract API
-
-Include up to date documentation of your abstract APIs for PKB.
-
-# Appendix B: Guidelines for LumiNUS Submission and Presentation for Iteration 3
+# Appendix A: Guidelines for LumiNUS Submission and Presentation for Iteration 3
 
 ## LumiNUS Submission
 
@@ -624,7 +458,7 @@ What to cover during the presentation:
 * Do NOT present things we already know from the Wiki page (e.g., what is SPA). You do not need to explain the design of every single component unless there is something special you want to tell us.
 * Basically, you should make use of the presentation to sell your SPA and convince us that your hard work this semester deserves a good grade. Therefore, concentrate mainly on your achievements and those special features of your SPA.
 
-# Appendix C: Example of Extension Definition
+# Appendix B: Example of Extension Definition
 
 **Inter-procedural Affects and Affects\***
 
