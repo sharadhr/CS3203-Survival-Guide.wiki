@@ -24,9 +24,8 @@
 * 9\. [Rough marking scheme](#9-rough-marking-scheme)
     * 9.1 [AutoTester Evaluation](#91-autotester-evaluation)
     * 9.2 [Additional Notes](#92-additional-notes)
-* [Appendix A: Project Report Format](#appendix-a-project-report-format)
-* [Appendix B: Guidelines for LumiNUS Submission](#appendix-b-guidelines-for-luminus-submission)
-* [Appendix C: Running check-submission.py](#appendix-c-running-check-submissionpy)
+* [Appendix A: Guidelines for LumiNUS Submission](#appendix-a-guidelines-for-luminus-submission)
+* [Appendix B: Running check-submission.py](#appendix-b-running-check-submissionpy)
 
 # Submission Instructions
 
@@ -434,11 +433,7 @@ The failed test cases will be analyzed to identify the number of unique errors a
 * Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss about such matters.
 * Code Review will be conducted on your system and the comments will be sent to you. It will be counted towards your marks for Iteration 3 so please remember to address the comments by then.
 
-# Appendix A: Project Report Format
-
-Please use the [report template](../tree/main/report-template/report-template.docx) for the format required.
-
-# Appendix B: Guidelines for LumiNUS Submission
+# Appendix A: Guidelines for LumiNUS Submission
 
 For your convenience (optional, not mandatory), we have provided a python script which will perform some (not all) of the submission requirements. The python script and its accompanying instructions are as described in [Appendix C](#appendix-c-running-check-submissionpy). Nonetheless, you are responsible for ensuring that your submission adheres to the guidelines.
 
@@ -492,7 +487,7 @@ Please do not include any unnecessary files such as temporary files or binaries:
 * Please use the **sample SIMPLE code** from the [Downloads (updated week 2)](Downloads-(updated-week-2)) page to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
 * If the SPA does not return an answer for a PQL query after **5,000ms**, we assume an 'infinite loop' situation and the test case is considered failed.
 
-# Appendix C: Running check-submission.py
+# Appendix B: Running check-submission.py
 
 You may wish (optional, not mandatory) to run a python script to check if your submission adhered to the basic requirements of our guidelines. It will check for existence of certain required items and check of non-existence of certain excluded items according to out guidelines.  This is a tool to help you check your submission and you are still responsible for your submission.  
 
