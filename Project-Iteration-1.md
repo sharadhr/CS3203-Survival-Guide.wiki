@@ -248,7 +248,7 @@ As shown by the grammar, the queries have at most one “such that” and one �
 
 # 3. Discover and document abstract APIs for design abstractions
 
-Also see [Section 7](#7-documentation-of-abstract-apis) in Project Report Format in [Appendix A](#appendix-a-project-report-format).
+Also see Project Report Format in [Appendix A](#appendix-a-project-report-format).
 
 To help you discover your APIs for PKB and Query Evaluator, you may start by answering the following questions. In each sub-section below, describe in plain English how SPA components work with design abstractions, following examples in the course materials. Please do not include your answers in your report (you may attach them in the Appendix).
 
