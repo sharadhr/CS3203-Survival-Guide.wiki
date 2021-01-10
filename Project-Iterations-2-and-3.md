@@ -79,7 +79,7 @@ Here is a list of suggested activities for this revision stage:
 
 **Submission:**
 
-1. **Report**: Create a PDF file, named **Team<XX>.pdf**, where <XX> is your team number. (Project report format guidelines are provided in **Appendix A**.) The PDF file should include **the team number**, as well as **the full names, and email addresses of the team members.**
+1. **Report**: Create a PDF file, named **Team<XX>.pdf**, where <XX> is your team number. The PDF file should include **the team number**, as well as **the full names, and email addresses of the team members.**
 2. Submit Report to LumiNUS -> Files -> Student Submission -> Iteration 2.
 3. Each team should submit only **one** copy of the report. For multiple submissions received from the same team, we will mark the most recent one.
 4. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
@@ -264,7 +264,7 @@ The two main factors that have to do with effective query evaluation are (i) the
 
 ## 1.5 Extensions
 
-Students have to propose and formally define extensions of SPA. You are free to extend any part of the specification (SIMPLE source code, design abstractions, PQL specification) and / or the GUI. An example of an extension of the specification can be found at the end of this document in [Appendix C](#appendix-c-example-of-extension-definition). Note that this example is rather complex. You are not expected to propose similarly complex extensions. As for the GUI, possible extensions include (but are not limited to) display of information about the design entities, query history, and execution of the source program.
+Students have to propose and formally define extensions of SPA. You are free to extend any part of the specification (SIMPLE source code, design abstractions, PQL specification) and / or the GUI. An example of an extension of the specification can be found at the end of this document in [Appendix B](#appendix-b-example-of-extension-definition). Note that this example is rather complex. You are not expected to propose similarly complex extensions. As for the GUI, possible extensions include (but are not limited to) display of information about the design entities, query history, and execution of the source program.
 
 The proposal for such an extension should be discussed with the consultation tutor before the submission. The proposed extension should be defined and explained in **Iteration 2**, and fully implemented by the team (code and test cases) by the end of **Iteration 3**.
 
@@ -308,14 +308,14 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 
 **Submission**:
 
-1. **Report**: Create a PDF file, named Team<XX>.pdf, where <XX> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format) at the end of this document.) The PDF file should include **the team number**, as well as **the full names, email addresses and phone numbers of the team members.** (We may need to contact you during testing.)
+1. **Report**: Create a PDF file, named Team<XX>.pdf, where <XX> is your team number. The PDF file should include **the team number**, as well as **the full names, email addresses of the team members.** (We may need to contact you during testing.)
 2. **Code**: Create one folder, named **Code<XX>**, where <XX> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with AutoTester) that we will build, run and test. Include here the code for the extensions.
 3. **Test Cases**: Create one folder, named "Tests<XX>", where <XX> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should cover full (basic + advanced) SPA requirements.
 4. Place the report and the Code and Test folders in another folder named **Team<XX>**, and archive it in a file named **Team<XX>.zip**. Submit the archive via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3**.
-5. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission-and-presentation-for-iteration-3).
+5. Detailed guidelines for LumiNUS submission are given in [**Appendix A**](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3).
 6. Each team should submit only one copy of the report and code. For multiple submissions received from the same team, we will mark the most recent one.
 7. Your code submitted on LumiNUS will be reviewed and graded. The grade for this code review counts towards the final grade.
-8. You are required to give a project presentation in Week 13. See [**Appendix B**](#appendix-b-guidelines-for-luminus-submission-and-presentation-for-iteration-3) for guidelines. A schedule will be posted in LumiNUS one week before.
+8. You are required to give a project presentation in Week 13. See [**Appendix A**](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3) for guidelines. A schedule will be posted in LumiNUS one week before.
 9. This iteration accounts for 45% of the final grade. See [**Section 6**](#6-rough-marking-scheme) below for details.
 
 **Late Submission Policy:**
@@ -338,7 +338,7 @@ Full SPA requirements as described in the Wiki page Full SPA requirements.
 ## 4.2 Extensions
 Students should implement and test in Iteration 3 the extensions of the SPA proposed in Iteration 2. Minor changes to the proposed definition are allowed. Present the details in the report, and submit your code and test cases together with Iteration 3 of the SPA.
 
-Alternatively, students might choose to implement the extension proposed in [Appendix C](#appendix-c-example-of-extension-definition), instead of the proposed extension. Please let your consultation tutor know about your decision.
+Alternatively, students might choose to implement the extension proposed in [Appendix B](#appendix-b-example-of-extension-definition), instead of the proposed extension. Please let your consultation tutor know about your decision.
 
 Once the extension is implemented, your system should still follow (and work accordingly) to the main specification of the SPA. **Extensions should only add functionalities, not change functionalities.**
 
