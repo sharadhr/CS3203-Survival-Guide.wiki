@@ -274,7 +274,7 @@ Note that the complexity of the proposed extension might vary from team to team.
 Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation.
 
 # 2. Report
-Structure your report as described in [Appendix A](#appendix-a-project-report-format).
+Structure your report as described in [Project Report Template](../tree/main/report-template/report-template.docx).
 
 Your report should describe your whole project. You can repeat some information from the previous report so that the report is complete and standalone. (We will NOT check your previous report for information.)
 
@@ -350,7 +350,7 @@ Your solution must be scalable, therefore pre-computing Next*, Affects and Affec
 
 # 5. Report
 
-Follow the Project Report Format given in [Appendix A](#appendix-a-project-report-format) at the end of this document.
+Structure your report as described in [Project Report Template](../tree/main/report-template/report-template.docx).
 
 It is important to make your report clear and readable. Make it as concise as possible, but also complete. Use good examples to illustrate your design.
 
@@ -374,7 +374,7 @@ The failed test cases are analyzed in the same way as Iteration 1.
 
 ## 6.2 Report
 
-The reports are marked based on the same criteria as Iteration 1.
+The reports are marked based on the same criteria as Iteration 2.
 
 ## 6.3 Code Review
 
