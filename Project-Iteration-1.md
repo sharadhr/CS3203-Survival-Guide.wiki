@@ -310,13 +310,15 @@ This section is not a sequence of development activities. It is a checklist of i
 
 There is no need to extend the given GUI or implement your own GUI yet. Focus on developing and testing your SPA functionality.
 
-# 8. Report
+# 8. Report Draft
 
 Follow the [Project Report Template](../tree/main/report-template/report-template.docx).
 
 There is no page limit for the report, and the ideal length highly depends on the writing style of the team. However, having a long report is often a sign of bad report organization. When in doubt, please consult the teaching team for advice.
 
 Avoid repeating material contained in the Handout. If necessary, simply make a reference to the specific section of the Handout.
+
+The report draft will be reviewed by your tutor and/or supertutor so you can perfect your report in subsequent iterations.
 
 # 9. Rough marking scheme
 
