@@ -41,10 +41,7 @@
 
 **Submission**:
 
-1. **Report Draft**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. (Project report format guidelines are provided in [**Appendix A**](#appendix-a-project-report-format).).
-2. Submit the PDF file to **LumiNUS -\> CS3203 -\> Files -\> Student Submission -\> Iteration 1 Report Draft**.
-3. Prepare your shared report document (e.g. Google Docs) and provide the URL for your tutor for comment/edit access.
-4. Each team should submit only **one** copy of the report.
+1. **Report Draft**: Prepare your shared report document (e.g. OneDrive / Google Docs) and provide the URL for your tutor AND super-tutor for comment/edit access.
 
 **Late Submission Policy:**
 * Penalty for **report draft** submission after the deadline: 10 points (out of 100)
