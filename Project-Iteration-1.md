@@ -253,6 +253,8 @@ Refer to Section 8.2 in the [project report template](../tree/main/report-templa
     1. Run system acceptance tests
     2. Write report
 
+You can make use of [sample Iteration 1 sprint](../tree/main/sample-weekly-sprints/sample-weekly-sprints-iteration1.docx).
+
 # 5. Testing your prototype
 
 We will test your SPA at the end of the project using **AutoTester**. Plan for testing (and other quality controls such as reviews), and let quality control be an integral part of your implementation approach. The documentation and AutoTester files that need to be integrated with your submission can be found in LumiNUS -> CS3203 -> Files -> Tools. Alternatively, you may start your implementation from the sample Visual Studio 2019 solution that can be found in LumiNUS -> CS3203 -> Files -> Tools.
