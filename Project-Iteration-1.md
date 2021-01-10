@@ -12,7 +12,7 @@
     * 7.1 [SPA Source Processor and PKB](#71-spa-source-processor-and-pkb)
     * 7.2 [Query Processor](#72-query-processor)
     * 7.3 [User Interface](#73-user-interface)
-* 8\. [Report](#8-report)
+* 8\. [Report Draft](#8-report-draft)
 * 9\. [Rough marking scheme](#9-rough-marking-scheme)
     * 9.1 [AutoTester Evaluation](#91-autotester-evaluation)
     * 9.2 [Additional Notes](#92-additional-notes)
