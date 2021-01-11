@@ -1,5 +1,5 @@
 All teams are required to use Git with the GitHub repo provided.
-The team leader of each team should fill up the form by Mon, 25 Jan: [https://forms.gle/hTzX3jVNTaFUvoDx9](https://forms.gle/hTzX3jVNTaFUvoDx9)
+The team leader of each team should fill up the form by Mon, 25 Jan [here](https://forms.gle/hTzX3jVNTaFUvoDx9).
 
 The information collected is as follows:
 
