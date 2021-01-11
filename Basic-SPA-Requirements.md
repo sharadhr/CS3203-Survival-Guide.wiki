@@ -190,7 +190,7 @@ Program statements are of the following types:
 
 ## 2.2 Statement Numbers
 
-The statements in a SIMPLE program are indexed for easy referencing. The procedure definition does not receive an index. Furthermore, empty lines, “`else`" keywords on a line, curly brackets on a line do not receive an index. The first statement in the program located in the first procedure of the program is statement number 1 (stmt#1). The numbering continues from one procedure to the next. An example of how statements are numbered is shown in [Code 4](#code-4-program-with-multiple-procedures-in-simple) snippet. For simplicity, the statement number is the same with the program line number, and vice-versa.
+The statements in a SIMPLE program are indexed for easy referencing. The procedure definition does not receive an index. Furthermore, empty lines, “`else`" keywords on a line, curly brackets on a line do not receive an index. The first statement in the program located in the first procedure of the program is statement number 1 (stmt#1). The numbering continues from one procedure to the next. An example of how statements are numbered is shown in [Code 4](#code-4-program-with-multiple-procedures-in-simple) snippet. 
 
 ## 2.3 Syntax Grammar of SIMPLE
 
