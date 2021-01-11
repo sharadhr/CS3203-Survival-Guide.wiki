@@ -24,7 +24,7 @@ Related page: [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-S
 
 Note that you will need to remove "\\x" in your source program as it is only used for your understanding.
 
-Related page: [Project Iteration 1#Appendix B](Project-Iteration-1#appendix-b-guidelines-for-luminus-submission)
+Related page: [Project Iteration 1#Appendix A](Project-Iteration-1#appendix-a-guidelines-for-luminus-submission)
 
 ## Python script for checking the format of the submissions (included in the Startup Solutions)
 
