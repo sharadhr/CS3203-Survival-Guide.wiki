@@ -11,7 +11,8 @@
 * [Guidelines on Continuous Integration](Guidelines-on-Continuous-Integration)
     
 [**SPA requirements**](SPA-Requirements)
-* [Basic SPA requirements](Basic-SPA-Requirements)
+* [Basic SPA Requirements](Basic-SPA-Requirements)
+* [Basic SPA Requirements FAQ](Basic-SPA-Requirements-FAQ)
 <!-- * [Full (Basic + Advanced) SPA requirements (Will be released in Recess Week)](SPA-Requirements) -->
 
 [**Project Requirements**](Project-Requirements)
