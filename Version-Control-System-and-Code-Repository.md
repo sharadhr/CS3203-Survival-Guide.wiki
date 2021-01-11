@@ -9,4 +9,4 @@ The information collected is as follows:
         * Linux, Fedora 30, cmake version 3.14.5, GNU Make 4.2.1, g++ (GCC) 9.2.1
         * Mac, macOS Catalina 10.16.2, cmake version 3.16.2, GNU Make 3.81, AppleClang 11.0.0.11000033
 
-We will proceed to set up GitHub repo which contains the chosen startup solution for the team upon receiving such information. Please note that the repository will contain the same files as what is given in [Downloads (updated week 2)](Downloads-(updated-week-2)).
+We will proceed to send you a GitHub Classroom invite to set up your GitHub repository, which contains the chosen startup solution for the team. Please note that the repository will contain the same files as what is given in [Downloads (updated week 2)](Downloads-(updated-week-2)).
