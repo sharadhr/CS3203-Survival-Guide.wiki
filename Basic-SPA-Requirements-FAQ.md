@@ -28,7 +28,7 @@ variable v; Select a pattern a(v, _)
 However, rest assured that this will not be extensively tested.
 <br><br><br>
 
-Q: Can a statement in SIMPLE be spread over multiple lines? For example, is this valid?
+Q: Can a statement or query have multiple whitespace spread over multiple lines? For example, is this valid?
 ```
 procedure A {
     x =
@@ -37,8 +37,12 @@ procedure A {
 ;
 }
 ```
+```
+assign a;
+Select a pattern a(_, "1                +   y")
+```
 
-A: Yes, it is valid. You should ensure that your parser is able to parse this by recognizing all types of whitespace. In this case, statement 1 refers to "x = 1 + y;".
+A: Yes, it is valid. You should ensure that your parser is able to parse this by recognizing all types of whitespace. In this case, statement 1 refers to "x = 1 + y;", and the query will be valid and returns the answer 1.
 <br><br><br>
 
 Q: According to SIMPLE language rules, procedures have no nesting. Does "no nesting" mean that procedures cannot be defined within other procedures, or does it mean something else?
