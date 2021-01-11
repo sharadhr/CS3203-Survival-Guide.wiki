@@ -55,13 +55,13 @@ procedure A {
 ```
 <br><br><br>
 
-Q: Is it grammatically correct to print a procedure? If so, is it considered nesting if you print yourself?
+Q: Is it grammatically correct to print a procedure? Can we use keywords for procedure names and variable names?
 ```
-procedure A {
-    print A; }
+procedure procedure {
+    print procedure; }
 ```
 
-A: Concrete Syntax grammar (CSG) for SIMPLE program states that the print statement has the syntax of "print var_name". In this case, "print A" is valid and "A" will be parsed as a variable name instead of a procedure name. An additional note is that "procedure names can be the same as variable names" as stated in the grammar rules as well.
+A: Concrete Syntax grammar (CSG) for SIMPLE program states that the print statement has the syntax of "print var_name". In this case, "print procedure" is valid and it will be parsed as a variable name instead of a procedure name. An additional note is that "procedure names can be the same as variable names" as stated in the grammar rules as well. Note that keywords can also be used as variable names and procedure names as well.
 <br><br><br>
 
 Q: Is it grammatically correct to use keywords for synonym names? For example:
