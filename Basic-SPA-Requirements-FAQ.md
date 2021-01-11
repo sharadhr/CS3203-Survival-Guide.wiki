@@ -6,7 +6,7 @@ procedure A {
 ```
 
 A: No, every semicolon do not need to be followed by a newline in SIMPLE. In this case, the program is valid. In fact, statement 1 refers to "x = 1;", statement 2 refers to "y = 3;" and so on.
-<br><br>
+<br><br><br>
 
 Q: Does every semicolon needs to be followed by a newline in PQL? For example, is this valid?
 ```
@@ -26,6 +26,7 @@ assign a;
 variable v; Select a pattern a(v, _)
 ```
 However, rest assured that this will not be extensively tested.
+<br><br><br>
 
 Q: Can a statement in SIMPLE be spread over multiple lines? For example, is this valid?
 ```
@@ -38,6 +39,7 @@ procedure A {
 ```
 
 A: Yes, it is valid. You should ensure that your parser is able to parse this by recognizing all types of whitespace. In this case, statement 1 refers to "x = 1 + y;".
+<br><br><br>
 
 Q: According to SIMPLE language rules, procedures have no nesting. Does "no nesting" mean that procedures cannot be defined within other procedures, or does it mean something else?
 
@@ -47,6 +49,7 @@ procedure A {
     procedure B { 
         read num 1; } }
 ```
+<br><br><br>
 
 Q: Is it grammatically correct to print a procedure? If so, is it considered nesting if you print yourself?
 ```
@@ -55,6 +58,7 @@ procedure A {
 ```
 
 A: Concrete Syntax grammar (CSG) for SIMPLE program states that the print statement has the syntax of "print var_name". In this case, "print A" is valid and "A" will be parsed as a variable name instead of a procedure name. An additional note is that "procedure names can be the same as variable names" as stated in the grammar rules as well. 
+<br><br><br>
 
 Q: For Parent*(s1, s2), may I clarify the precise meaning for "nested"? For example, can I say stmt 2 is directly nested inside ProcB, and indirectly nested inside ProcA?
 ```
@@ -66,6 +70,7 @@ procedure ProcB {
 ```
 
 A: No. In full SPA terminology, the word nested refers to the fact that s1 is a container statement and s2 appears directly in the statement list of s1.
+<br><br><br>
 
 Q: May I ask if keywords in SIMPLE are reserved? For example, is this allowed?
 ```
@@ -73,7 +78,9 @@ procedure = 20;
 ```
 
 A: This is ok since there is no ambiguity. Variable and procedure names could be the same as keywords.
+<br><br><br>
 
 Q: Can we use an SQL database to answer queries?
 
 A: No.
+<br><br><br>
