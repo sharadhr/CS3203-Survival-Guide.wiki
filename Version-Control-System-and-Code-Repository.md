@@ -3,7 +3,6 @@ The team leader of each team should fill up the form by Mon, 25 Jan: [https://fo
 
 The information collected is as follows:
 
-* The GitHub IDs of the members of the team
 * The choice of startup solution (Windows or Cross-platform)
     * For Cross-platform, please also state the target environment. The target environment is the environment that we will use to test your code. It is your team's responsibility to test your code's on chosen target platform. We will only accept the following platforms for testing. You may choose between the following:
         * Windows Visual Studio (CMake Project)
