@@ -281,7 +281,7 @@ x
 y
 ```
 
-3. The statements are indexed. To make things simple, the program line number is the same as the statement number. 
+3. The statements are indexed starting from 1, according to 2.2, but the statement numbers are not part of the SIMPLE syntax.
 4. Procedure names can be the same as variable names. 
 5. Logical expressions may only appear as the conditions for while/if statements and they are fully bracketed.
 6. Constants are sequences of digits. If more than one digit, the first digit cannot be 0
