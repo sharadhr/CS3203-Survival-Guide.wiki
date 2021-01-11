@@ -270,8 +270,7 @@ We will test your SPA at the end of the project using **AutoTester**. Plan for t
 # 6. Bonus points
 
 Be sure that you implement well-tested basic functionality of the prototype before you attempt any extension for bonus points.
-
-There are plenty of possible extensions as your prototype implements only a small subset of PQL. On SPA Source Processor side, you could extend SIMPLE and/or add more design abstractions. It is up to you to extend SPA Source Processor, be sure that you also extend PQL and Query Processor accordingly. On Query Processor side, you could add **and** in query specifications.
+If you wish to earn bonus points, you are encouraged to implement the [full BasicSPA requirements](Basic-SPA-Requirements).
 
 Discuss your ideas for bonus points with your consultation tutor before starting to work on them.
 
