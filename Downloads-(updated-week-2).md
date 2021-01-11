@@ -32,4 +32,4 @@ Related page: [Project Iteration 1#Appendix B](Project-Iteration-1#appendix-b-gu
 
 Note that this is outdated for Iteration 1 usage.
 
-Related page: [Project Iteration 1#Appendix C](Project-Iteration-1#appendix-c-running-check-submissionpy)
+Related page: [Project Iteration 1#Appendix B](Project-Iteration-1#appendix-b-running-check-submissionpy)
