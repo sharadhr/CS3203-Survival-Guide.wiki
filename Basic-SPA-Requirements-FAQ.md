@@ -73,6 +73,11 @@ Select Select pattern pattern(Select, _)
 A: Yes, it is valid and your parser should not fail to parse this query.
 <br><br><br>
 
+Q: What should I do if the system faces an invalid SIMPLE source code?
+
+A: Terminate your program without evaluating any queries. You may also choose to display helpful messages in the CLI for your ease of debugging.
+<br><br><br>
+
 Q: For Parent*(s1, s2), may I clarify the precise meaning for "nested"? For example, can I say stmt 2 is directly nested inside ProcB, and indirectly nested inside ProcA?
 ```
 procedure ProcA {
