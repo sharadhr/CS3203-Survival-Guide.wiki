@@ -6,10 +6,7 @@ procedure A {
 ```
 
 A: No, every semicolon do not need to be followed by a newline in SIMPLE. In this case, the program is valid. In fact, statement 1 refers to "x = 1;", statement 2 refers to "y = 3;" and so on.
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
+<br><br>
 
 Q: Does every semicolon needs to be followed by a newline in PQL? For example, is this valid?
 ```
