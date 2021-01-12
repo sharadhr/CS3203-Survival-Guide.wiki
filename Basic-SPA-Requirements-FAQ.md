@@ -25,7 +25,6 @@ or
 assign a;
 variable v; Select a pattern a(v, _)
 ```
-However, rest assured that this will not be extensively tested.
 <br><br><br>
 
 Q: Can a statement or query have multiple whitespace spread over multiple lines? For example, is this valid?
