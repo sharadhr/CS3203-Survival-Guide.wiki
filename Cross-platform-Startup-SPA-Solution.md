@@ -7,7 +7,7 @@
     * 2.2. [Working with cmake in Visual Studio](#22-working-with-cmake-in-visual-studio)
     * 2.3. [Working with cmake in CLion](#23-working-with-cmake-in-clion)
     * 2.4. [Working on macOS using terminal](#24-working-on-macos-using-terminal)
-    * 2.5. [Working on Fedora 28 (Linux) using terminal](#25-working-on-fedora-28-linux-using-terminal)
+    * 2.5. [Working on Fedora 32 (Linux) using terminal](#25-working-on-fedora-32-linux-using-terminal)
 * 3\. [AutoTester Integration and Documentation](#3-autotester-integration-and-documentation)
     * 3.1. [Compiling and running the AutoTester](#31-compiling-and-running-the-autotester)
     * 3.2. [Integration between SPA and AutoTester](#32-integration-between-spa-and-autotester)
@@ -134,12 +134,12 @@ If you don't use Clion and you mainly work in terminal,you can follow the instru
 * cmake ..
 * make -j4
 
-## 2.5. Working on Fedora 28 (Linux) using terminal
+## 2.5. Working on Fedora 32 (Linux) using terminal
 
-If you are an open source fanatic and manage to convince your whole team to switch to Fedora, the instructions are pretty simple for Fedora 28 using GCC:
+If you are an open source fanatic and manage to convince your whole team to switch to Fedora, the instructions are pretty simple for Fedora 32 using GCC:
 
 1. Install all the dependencies:
-$ dnf install cmake make gcc-c++
+# dnf install cmake make gcc-c++
 2. Unzip the cmake project into your desired directory.
 3. Create a new folder called build:
 $ mkdir build
