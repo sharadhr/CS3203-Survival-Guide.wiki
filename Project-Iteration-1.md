@@ -47,7 +47,7 @@
 * Penalty for **report draft** submission after the deadline: 10 points (out of 100)
 
 **Quality Policy:**
-* Penalty for not submitting a draft with quality: 10 points (out of 100)
+* Penalty for not submitting a draft with quality: up to 10 points (out of 100)
 * A quality draft should have all the report sections being filled up as required.
 
 # 1.  General requirements for SPA prototype
