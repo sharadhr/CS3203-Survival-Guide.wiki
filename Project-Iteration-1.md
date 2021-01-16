@@ -239,7 +239,7 @@ As shown by the grammar, the queries have at most one “such that” and one �
 
 # 3. Discover and document abstract APIs for design abstractions
 
-Refer to Section 8.2 in the [project report template](../raw/main/report-template/report-template.docx).
+Refer to [project report template appendix](../raw/main/report-template/report-template.docx).
 
 # 4. Suggested iteration phases
 
