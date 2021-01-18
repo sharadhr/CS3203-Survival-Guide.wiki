@@ -33,7 +33,7 @@ As there are limits for GitHub Actions usage for organizations, and there is cur
 
 3. **Type of platform**: You should also automate build processes on only one target platform.
 
-4. **Events that can trigger workflow**: You should configure all workflow to start after pushing commits or merging a pull request to the remote Git repository’s master branch. You should not configure your workflow to start after any pushes or merges.
+4. **Events that can trigger workflow**: You should configure all workflow to start after pushing commits or merging a pull request to the remote Git repository’s master branch. You should not configure your workflow to start after any pushes or merges to any other branches.
 
 5. **Frequency of triggering workflow**: You should only run your workflow at most twice a day on average. If you are doing triggering your workflow from pushes or merging more than twice a day on average, please execute your workflow on a schedule instead.
 
