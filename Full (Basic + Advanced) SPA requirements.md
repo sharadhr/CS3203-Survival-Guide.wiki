@@ -209,16 +209,16 @@ The statements in a SIMPLE program are indexed for easy referencing. The procedu
 
 ## 2.3 Syntax Grammar of SIMPLE
 
-Once a SIMPLE program is entered through the user interface, the first step of the static program analysis is to parse the program. A program in SIMPLE is correct if it follows all the defined language rules. The rules are defined as a concrete syntax grammar (CSG) . CSG contains rules (or grammar productions) that are written using terminals and non-terminals. Keywords (terminals) are between apostrophes (e.g., ‘procedure’, ‘)’, ‘+’, ‘while’, ‘if’, etc.).  Non-terminals are in lower-casing (e.g. var_name, term, expr, stmt_list, etc).
+Once a SIMPLE program is entered through the user interface, the first step of the static program analysis is to parse the program. A program in SIMPLE is correct if it follows all the defined language rules. The rules are defined as a concrete syntax grammar (CSG) . CSG contains rules (or grammar productions) that are written using terminals and non-terminals. Keywords (terminals) are between apostrophes (e.g., ‘procedure’, ‘)’, ‘+’, ‘while’, ‘if’, etc.).  Non-terminals are in lower-casing (e.g. var\_name, term, expr, stmt\_list, etc).
 
-For example, the grammar for SIMPLE starts with a non-terminal “program”. A program contains one or more procedures. Each procedure is defined using the terminal keyword ‘procedure’, followed by a procedure name (non-terminal proc_name), followed by the keyword ‘{‘, followed by a statement list (non-terminal stmtLst), followed by ‘}’. Non-terminal stmtLst contains one or more statements (stmt), and stmt can be a read, print, call, while, if or assign statement.
+For example, the grammar for SIMPLE starts with a non-terminal “program”. A program contains one or more procedures. Each procedure is defined using the terminal keyword ‘procedure’, followed by a procedure name (non-terminal proc\_name), followed by the keyword ‘{‘, followed by a statement list (non-terminal stmtLst), followed by ‘}’. Non-terminal stmtLst contains one or more statements (stmt), and stmt can be a read, print, call, while, if or assign statement.
 
 ### 2.3.1 Concrete Syntax Grammar (CSG) for SIMPLE
 
 
 **Meta symbols:**
 
-a*     - repetition 0 or more times of a
+a\*     - repetition 0 or more times of a
 
 a+        - repetition 1 or more times of a
 
@@ -232,7 +232,7 @@ LETTER: A-Z | a-z -- capital or small letter
 
 DIGIT: 0-9
 
-NAME: LETTER (LETTER | DIGIT)*  -- procedure names and variables are strings of letters, and digits, starting with a letter
+NAME: LETTER (LETTER | DIGIT)\*  -- procedure names and variables are strings of letters, and digits, starting with a letter
 
 INTEGER: DIGIT+  -- constants are sequences of digits
 
@@ -240,39 +240,39 @@ INTEGER: DIGIT+  -- constants are sequences of digits
 
 program: procedure+
 
-procedure: ‘procedure’ proc_name ‘{‘ stmtLst ‘}’
+procedure: ‘procedure’ proc\_name ‘{‘ stmtLst ‘}’
 
 stmtLst: stmt+
 
 stmt: read | print | call | while | if | assign
 
-read: ‘read’ var_name’;’
+read: ‘read’ var\_name’;’
 
-print: ‘print’ var_name’;’
+print: ‘print’ var\_name’;’
 
-call: ‘call’ proc_name ‘;’
+call: ‘call’ proc\_name ‘;’
 
-while: ‘while’ ‘(’ cond_expr ‘)’ ‘{‘ stmtLst ‘}’
+while: ‘while’ ‘(’ cond\_expr ‘)’ ‘{‘ stmtLst ‘}’
 
-if: ‘if’ ‘(’ cond_expr ‘)’ ‘then’ ‘{‘ stmtLst ‘}’ ‘else’ ‘{‘ stmtLst ‘}’
+if: ‘if’ ‘(’ cond\_expr ‘)’ ‘then’ ‘{‘ stmtLst ‘}’ ‘else’ ‘{‘ stmtLst ‘}’
 
-assign: var_name ‘=’ expr ‘;’
+assign: var\_name ‘=’ expr ‘;’
 
-cond_expr: rel_expr | ‘!’ ‘(’ cond_expr ‘)’ | ‘(’ cond_expr ‘)’ ‘&&’ ‘(’ cond_expr ‘)’ | ‘(’ cond_expr ‘)’ ‘||’ ‘(’ cond_expr ‘)’
+cond\_expr: rel\_expr | ‘!’ ‘(’ cond\_expr ‘)’ | ‘(’ cond\_expr ‘)’ ‘&&’ ‘(’ cond\_expr ‘)’ | ‘(’ cond\_expr ‘)’ ‘||’ ‘(’ cond\_expr ‘)’
 
-rel_expr: rel_factor ‘>’ rel_factor | rel_factor ‘>=’ rel_factor | rel_factor ‘<’ rel_factor | rel_factor ‘<=’   rel_factor | rel_factor ‘==’ rel_factor | rel_factor ‘!=’ rel_factor
+rel\_expr: rel\_factor ‘>’ rel\_factor | rel\_factor ‘>=’ rel\_factor | rel\_factor ‘<’ rel\_factor | rel\_factor ‘<=’   rel\_factor | rel\_factor ‘==’ rel\_factor | rel\_factor ‘!=’ rel\_factor
 
-rel_factor: var_name | const_value | expr
+rel\_factor: var\_name | const\_value | expr
 
 expr: expr ‘+’ term | expr ‘-’ term | term
 
-term: term ‘*’ factor | term ‘/’ factor | term ‘%’ factor | factor
+term: term ‘\*’ factor | term ‘/’ factor | term ‘%’ factor | factor
 
-factor: var_name | const_value | ‘(’ expr ‘)’
+factor: var\_name | const\_value | ‘(’ expr ‘)’
 
-var_name, proc_name: NAME
+var\_name, proc_name: NAME
 
-const_value: INTEGER
+const\_value: INTEGER
 
 
 **Additional rules that cannot be captured by the concrete syntax grammar follow:**
@@ -298,9 +298,9 @@ const_value: INTEGER
 
 expr: expr ‘+’ term | expr ‘-’ term | term
 
-term: term ‘*’ factor | term ‘/’ factor | term ‘%’ factor | factor
+term: term ‘\*’ factor | term ‘/’ factor | term ‘%’ factor | factor
 
-factor: var_name | const_value | ‘(’ expr ‘)’
+factor: var\_name | const\_value | ‘(’ expr ‘)’
 
 A concrete syntax grammar defines the language and its vocabulary. However, sometimes you might need to use abstractions to define a language. In that case, the abstract syntax grammar defines the relationships among different abstractions in a language, without defining the exact vocabulary. For example, an expression (non-terminal expr) in the ASG of SIMPLE may be a plus, minus, times, div, or mod expression or a reference (non-terminal ref). There might be multiple concrete syntax grammars for the same abstract syntax grammar. 
 
@@ -318,7 +318,7 @@ LETTER: A-Z | a-z -- capital or small letter
 
 DIGIT: 0-9
 
-NAME: LETTER (LETTER | DIGIT)* 
+NAME: LETTER (LETTER | DIGIT)\* 
 
 INTEGER: DIGIT+ 
 
@@ -334,23 +334,23 @@ stmt: read | print | call | while | if | assign
 
 read, print: variable
 
-while: cond_expr stmtLst
+while: cond\_expr stmtLst
 
-if: cond_expr  stmtLst stmtLst
+if: cond\_expr  stmtLst stmtLst
 
 assign: variable  expr
 
-cond_expr: rel_expr | not | and | or
+cond\_expr: rel\_expr | not | and | or
 
-not: cond_expr
+not: cond\_expr
 
-and, or: cond_expr cond_expr
+and, or: cond\_expr cond\_expr
 
-rel_expr: gt | gte | lt | lte | eq | neq
+rel\_expr: gt | gte | lt | lte | eq | neq
 
-gt, gte, lt, lte, eq, neq: rel_factor rel_factor
+gt, gte, lt, lte, eq, neq: rel\_factor rel\_factor
 
-rel_factor: variable | constant | expr
+rel\_factor: variable | constant | expr
 
 expr: plus | minus | times | div | mod | ref
 
@@ -387,7 +387,7 @@ AST is a schematic representation in the format of a tree of the SIMPLE program.
 ```
 while (i > 0) {
 
-    x = x + z * 5;
+    x = x + z \* 5;
 
     z  = 2;
 
@@ -490,9 +490,9 @@ A list of basic relationships follows:
 For any statements s1 and s2:
 
 * Follows (s1, s2) holds if they at the same nesting level, in the same statement list (stmtLst), and s2 appears in the program text immediately after s1
-* Follows* (s1, s2) holds if
+* Follows\* (s1, s2) holds if
     * Follows (s1, s2) or
-    * Follows (s1, s) and Follows* (s, s2) for some statement s
+    * Follows (s1, s) and Follows\* (s, s2) for some statement s
 
 Follows* is the transitive closure of Follows. 
 
@@ -503,15 +503,15 @@ For example, in procedure computeCentroid ([Code 5](#code-5-simple-program-used-
 * Follows (1, 2)
 * Follows (4, 5)
 * Follows (5, 10)
-* Follows* (3,10)
-* Follows* (1, 14)
+* Follows\* (3,10)
+* Follows\* (1, 14)
 
 In contrast, the following relationships are false:
 
 * Follows (5, 6)
 * Follows (9, 10)
 * Follows (11, 12)
-* Follows* (12, 14)
+* Follows\* (12, 14)
 
 (Hint: It is useful to check which statement list directly contains the statement mentioned in a relationship.)
 
@@ -522,11 +522,11 @@ In contrast, the following relationships are false:
 For any statements s1 and s2:
 
 * Parent (s1, s2) holds if s2 is directly nested in s1
-* Parent* (s1, s2) holds if
+* Parent\* (s1, s2) holds if
     * Parent (s1, s2) or
-    * Parent (s1, s) and Parent* (s, s2) for some statement s
+    * Parent (s1, s) and Parent\* (s, s2) for some statement s
 
-Parent* is the transitive closure of Parent.
+Parent\* is the transitive closure of Parent.
 
 As in the case of Follows,  number ‘5’ refers to the whole while statement and number ‘10’ refers to the whole if statement for [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries).
 
@@ -535,14 +535,14 @@ For example, in procedure computeCentroid ([Code 5](#code-5-simple-program-used-
 * Parent (5, 8)
 * Parent (10, 11)
 * Parent (10, 13)
-* Parent* (5, 7)
-* Parent* (10, 13)
+* Parent\* (5, 7)
+* Parent\* (10, 13)
 
 The following relationships are false:
 * Parent (2, 3)
 * Parent (4, 7)
 * Parent (9, 5)
-* Parent* (10, 14)
+* Parent\* (10, 14)
 
 (Hint: The first statement should be a container statement, while the second statement should be nested inside the first statement.)
 
@@ -621,24 +621,24 @@ A list of advanced relationships follows:
 For any procedures p and q:
 
 * Calls (p, q) holds if procedure p directly calls q
-* Calls* (p, q) holds if procedure p directly or indirectly calls q , that is:
-    * Calls (p, p1) and Calls* (p1, q) for some procedure p1
+* Calls\* (p, q) holds if procedure p directly or indirectly calls q , that is:
+    * Calls (p, p1) and Calls\* (p1, q) for some procedure p1
     * Calls (p, q) or
 
 For example, in [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries) the following relationships hold (are true):
 
 * Calls (“First”, “Second”)
 * Calls (“Second”, “Third”)
-* Calls* (“First”, “Second”)
-* Calls* (“First”, “Third”)
+* Calls\* (“First”, “Second”)
+* Calls\* (“First”, “Third”)
 
 The following relationships are false (do not hold):
 
 * Calls (“First”, “Third”)
 * Calls (“Second”, “First”)
-* Calls* (“Second”, “First”)
+* Calls\* (“Second”, “First”)
 
-#### f Next/Next*
+#### f Next/Next\*
 
 **Definition:**
 
@@ -647,7 +647,7 @@ Relationship Next defines the control flow:
 For two program lines n1 and n2 in the same procedure:
 
 * Next (n1, n2) holds if n2 can be executed immediately after n1 in some execution sequence
-* Next* (n1, n2) holds if n2 can be executed after n1 in some execution sequence
+* Next\* (n1, n2) holds if n2 can be executed after n1 in some execution sequence
 
 Note that we define control flow (Next) only in the scope of a procedure, not across procedures. Program lines belonging to two different procedures cannot be related by means of relationship Next.
 
@@ -661,21 +661,21 @@ For example, in [Code 5](#code-5-simple-program-used-to-explain-basic-relationsh
 * Next (5, 6)
 * Next (7, 9)
 * Next (8, 10)
-* Next* (1, 2)
-* Next* (1, 3)
-* Next* (2, 5)
-* Next* (4, 3)
-* Next* (5, 5)
-* Next* (5, 8)
-* Next* (5, 12)
+* Next\* (1, 2)
+* Next\* (1, 3)
+* Next\* (2, 5)
+* Next\* (4, 3)
+* Next\* (5, 5)
+* Next\* (5, 8)
+* Next\* (5, 12)
 
 The following relationships are false (do not hold):
 
 * Next (6, 4)
 * Next (7, 10)
 * Next (8, 9)
-* Next* (8, 9)
-* Next* (5, 2)
+* Next\* (8, 9)
+* Next\* (5, 2)
 
 #### g Affects/Affects*
 
@@ -768,10 +768,10 @@ In [Code 9](#code-9-sample-code-for-affects-with-read-statement), Affects (1, 3)
 
 **Definition:** 
 
-Affects* (a1, a2) holds if:
+Affects\* (a1, a2) holds if:
 
 * Affects (a1, a2) or
-* Affects (a1, a) and Affects* (a, a2) for some assignment statement a
+* Affects (a1, a) and Affects\* (a, a2) for some assignment statement a
 
 Consider the following program fragment as an illustration of the basic principle:
 
@@ -779,14 +779,14 @@ Consider the following program fragment as an illustration of the basic principl
 2. v=x;
 3. z=v;
 
-Modification of x in statement 1 affects variable v in statement 2 and modification of v in statement 2 affects use of variable v in statement 3. Hence we have: Affects (1,2), Affects (2,3) and Affects*(1,3).
+Modification of x in statement 1 affects variable v in statement 2 and modification of v in statement 2 affects use of variable v in statement 3. Hence we have: Affects (1,2), Affects (2,3) and Affects\*(1,3).
 
 For example, in [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries) the following relationships hold (are true):
 
-* Affects*(1,4)
-* Affects*(1,10)
-* Affects*(1,11)
-* Affects*(1,12)
+* Affects\*(1,4)
+* Affects\*(1,10)
+* Affects\*(1,11)
+* Affects\*(1,12)
 
 # 4 Query Language (PQL)
 
@@ -810,7 +810,7 @@ Basic queries in PQL contain:
 
 **Meta symbols:**
 
-a*     - repetition 0 or more times of a
+a\*     - repetition 0 or more times of a
 
 a+        - repetition 1 or more times of a
 
@@ -829,9 +829,9 @@ LETTER: A-Z | a-z -- capital or small letter
 
 DIGIT: 0-9
 
-IDENT : LETTER ( LETTER | DIGIT )*
+IDENT : LETTER ( LETTER | DIGIT )\*
 
-NAME : LETTER ( LETTER | DIGIT )*
+NAME : LETTER ( LETTER | DIGIT )\*
 
 INTEGER : DIGIT+
 
@@ -839,18 +839,18 @@ INTEGER : DIGIT+
 
 synonym : IDENT
 
-stmtRef : synonym | ‘_’ | INTEGER
+stmtRef : synonym | ‘\_’ | INTEGER
 
-entRef : synonym | ‘_’ | ‘"’ IDENT ‘"’
+entRef : synonym | ‘\_’ | ‘"’ IDENT ‘"’
 
 
 <br>
 
 **Grammar rules:**
 
-select-cl : declaration* ‘Select’ synonym [ suchthat-cl ]   [ pattern-cl ]
+select-cl : declaration\* ‘Select’ synonym [ suchthat-cl ]   [ pattern-cl ]
 
-declaration : design-entity synonym (‘,’ synonym)* ‘;’
+declaration : design-entity synonym (‘,’ synonym)\* ‘;’
 
 design-entity : ‘stmt’ | ‘read’ | ‘print’ | ‘call’ | ‘while’ | ‘if’ | ‘assign’ | ‘variable’ | ‘constant’ | ‘procedure’
 
@@ -862,11 +862,11 @@ relRef : Follows | FollowsT | Parent | ParentT | UsesS | UsesP | ModifiesS | Mod
 
 Follows : ‘Follows’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-FollowsT : ‘Follows*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
+FollowsT : ‘Follows\*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
 Parent : ‘Parent’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-ParentT : ‘Parent*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
+ParentT : ‘Parent\*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
 UsesS : ‘Uses’ ‘(’ stmtRef ‘,’ entRef ‘)’
 
@@ -876,7 +876,7 @@ ModifiesS : ‘Modifies’ ‘(’ stmtRef ‘,’ entRef ‘)’
 
 ModifiesP : ‘Modifies’ ‘(’ entRef ‘,’ entRef ‘)’
 
-Note: It is semantically invalid to have ‘_’ as the first argument for Modifies and Uses because it is unclear whether ‘_’ stands for a statement or a procedure. 
+Note: It is semantically invalid to have ‘\_’ as the first argument for Modifies and Uses because it is unclear whether ‘\_’ stands for a statement or a procedure. 
 
  
 
@@ -884,17 +884,17 @@ pattern-cl : ‘pattern’ syn-assign ‘(‘ entRef ‘,’ expression-spec ’
 
 // syn-assign must be declared as synonym of assignment (design entity ‘assign’).
 
-expression-spec :  ‘"‘ expr’"’ | ‘_’ ‘"’ expr ‘"’ ‘_’ | ‘_’
+expression-spec :  ‘"‘ expr’"’ | ‘\_’ ‘"’ expr ‘"’ ‘\_’ | ‘\_’
 
 expr: expr ‘+’ term | expr ‘-’ term | term
 
-term: term ‘*’ factor | term ‘/’ factor | term ‘%’ factor | factor
+term: term ‘\*’ factor | term ‘/’ factor | term ‘%’ factor | factor
 
-factor: var_name | const_value | ‘(’ expr ‘)’
+factor: var\_name | const\_value | ‘(’ expr ‘)’
 
-var_name: NAME
+var\_name: NAME
 
-const_value : INTEGER
+const\_value : INTEGER
 
 
 <br>
@@ -948,7 +948,7 @@ In your SPA implementation, the format of the result should be a list of strings
 
 _stmt s;_
 
-_Select s such that Follows* (6, s)_
+_Select s such that Follows\* (6, s)_
 
 -- answer: _statements #7, #8, and #9_
 
@@ -984,7 +984,7 @@ _Select p such that  Modifies (p, “x”)_
 
 _assign a; while w;_
 
-_Select a such that Parent* (w, a)_
+_Select a such that Parent\* (w, a)_
 
 -- answer: _statements #6, #7 and #8_
 
@@ -998,11 +998,11 @@ _Select s such that Parent (s, 7)_
 
 ### c Queries with one pattern clause
 
-You may want to find all places in you code that match a code pattern. In such cases you can use pattern clause in a PQL query. The pattern clause for expressions comprises of a synonym name of type variable, the pattern for the left hand side (LHS) of the expression, and the pattern for the right hand side (RHS) of the expression. LHS can be an exact match (a variable name between double quotes), a synonym of type variable, or anything/unrestricted (represented using “_”).  RHS can be an exact match (expression between double quotes), a partial match (subexpression between double quotes surrounded by “_”), or anything/unrestricted (represented using “_”). 
+You may want to find all places in you code that match a code pattern. In such cases you can use pattern clause in a PQL query. The pattern clause for expressions comprises of a synonym name of type variable, the pattern for the left hand side (LHS) of the expression, and the pattern for the right hand side (RHS) of the expression. LHS can be an exact match (a variable name between double quotes), a synonym of type variable, or anything/unrestricted (represented using “\_”).  RHS can be an exact match (expression between double quotes), a partial match (subexpression between double quotes surrounded by “\_”), or anything/unrestricted (represented using “\_”). 
 
 Assuming your SIMPLE source code contains only one procedure with only one assignment (stmt# 1):
 
-1. x = v + x * y + z * t
+1. x = v + x \* y + z \* t
 
 Which of the following patterns match this assignment statement?
 
@@ -1010,28 +1010,28 @@ _assign a;_
 
 | Pattern PQL query | Returns | Explanation |
 |-------------------|---------|-------------|
-| Select a pattern a ( _ , “v + x * y + z * t”) | stmt #1 | Exact pattern match |
-| Select a pattern a ( _ , “v”) | none | stmt #1 contains other expression terms other than v |
-| Select a pattern a ( _ , _“v”_) | stmt #1 | stmt #1 contains v as part of the expression on the RHS |
-| Select a pattern a ( _ , _“x*y”_) | stmt #1 | stmt #1 contains x*y as a term on the RHS |
-| Select a pattern a ( _ , _“v+x”_) | none | stmt #1 does not contain v+x as a sub-expression on the RHS |
-| Select a pattern a ( _ , _“v+x*y”_) | stmt #1 | stmt #1 contains v+x*y as a sub-expression on the RHS |
-| Select a pattern a ( _ , _“y+z*t”_) | none | stmt #1 does not contain y+z*t as a sub-expression on the RHS |
-| Select a pattern a (_, _“x * y + z * t”_) | none | stmt #1 does not contain x*y+z*t as a sub-expression on the RHS |
-| Select a pattern a ( _ , _“v + x * y + z * t”_) | stmt #1 | stmt #1 contains v+x*y+z*t as a sub-expression on the RHS |
+| Select a pattern a ( \_ , “v + x \* y + z \* t”) | stmt #1 | Exact pattern match |
+| Select a pattern a ( \_ , “v”) | none | stmt #1 contains other expression terms other than v |
+| Select a pattern a ( \_ , \_“v”\_) | stmt #1 | stmt #1 contains v as part of the expression on the RHS |
+| Select a pattern a ( \_ , \_“x\*y”\_) | stmt #1 | stmt #1 contains x\*y as a term on the RHS |
+| Select a pattern a ( \_ , \_“v+x”\_) | none | stmt #1 does not contain v+x as a sub-expression on the RHS |
+| Select a pattern a ( \_ , \_“v+x\*y”\_) | stmt #1 | stmt #1 contains v+x\*y as a sub-expression on the RHS |
+| Select a pattern a ( \_ , \_“y+z\*t”\_) | none | stmt #1 does not contain y+z\*t as a sub-expression on the RHS |
+| Select a pattern a (\_, \_“x \* y + z \* t”\_) | none | stmt #1 does not contain x\*y+z\*t as a sub-expression on the RHS |
+| Select a pattern a ( \_ , \_“v + x \* y + z \* t”\_) | stmt #1 | stmt #1 contains v+x\*y+z\*t as a sub-expression on the RHS |
 
 All sub-expressions in pattern matching an expression are sub-trees in the [AST](#31-abstract-syntax-tree-ast-for-simple-programs).
 
 As such, all subexpressions for stmt# 1 are:
 
 * x, y, z, t, v
-* v, x * y, z * t,
-* v +x * y,
-* v + x * y + z * t
+* v, x \* y, z \* t,
+* v +x \* y,
+* v + x \* y + z \* t
 
 Another way to identify a sub-expression is to use brackets, and every bracket is a sub-expression:
 
-1. x = (((v) + ((x) * (y))) + ((z) * (t)))
+1. x = (((v) + ((x) \* (y))) + ((z) \* (t)))
 
 Do not forget that expression in SIMPLE are left-associative (by [CSG](#23-syntax-grammar-of-simple)).
 
@@ -1041,7 +1041,7 @@ With reference to [Code 5](#code-5-simple-program-used-to-explain-basic-relation
 
 _assign a;_
 
-_Select a pattern a ( _ , “count + 1”)_
+_Select a pattern a ( \_ , “count + 1”)_
 
 -- answer: _statement #6_
 
@@ -1049,7 +1049,7 @@ _Select a pattern a ( _ , “count + 1”)_
 
 _assign a;_
 
-_Select a pattern a ( “normSq” , _“cenX * cenX”_)_
+_Select a pattern a ( “normSq” , \_“cenX \* cenX”\_)_
 
 -- answer: _statement #14_
 
@@ -1057,7 +1057,7 @@ Same query can be written using a different variable name:
 
 _assign newa;_
 
-_Select newa pattern newa ( “normSq” , _“cenX * cenX”_)_
+_Select newa pattern newa ( “normSq” , \_“cenX \* cenX”\_)_
 
 -- answer: _statement #14_
 
@@ -1067,7 +1067,7 @@ _Select newa pattern newa ( “normSq” , _“cenX * cenX”_)_
 
 _assign a; while w;_
 
-_Select w such that Parent* (w, a) pattern a (“count”, _)_
+_Select w such that Parent\* (w, a) pattern a (“count”, \_)_
 
 -- answer: _statement #5_
 
@@ -1075,7 +1075,7 @@ _Select w such that Parent* (w, a) pattern a (“count”, _)_
 
 _assign a; variable v;_
 
-_Select a such that Uses (a, v) pattern a (v, _)_
+_Select a such that Uses (a, v) pattern a (v, \_)_
 
 -- answer: _assignments #6, #7, #8, #12, and #13_
 
@@ -1085,11 +1085,11 @@ Note that many questions can be correctly translated in multiple ways into PQL. 
 
 _assign a; while w;_
 
-_Select a  pattern a (“x”, _) such that Uses (a, “x”)_ 
+_Select a  pattern a (“x”, \_) such that Uses (a, “x”)_ 
 
 or
 
-_Select a such that Uses (a, “x”) pattern a (“x”, _)_
+_Select a such that Uses (a, “x”) pattern a (“x”, \_)_
 
 -- answer: _none_
 
@@ -1097,11 +1097,11 @@ _Select a such that Uses (a, “x”) pattern a (“x”, _)_
 
 _assign a; while w;_
 
-_Select a such that Parent* (w, a) pattern a (“count”, _)_
+_Select a such that Parent\* (w, a) pattern a (“count”, \_)_
 
 or
 
-_Select a pattern a (“count”, _) such that Parent* (w, a)_
+_Select a pattern a (“count”, \_) such that Parent\* (w, a)_
 
 -- answer: _statement #6_
 
@@ -1140,7 +1140,7 @@ We introduce new queries by examples, referring to program design [abstractions]
 
 **Meta symbols:**
 
-a*     - repetition 0 or more times of a
+a\*     - repetition 0 or more times of a
 
 a+        - repetition 1 or more times of a
 
@@ -1156,19 +1156,19 @@ LETTER: A-Z | a-z -- capital or small letter
 
 DIGIT: 0-9
 
-IDENT : LETTER ( LETTER | DIGIT )*
+IDENT : LETTER ( LETTER | DIGIT )\*
 
-NAME : LETTER ( LETTER | DIGIT )*
+NAME : LETTER ( LETTER | DIGIT )\*
 
 INTEGER : DIGIT+
 
 synonym : IDENT
 
-stmtRef : synonym | ‘_’ | INTEGER
+stmtRef : synonym | ‘\_’ | INTEGER
 
-entRef : synonym | ‘_’ | ‘"’ IDENT ‘"’
+entRef : synonym | ‘\_’ | ‘"’ IDENT ‘"’
 
-lineRef : synonym | ‘_’ | INTEGER
+lineRef : synonym | ‘\_’ | INTEGER
 
 elem : synonym | attrRef
 
@@ -1176,19 +1176,19 @@ attrName : ‘procName’| ‘varName’ | ‘value’ | ‘stmt#’
 
 design-entity : ‘stmt’ | ‘read’ | ‘print’ | ‘call’ | ‘while’ | ‘if’ | ‘assign’ | ‘variable’ | ‘constant’ |     
 
-‘prog_line’ | ‘procedure’ 
+‘prog\_line’ | ‘procedure’ 
 
 <br>
 
 **Grammar Rules:**
 
-select-cl : declaration* ‘Select’ result-cl ( suchthat-cl | with-cl | pattern-cl )*
+select-cl : declaration\* ‘Select’ result-cl ( suchthat-cl | with-cl | pattern-cl )\*
 
-declaration : design-entity synonym ( ‘,’ synonym )* ‘;’
+declaration : design-entity synonym ( ‘,’ synonym )\* ‘;’
 
 result-cl : tuple | ‘BOOLEAN’
 
-tuple: elem | ‘<’ elem ( ‘,’ elem )* ‘>’
+tuple: elem | ‘<’ elem ( ‘,’ elem )\* ‘>’
 
 with-cl : ‘with’ attrCond
 
@@ -1198,7 +1198,7 @@ pattern-cl : ‘pattern’ patternCond
 
 <br>
 
-attrCond : attrCompare ( ‘and’ attrCompare )*
+attrCond : attrCompare ( ‘and’ attrCompare )\*
 
 attrCompare : ref ‘=’ ref
 
@@ -1206,11 +1206,11 @@ attrCompare : ref ‘=’ ref
 
 ref : ‘”’ IDENT ‘”’ | INTEGER | attrRef | synonym
 
-// synonym must be of type ‘prog_line’
+// synonym must be of type ‘prog\_line’
 
 attrRef : synonym ‘.’ attrName
 
-relCond : relRef ( ‘and’ relRef )*
+relCond : relRef ( ‘and’ relRef )\*
 
 relRef : ModifiesP | ModifiesS | UsesP | UsesS | Calls | CallsT |
 
@@ -1224,29 +1224,29 @@ UsesP : ‘Uses’ ‘(’ entRef ‘,’ entRef ‘)’
 
 UsesS : ‘Uses’ ‘(’ stmtRef ‘,’ entRef ‘)’
 
-// The first argument for Modifies and Uses cannot be ‘_’ because it is unclear whether the ‘_’ stands for a statement or a procedure.
+// The first argument for Modifies and Uses cannot be ‘\_’ because it is unclear whether the ‘\_’ stands for a statement or a procedure.
 
 Calls : ‘Calls’ ‘(’ entRef ‘,’ entRef ‘)’
 
-CallsT : ‘Calls*’ ‘(’ entRef ‘,’ entRef ‘)’
+CallsT : ‘Calls\*’ ‘(’ entRef ‘,’ entRef ‘)’
 
 Parent : ‘Parent’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-ParentT : ‘Parent*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
+ParentT : ‘Parent\*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
 Follows : ‘Follows’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-FollowsT : ‘Follows*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
+FollowsT : ‘Follows\*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
 Next : ‘Next’ ‘(’ lineRef ‘,’ lineRef ‘)’
 
-NextT : ‘Next*’ ‘(’ lineRef ‘,’ lineRef ‘)’
+NextT : ‘Next\*’ ‘(’ lineRef ‘,’ lineRef ‘)’
 
 Affects : ‘Affects’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-AffectsT : ‘Affects*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
+AffectsT : ‘Affects\*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-patternCond : pattern ( ‘and’ pattern )*
+patternCond : pattern ( ‘and’ pattern )\*
 
 pattern : assign | while | if
 
@@ -1254,23 +1254,23 @@ assign : syn-assign ‘(‘ entRef ‘,’ expression-spec ‘)’
 
 // syn-assign must be of type ‘assign’.
 
-expression-spec :  ‘"‘ expr’"’ | ‘_’ ‘"’ expr ‘"’ ‘_’ | ‘_’
+expression-spec :  ‘"‘ expr’"’ | ‘\_’ ‘"’ expr ‘"’ ‘\_’ | ‘\_’
 
 expr: expr ‘+’ term | expr ‘-’ term | term
 
-term: term ‘*’ factor | term ‘/’ factor | term ‘%’ factor | factor
+term: term ‘\*’ factor | term ‘/’ factor | term ‘%’ factor | factor
 
-factor: var_name | const_value | ‘(’ expr ‘)’
+factor: var\_name | const\_value | ‘(’ expr ‘)’
 
-var_name: NAME
+var\_name: NAME
 
-const_value : INTEGER
+const\_value : INTEGER
 
-if : syn-if ‘(’ entRef ‘,’ ‘_’ ‘,’ ‘_’ ‘)’
+if : syn-if ‘(’ entRef ‘,’ ‘\_’ ‘,’ ‘\_’ ‘)’
 
 // syn-if must be of type ‘if’
 
-while : syn-while ‘(’ entRef ‘,’ ‘_’ ‘)’
+while : syn-while ‘(’ entRef ‘,’ ‘\_’ ‘)’
 
 // syn-while must be of type ‘while’
 
@@ -1290,7 +1290,7 @@ plus, minus, times, div, mod
 
 variable, constant
 
-prog_line
+prog\_line
 
 <br>
 
@@ -1310,13 +1310,13 @@ With respect to [Code 5](#code-5-simple-program-used-to-explain-basic-relationsh
 
 _procedure p, q;_
 
-_Select p such that Calls (p, _)   Or Select p.procName such that Calls (p, q)_
+_Select p such that Calls (p, \_)   Or Select p.procName such that Calls (p, q)_
 
 --- answer: _procedures First, Second_
 
 Note: Dot ‘.’ notation means a reference to the attribute value of an entity (procedure name in this case).
 
-Underscore ‘_’ is a placeholder for an unconstrained design entity (procedure in this case). Symbol ‘_’ can be only used when the context uniquely implies the type of the argument denoted by ‘_’. Here, we infer from the program design model that ‘_’ stands for the design entity “procedure”.
+Underscore ‘\_’ is a placeholder for an unconstrained design entity (procedure in this case). Symbol ‘\_’ can be only used when the context uniquely implies the type of the argument denoted by ‘\_’. Here, we infer from the program design model that ‘\_’ stands for the design entity “procedure”.
 
 **Q16: Which procedures directly call procedure Third and modify i?**
 
@@ -1338,7 +1338,7 @@ _Select p such that Calls (p, “Third”) and Modifies (p, “i’)_
 
 _procedure p;_
 
-_Select  p such that Calls* (p, “Third”)_
+_Select  p such that Calls\* (p, “Third”)_
 
 --- answer:  _procedures First and Second_
 
@@ -1352,13 +1352,13 @@ _Select  p such that Calls (“Second”, p) and Parent (w, c) with c.procName =
 
 **Q19: Is there an execution path from statement #2 to statement #9?**
 
-_Select BOOLEAN such that Next* (2, 9)_
+_Select BOOLEAN such that Next\* (2, 9)_
 
 --- answer: _TRUE_
 
 **Q20: Is there an execution path from statement #2 to statement #9 that passes through statement #8?**
 
-_Select BOOLEAN such that Next* (2, 8) and Next* (8, 9)_
+_Select BOOLEAN such that Next\* (2, 8) and Next\* (8, 9)_
 
 --- answer: _FALSE_
 
@@ -1366,19 +1366,19 @@ _Select BOOLEAN such that Next* (2, 8) and Next* (8, 9)_
 
 _assign a; while w;_
 
-_Select a pattern a (“x”, _) such that Parent* (w, a) and Next* (1, a)_
+_Select a pattern a (“x”, \_) such that Parent\* (w, a) and Next\* (1, a)_
 
 or
 
-_Select a such that Modifies (a, “x”) and Parent* (w, a) and Next* (1, a)_
+_Select a such that Modifies (a, “x”) and Parent\* (w, a) and Next\* (1, a)_
 
 -- answer: _statement #4_
 
 **Q22: Which program lines can be executed between line #5 and line #12?**
 
-_prog_line n;_
+_prog\_line n;_
 
-_Select n such that Next* (5, n) and Next* (n, 12)_
+_Select n such that Next\* (5, n) and Next\* (n, 12)_
 
 --- answer: _statements #3-11_
 
@@ -1386,7 +1386,7 @@ _Select n such that Next* (5, n) and Next* (n, 12)_
 
 _assign a;_
 
-_Select a such that Affects* (a, 10)_
+_Select a such that Affects\* (a, 10)_
 
 --- answer: _statements #9, #1, #4, #8, #2, #6_
 
@@ -1406,7 +1406,7 @@ _Select <a1.stmt#, a2> such that Affects (a1, a2)_
 
 _assign a;_
 
-_Select a such that Affects* (a, 10)_
+_Select a such that Affects\* (a, 10)_
 
 --- answer: _1, 2, 4, 6, 8, 9_
 
@@ -1434,35 +1434,35 @@ Select p with p.procName = v.varName
 
 **Q29. Find statements that follow 10.**
 
-prog_line n; stmt s;
+prog\_line n; stmt s;
 
-Select s.stmt# such that Follows* (s, n) with n=10
+Select s.stmt# such that Follows\* (s, n) with n=10
 
 or
 
-Select s.stmt# such that Follows* (s, s1) with s1.stmt#=n and n=10
+Select s.stmt# such that Follows\* (s, s1) with s1.stmt#=n and n=10
 
 **Q30. Find three while loops nested one in another.**
 
 while w1, w2, w3;
 
-Select <w1, w2, w3> such that Parent* (w1, w2) and Parent* (w2, w3)
+Select <w1, w2, w3> such that Parent\* (w1, w2) and Parent\* (w2, w3)
 
 Explanation: notice that the query returns all the instances of three nested while loops in a program, not just the first one that is found.
 
 **Q31. Find all assignments with variable “x” at the left-hand side located in some while loop, and that can be reached (in terms of control flow) from program line 60**
 
-assign a; while w; prog_line n;
+assign a; while w; prog\_line n;
 
-Select a such that Parent* (w, a) and Next* (60, n) pattern a(“x”, _) with a.stmt# = n
+Select a such that Parent\* (w, a) and Next\* (60, n) pattern a(“x”, \_) with a.stmt# = n
 
-Explanation: in a(“x”, _), we refer to variable in the left hand side of the assignment via its name. Patterns are specified using relational notation so they look the same as conditions in such that clause. Think about a node in the AST as a relationship among its children. So assignment is written as assign (variable, expr) and while loop is written as while(variable, _). Patterns are specified in pattern clause. Conditions that follow pattern specification can further constrain patterns to be matched.
+Explanation: in a(“x”, \_), we refer to variable in the left hand side of the assignment via its name. Patterns are specified using relational notation so they look the same as conditions in such that clause. Think about a node in the AST as a relationship among its children. So assignment is written as assign (variable, expr) and while loop is written as while(variable, \_). Patterns are specified in pattern clause. Conditions that follow pattern specification can further constrain patterns to be matched.
 
 **Q32. The two queries below yield the same result for SIMPLE programs. Notice also that this might not be the case in other languages.**
 
 assign a;
 
-Select a pattern a (“x”, _)
+Select a pattern a (“x”, \_)
 
 Select a such that Modifies (a, “x”)
 
@@ -1470,47 +1470,47 @@ Select a such that Modifies (a, “x”)
 
 while w;
 
-Select w pattern w (“x”, _)
+Select w pattern w (“x”, \_)
 
-Explanation: We use a place holder underscore ‘_’ as statements in the while loop body are not constrained in the query (they are irrelevant to the query).
+Explanation: We use a place holder underscore ‘\_’ as statements in the while loop body are not constrained in the query (they are irrelevant to the query).
 
 **Q34. Find assignment statements where variable x appears on the left hand side.**
 
 assign a;
 
-Select a pattern a (“x”, _)
+Select a pattern a (“x”, \_)
 
 **Q35.  Find assignments with expression x*y+z on the right hand side**
 
 assign a;
 
-Select a pattern a (_, “x*y+z”)
+Select a pattern a (\_, “x\*y+z”)
 
-Explanation: To find matching assignments, you draw AST for the expression x*y+z. Any assignment whose right hand side expression matches exactly AST for the expression x*y+z, matches the above pattern. For example, a = x*y+z matches the above pattern, but a = x*y+z + v does not match the pattern.
+Explanation: To find matching assignments, you draw AST for the expression x\*y+z. Any assignment whose right hand side expression matches exactly AST for the expression x\*y+z, matches the above pattern. For example, a = x\*y+z matches the above pattern, but a = x\*y+z + v does not match the pattern.
 
 **Q36. Find assignments in which x*y+z is a sub-expression of the expression on the right hand side.**
 
 assign a;
 
-Select a pattern a (_, _“x*y+z”_)
+Select a pattern a (\_, \_“x\*y+z”\_)
 
-Explanation: underscores on both sides of the x*y+z indicate that x*y+z may be part of a larger expression. Again, pattern matching is done on AST. For example, a = x*y+z + v matches the above pattern, but a = w+ x*y+z + v does not match the pattern.
+Explanation: underscores on both sides of the x\*y+z indicate that x\*y+z may be part of a larger expression. Again, pattern matching is done on AST. For example, a = x\*y+z + v matches the above pattern, but a = w+ x\*y+z + v does not match the pattern.
 
 **Q37.  Find all assignments to variable “x” such that value of “x” is subsequently re‑assigned recursively in an assignment statement that is nested inside two loops.**
 
 assign a1, a2; while w1, w2;
 
-Select a2 pattern a1 (“x”, _) and a2 (“x”,_”x”_) such that Affects (a1, a2) and Parent* (w2, a2) and Parent* (w1, w2)
+Select a2 pattern a1 (“x”, \_) and a2 (“x”,\_”x”\_) such that Affects (a1, a2) and Parent\* (w2, a2) and Parent\* (w1, w2)
 
 ### 4.2.4 Allowable arguments of relationships in program queries
 
 Relationship arguments are program design entities such as procedure, statement (stmt), while, etc. Naturally, synonyms of suitable design entities can appear as relationship arguments in queries. An argument in a relationship can be as follows:
 
 1. A synonym of a valid design entity. Validation is done according to the definition of a given relationship. For example, Calls (p,q) requires p and q to be synonyms of type ‘procedure’
-2. A placeholder ‘_’ (that is free, unconstraint argument) provided it does not lead to ambiguity. Therefore, Modifies (_, “x”’) and Uses  (_, “x”) are not allowed, as here it is not clear if the ‘_’ refers to a statement or procedure.
+2. A placeholder ‘\_’ (that is free, unconstraint argument) provided it does not lead to ambiguity. Therefore, Modifies (\_, “x”’) and Uses  (\_, “x”) are not allowed, as here it is not clear if the ‘\_’ refers to a statement or procedure.
 3. A character string in quotes, e.g., “xyz” can be used as an argument whenever an instance of the design entity  can be identified by that string. When relationship argument is procedure or variable then string is interpreted as its name (should be NAME in quotes). 
-4. An integer can be used as an argument whenever an instance of the design entity can be identified by integer. In relationship Next and Next*, integer arguments mean program line numbers, and in Modifies, Uses, Parent, Parent*, Follows, Follows*, Affects, Affects* an integer argument means statement number.
-5. Synonym of prog_line can be used for arguments of type stmt (and vice-versa). Then the prog_line is interpreted as a statement number.
+4. An integer can be used as an argument whenever an instance of the design entity can be identified by integer. In relationship Next and Next\*, integer arguments mean program line numbers, and in Modifies, Uses, Parent, Parent\*, Follows, Follows\*, Affects, Affects\* an integer argument means statement number.
+5. Synonym of prog\_line can be used for arguments of type stmt (and vice-versa). Then the prog\_line is interpreted as a statement number.
 6. Synonyms of stmt, assign, call, read, print, while and if can appear in place of program lines (and vice-versa). Statement numbers are then interpreted as program lines.
 7. Synonym of type assign, call, read, print, while and if can appear in place of type stmt (and vice-versa). 
 
@@ -1521,7 +1521,7 @@ The format of the result returned by PQL queries is summarized below:
 | Select | Should return |
 |--------|---------------|
 | BOOLEAN | TRUE/FALSE |
-| Statement (stmt / read / print / call / while / if / assign) <br> Program line (prog_line) | Statement number |
+| Statement (stmt / read / print / call / while / if / assign) <br> Program line (prog\_line) | Statement number |
 | Variable | Name (no need to use “”) |
 | Procedure | Name (no need to use “”) |
 | Constant | Constant value |
@@ -1580,7 +1580,7 @@ Query Processor must be prepared to evaluate any query that is valid (both synta
 
 Here are some example of such queries:
 
-procedure p, q; assign a, a1; while w; variable v; prog_line n1, n2;
+procedure p, q; assign a, a1; while w; variable v; prog\_line n1, n2;
 
 (the above declarations apply to all the queries below)
 
@@ -1608,7 +1608,7 @@ Answer: if procedure Second happens to call procedure Third in the program, then
 
 Answer: This query means exactly: Select all the pairs <p, q>  such that there exists assignment a which modifies “y”. Though, p and q are not related to assignment a – query is correct. If there is an assignment statement modifying “y”, the result is a set of pairs including all the combinations of procedures in a program.
 
-* Select BOOLEAN such that Calls (_,_)
+* Select BOOLEAN such that Calls (\_,\_)
 
 Answer: If there is a procedure that calls some other procedure in the program, the result is TRUE; otherwise, the result is FALSE.
 
@@ -1616,7 +1616,7 @@ Answer: If there is a procedure that calls some other procedure in the program, 
 
 A [complete grammar](#421-full-grammar-of-pql) of PQL is shown above. The following is a general format of PQL queries:
 
-select-cl : declaration*  Select result-cl ( with-cl | suchthat-cl | pattern-cl )*
+select-cl : declaration\*  Select result-cl ( with-cl | suchthat-cl | pattern-cl )\*
 
 The result-cl clause specifies a program view to be produced (i.e., tuples or a BOOLEAN value). In the with-cl clause, we constrain attribute values (e.g., procedure.procName=“Parse”). The suchthat-cl clause, specifies conditions in terms of relationship participation. The pattern‑cl describes code patterns to be searched for.
 
@@ -1624,16 +1624,16 @@ Notice that a PQL query can contain any number of such that, with  and pattern c
 
 assign a; while w;
 
-* Select a such that Modifies (a, “x”) and Parent* (w, a) and Next* (1, a)
-* Select a such that Parent* (w, a) and Modifies (a, “x”) such that Next* (1, a)
-* Select a such that Next* (1, a) and Parent* (w, a) and Modifies (a, “x”)
-* Select a pattern a (“x”, _) such that Parent* (w, a) such that Next* (1, a)
-* Select a such that Parent* (w, a) and Next* (1, a) pattern a (“x”, _)
-* Select a such that Next* (1, a) and Parent* (w, a) pattern a (“x”, _)
+* Select a such that Modifies (a, “x”) and Parent\* (w, a) and Next\* (1, a)
+* Select a such that Parent\* (w, a) and Modifies (a, “x”) such that Next\* (1, a)
+* Select a such that Next\* (1, a) and Parent\* (w, a) and Modifies (a, “x”)
+* Select a pattern a (“x”, \_) such that Parent\* (w, a) such that Next\* (1, a)
+* Select a such that Parent\* (w, a) and Next\* (1, a) pattern a (“x”, \_)
+* Select a such that Next\* (1, a) and Parent\* (w, a) pattern a (“x”, \_)
 
 However, the following queries are syntactically incorrect. Syntactically, **and** connects clauses of the same type that do not contain the keyword (such that, with or pattern) and should not be used to connect or introduce clauses of different types (check [grammar](#421-full-grammar-of-pql) for full syntax):
 
-* Select a such that Parent* (w, a) and Modifies (a, “x”) **and such that** Next* (1, a)
-* Select a such that Parent* (w, a) **and pattern** a (“x”, _) such that Next* (1, a)
-* Select a such that Parent* (w, a) pattern a (“x”, _) **and** Next* (1, a)
+* Select a such that Parent\* (w, a) and Modifies (a, “x”) **and such that** Next\* (1, a)
+* Select a such that Parent\* (w, a) **and pattern** a (“x”, \_) such that Next\* (1, a)
+* Select a such that Parent\* (w, a) pattern a (“x”, \_) **and** Next\* (1, a)
 
