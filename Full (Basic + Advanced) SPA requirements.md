@@ -415,7 +415,6 @@ Observe that the AST is built strictly according to abstract syntax grammar rule
 ## 3.2 Control Flow Graph
 A Control Flow Graph (CFG) is a compact and intuitive representation of all control flow paths in a program. Nodes in the CFG are called basic blocks. A basic block contains program line numbers that are known to be executed one by one, in sequence. Basic blocks are formed of maximal program region with a single entry and single exit point or maximal code fragments executed without control transfer.  That is, a decision point in ‘while’ or ’if’ always marks the end of a basic block. We only need to explicitly show control flows among basic blocks using directed edges. Directed edges in CFG show the possibility that program execution proceeds from the end of one region directly to the beginning of another. 
 
-<!-- TODO check links -->
 An example of CFG for [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries) is shown in [Figure 5](#figure-5-cfg-for-procedure-second-in-code-5):
 
 ##### Code 5: SIMPLE program used to explain advanced relationships and advanced PQL queries.
@@ -456,11 +455,9 @@ Note that there is one CFG per procedure. Furthermore, the while statement (head
 * While loops have a loop shape
 * Show procedure exit node
 
-<!-- TODO: check link -->
-Following is is CFG for a procedure in [Code 6]((#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries))
+Following is a CFG for a procedure in [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)
 
-<!-- TODO: check link -->
-##### Figure 6: CFG for procedure computeCentroid in [Code 6]((#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries))
+##### Figure 6: CFG for procedure computeCentroid in [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)
 ![figure-18](images/fig18.png)
 
 ## 3.3 Program Design Entities
@@ -674,8 +671,7 @@ For any procedures p and q:
     * Calls (p, p1) and Calls\* (p1, q) for some procedure p1
     * Calls (p, q) or
 
-<!-- TODO: fill link -->
-For example, in [Code 5]() the following relationships hold (are true):
+For example, in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries) the following relationships hold (are true):
 
 * Calls (“First”, “Second”)
 * Calls (“Second”, “Third”)
@@ -701,11 +697,9 @@ For two program lines n1 and n2 in the same procedure:
 
 Note that we define control flow (Next) only in the scope of a procedure, not across procedures. Program lines belonging to two different procedures cannot be related by means of relationship Next.
 
-<!-- TODO: fill link -->
-In case of assignments or procedure calls, a line number also corresponds to a statement (see [Statement numbers](#22-statement-numbers)). But for container statements, line numbers refer to the “header” of the container rather than the whole statement as it was the case before. For example in [Code 5](), line number 3 refers to “while (i!=0) {“ and line number 7 refers to “if (x==1) then {“. 
+In case of assignments or procedure calls, a line number also corresponds to a statement (see [Statement numbers](#22-statement-numbers)). But for container statements, line numbers refer to the “header” of the container rather than the whole statement as it was the case before. For example in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries), line number 3 refers to “while (i!=0) {“ and line number 7 refers to “if (x==1) then {“. 
 
-<!-- TODO: fill link -->
-For example, in [Code 5]() the following relationships hold (are true):
+For example, in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries) the following relationships hold (are true):
 
 * Next (2, 3)
 * Next (3, 4)
@@ -741,8 +735,7 @@ Affects (a1, a2) holds if:
 
 Relationship Affects models data flows in a program. Relationship Affects is defined only among assignment statements and involves a variable.  Informally, the relationship Affects (a1, a2) holds, if the value of v as computed at a1 may be used at a2.
 
-<!-- TODO: fill link -->
-For example, in [Code 5]() the following relationships hold (are true):
+For example, in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries) the following relationships hold (are true):
 
 * Affects (2, 6)
 * Affects (4, 8)
@@ -757,8 +750,7 @@ For example, in [Code 5]() the following relationships hold (are true):
 
 Affects (1,12) holds because variable x is modifies in 1 and used in 12 and there is a path in the CFG (1->2->3->7->9->10->11->12) on which variable x is not modified (according to the definition of Modifies by any assignment, read, or procedure call).
 
-<!-- TODO: fill link -->
-The following relationships are false (do not hold) in [Code 5]():
+The following relationships are false (do not hold) in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries):
 
 * Affects (9, 11)
 * Affects (9,12)
@@ -835,8 +827,7 @@ Consider the following program fragment as an illustration of the basic principl
 
 Modification of x in statement 1 affects variable v in statement 2 and modification of v in statement 2 affects use of variable v in statement 3. Hence we have: Affects (1,2), Affects (2,3) and Affects\*(1,3).
 
-<!-- TODO: fill link -->
-For example, in [Code 5]() the following relationships hold (are true):
+For example, in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries) the following relationships hold (are true):
 
 * Affects\*(1,4)
 * Affects\*(1,10)
@@ -1361,8 +1352,7 @@ stmt.stmt#, read.stmt#, print.stmt#, call.stmt#, while.stmt#, if.stmt#, assign.s
 
 ### 4.2.3 Query examples
 
-<!-- TODO: fill link -->
-With respect to [Code 5](), a few examples of questions that can be translated into PQL queries (using the basic and advanced relationships) follow:
+With respect to [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries), a few examples of questions that can be translated into PQL queries (using the basic and advanced relationships) follow:
 
 **Q15: What are the procedures in the program call another procedure?**
 
