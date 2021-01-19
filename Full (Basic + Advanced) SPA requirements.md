@@ -274,6 +274,7 @@ var\_name, proc_name: NAME
 
 const\_value: INTEGER
 
+<br></br>
 
 **Additional rules that cannot be captured by the concrete syntax grammar follow:**
 1. Two procedures with the same name is considered an error.
@@ -412,7 +413,55 @@ The graphical representation is flexible, as long as nodes of the tree are corre
 Observe that the AST is built strictly according to abstract syntax grammar rules for SIMPLE. Each non-leaf node corresponds to a syntactic type on the left-hand-side of some grammar rule, and its children nodes correspond to the syntactic types on the right-hand-side of that grammar rule. For any unambiguously defined language (such as SIMPLE), each well-formed program corresponds to exactly one AST. A node is a child of another node if it appears directly below it in AST. Child relationship is shown as a solid edge in Figures 2, 3 and 4. 
 
 ## 3.2 Control Flow Graph
-Details will be added in the Full (Basic + Advanced) SPA requirements.
+A Control Flow Graph (CFG) is a compact and intuitive representation of all control flow paths in a program. Nodes in the CFG are called basic blocks. A basic block contains program line numbers that are known to be executed one by one, in sequence. Basic blocks are formed of maximal program region with a single entry and single exit point or maximal code fragments executed without control transfer.  That is, a decision point in ‘while’ or ’if’ always marks the end of a basic block. We only need to explicitly show control flows among basic blocks using directed edges. Directed edges in CFG show the possibility that program execution proceeds from the end of one region directly to the beginning of another. 
+
+<!-- TODO check links -->
+An example of CFG for [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries) is shown in [Figure 5](#figure-5-cfg-for-procedure-second-in-code-5):
+
+##### Code 5: SIMPLE program used to explain advanced relationships and advanced PQL queries.
+##### For simplicity, Procedures First and Third are excluded from statement numbering.
+```
+      procedure First {
+      read x;
+      read z;
+      call Second; }
+  
+      procedure Second {
+01        x = 0;
+02        i = 5;
+03        while (i!=0) {
+04            x = x + 2*y;
+05            call Third;
+06            i = i - 1; }
+07        if (x==1) then {
+08            x = x+1; }
+          else {
+09            z = 1; }
+10        z = z + x + i;
+11        y = z + 2;
+12        x = x * y + z; }
+  
+      procedure Third {
+          z = 5;
+          v = z;
+          print v; }
+```
+
+###### Figure 5: CFG for procedure Second in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries)
+![figure-17](images/fig17.png)
+
+Note that there is one CFG per procedure. Furthermore, the while statement (head) should be in a separate node from other statements in the loop (body). You may use dummy nodes (but not excessively) to ensure that 
+
+* if statements in the CFG have a diamond shape
+* While loops have a loop shape
+* Show procedure exit node
+
+<!-- TODO: check link -->
+Following is is CFG for a procedure in [Code 6]((#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries))
+
+<!-- TODO: check link -->
+##### Figure 6: CFG for procedure computeCentroid in [Code 6]((#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries))
+![figure-18](images/fig18.png)
 
 ## 3.3 Program Design Entities
 The information stored in PKB about the SIMPLE program includes program design entities. The design entities characterize and help us refer to different abstraction from the program. A list of design entities for SIMPLE follows:
@@ -433,7 +482,7 @@ The information stored in PKB about the SIMPLE program includes program design e
 
 Program design abstractions are relationships among [program design entities]((#33-program-design-entities)). These relationships are divided between [basic](#341-basic-relationships) and [advanced relationships](#342-advanced-relationships).
 
-##### Code 5: SIMPLE program used to explain basic relationships and basic PQL queries. 
+##### Code 6: SIMPLE program used to explain basic relationships and basic PQL queries. 
 ##### For simplicity, procedures main, readPoint and printResults are excluded from statement numbering. 
 ```
     procedure main {
@@ -476,12 +525,12 @@ Program design abstractions are relationships among [program design entities]((#
 
 A list of basic relationships follows:
 
-| Design Abstraction                     | Relationship between            |
-|----------------------------------------|---------------------------------|
-|[Follows/Follows* ](#a-follows/follows) |Statements                       |
-|[Parent/ Parent*](#b-parent/parent)     |Statements                       |
-|[Uses](#c-uses)                         |Statement/Procedure and Variable |
-|[Modifies](#d-modifies)                 |Statement/Procedure and Variable |
+| Design Abstraction                    | Relationship between            |
+|---------------------------------------|---------------------------------|
+|[Follows/Follows* ](#a-followsfollows) |Statements                       |
+|[Parent/ Parent*](#b-parentparent)     |Statements                       |
+|[Uses](#c-uses)                        |Statement/Procedure and Variable |
+|[Modifies](#d-modifies)                |Statement/Procedure and Variable |
 
 #### a Follows/Follows*
 
@@ -496,9 +545,9 @@ For any statements s1 and s2:
 
 Follows* is the transitive closure of Follows. 
 
-With reference to [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), e.g, Follows (4, 5). Statement number ‘5’ refers to the whole while statement, including lines 5-9, rather than to the program line “while ((x != 0) && (y != 0)) {“ only. Similarly, statement number ‘10’ refers to the whole if statement including lines 10-13.
+With reference to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), e.g, Follows (4, 5). Statement number ‘5’ refers to the whole while statement, including lines 5-9, rather than to the program line “while ((x != 0) && (y != 0)) {“ only. Similarly, statement number ‘10’ refers to the whole if statement including lines 10-13.
 
-For example, in procedure computeCentroid ([Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true): 
+For example, in procedure computeCentroid ([Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true): 
 
 * Follows (1, 2)
 * Follows (4, 5)
@@ -528,9 +577,9 @@ For any statements s1 and s2:
 
 Parent\* is the transitive closure of Parent.
 
-As in the case of Follows,  number ‘5’ refers to the whole while statement and number ‘10’ refers to the whole if statement for [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries).
+As in the case of Follows,  number ‘5’ refers to the whole while statement and number ‘10’ refers to the whole if statement for [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries).
 
-For example, in procedure computeCentroid ([Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries) the following relationships hold: 
+For example, in procedure computeCentroid ([Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries) the following relationships hold: 
 * Parent (5, 7)
 * Parent (5, 8)
 * Parent (10, 11)
@@ -556,9 +605,9 @@ The following relationships are false:
 |Procedure p <br> Variable v                         | Uses (p, v) holds if there is a statement s in p or in a procedure called (directly or indirectly) from p such that Uses (s, v) holds. |
 |Procedure call c (“call p“) <br> Variable v         |Uses (c, v) is defined in the same way as Uses (p, v).                                                                                  |
 
-With reference to [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), variables via their variable names, and procedures via their procedure names. 
+With reference to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), variables via their variable names, and procedures via their procedure names. 
 
-For example, in program main ([Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true):
+For example, in program main ([Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true):
 * Uses (7, “x”)
 * Uses (10, “count”)
 * Uses (10, “cenX”)
@@ -585,9 +634,9 @@ For example, statement 10 contains statement 12 that uses “cenX”; hence 10 u
 |Procedure p <br> Variable v                         | Modifies (p, v) holds if there is a statement s in p or in a procedure called (directly  or indirectly) from p such that Modifies (s, v) holds. |
 |Procedure call c (“call p“) <br> Variable v         | Modifies (c, v) is defined in the same way as Modifies (p, v).                                                                                  |
 
-With reference to [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), variables via their variable names, and procedures via their procedure names. 
+With reference to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), variables via their variable names, and procedures via their procedure names. 
 
-For example, in program main ([Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true):
+For example, in program main ([Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true):
 
 * Modifies (1, “count”)
 * Modifies (7, “cenX”)
@@ -608,11 +657,11 @@ The following relationships are false (do not hold):
 
 A list of advanced relationships follows:
 
-| Design Abstraction                     | Relationship between |
-|----------------------------------------|----------------------|
-| [Calls/Calls*](#e-calls/calls)         | Procedures           |
-| [Next/Next*](#f-next/next)             | Program lines        |
-| [Affects/Affects*](#g-affects/affects) | Assignments          |
+| Design Abstraction                    | Relationship between |
+|---------------------------------------|----------------------|
+| [Calls/Calls*](#e-callscalls)         | Procedures           |
+| [Next/Next*](#f-nextnext)             | Program lines        |
+| [Affects/Affects*](#g-affectsaffects) | Assignments          |
 
 #### e Calls/Calls*
 
@@ -625,7 +674,8 @@ For any procedures p and q:
     * Calls (p, p1) and Calls\* (p1, q) for some procedure p1
     * Calls (p, q) or
 
-For example, in [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries) the following relationships hold (are true):
+<!-- TODO: fill link -->
+For example, in [Code 5]() the following relationships hold (are true):
 
 * Calls (“First”, “Second”)
 * Calls (“Second”, “Third”)
@@ -651,9 +701,11 @@ For two program lines n1 and n2 in the same procedure:
 
 Note that we define control flow (Next) only in the scope of a procedure, not across procedures. Program lines belonging to two different procedures cannot be related by means of relationship Next.
 
-In case of assignments or procedure calls, a line number also corresponds to a statement (see [Statement numbers](#22-statement-numbers)). But for container statements, line numbers refer to the “header” of the container rather than the whole statement as it was the case before. For example in [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), line number 3 refers to “while (i!=0) {“ and line number 7 refers to “if (x==1) then {“. 
+<!-- TODO: fill link -->
+In case of assignments or procedure calls, a line number also corresponds to a statement (see [Statement numbers](#22-statement-numbers)). But for container statements, line numbers refer to the “header” of the container rather than the whole statement as it was the case before. For example in [Code 5](), line number 3 refers to “while (i!=0) {“ and line number 7 refers to “if (x==1) then {“. 
 
-For example, in [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries) the following relationships hold (are true):
+<!-- TODO: fill link -->
+For example, in [Code 5]() the following relationships hold (are true):
 
 * Next (2, 3)
 * Next (3, 4)
@@ -689,7 +741,8 @@ Affects (a1, a2) holds if:
 
 Relationship Affects models data flows in a program. Relationship Affects is defined only among assignment statements and involves a variable.  Informally, the relationship Affects (a1, a2) holds, if the value of v as computed at a1 may be used at a2.
 
-For example, in [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries) the following relationships hold (are true):
+<!-- TODO: fill link -->
+For example, in [Code 5]() the following relationships hold (are true):
 
 * Affects (2, 6)
 * Affects (4, 8)
@@ -704,7 +757,8 @@ For example, in [Code 5](#code-5-simple-program-used-to-explain-basic-relationsh
 
 Affects (1,12) holds because variable x is modifies in 1 and used in 12 and there is a path in the CFG (1->2->3->7->9->10->11->12) on which variable x is not modified (according to the definition of Modifies by any assignment, read, or procedure call).
 
-The following relationships are false (do not hold) in [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries):
+<!-- TODO: fill link -->
+The following relationships are false (do not hold) in [Code 5]():
 
 * Affects (9, 11)
 * Affects (9,12)
@@ -781,7 +835,8 @@ Consider the following program fragment as an illustration of the basic principl
 
 Modification of x in statement 1 affects variable v in statement 2 and modification of v in statement 2 affects use of variable v in statement 3. Hence we have: Affects (1,2), Affects (2,3) and Affects\*(1,3).
 
-For example, in [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries) the following relationships hold (are true):
+<!-- TODO: fill link -->
+For example, in [Code 5]() the following relationships hold (are true):
 
 * Affects\*(1,4)
 * Affects\*(1,10)
@@ -835,7 +890,7 @@ NAME : LETTER ( LETTER | DIGIT )\*
 
 INTEGER : DIGIT+
 
-
+<br></br>
 
 synonym : IDENT
 
@@ -856,7 +911,7 @@ design-entity : ‘stmt’ | ‘read’ | ‘print’ | ‘call’ | ‘while’
 
 suchthat-cl : ‘such that’ relRef
 
- 
+ <br></br>
 
 relRef : Follows | FollowsT | Parent | ParentT | UsesS | UsesP | ModifiesS | ModifiesP
 
@@ -878,7 +933,7 @@ ModifiesP : ‘Modifies’ ‘(’ entRef ‘,’ entRef ‘)’
 
 Note: It is semantically invalid to have ‘\_’ as the first argument for Modifies and Uses because it is unclear whether ‘\_’ stands for a statement or a procedure. 
 
- 
+ <br></br>
 
 pattern-cl : ‘pattern’ syn-assign ‘(‘ entRef ‘,’ expression-spec ’)’ 
 
@@ -897,14 +952,20 @@ var\_name: NAME
 const\_value : INTEGER
 
 
-<br>
+<br></br>
 
-With respect to [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), a few examples of simple questions that can be translated into PQL queries follow:
+**Notes:**
+
+1. PQL is case-sensitive. The grammar shows the accepted casing for the keywords of the language. Due to case-sensitivity, synonyms “abc” and “Abc” are two different synonyms. 
+2. Spaces (including multiple spaces and tabs, or no spaces) can be used freely in PQL. For example, tokenizer should recognize three tokens ‘x’, ‘+’ and ‘y” in any of the following three character streams: 
+    * x+y,      x + y,   x +y
+
+With respect to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), a few examples of simple questions that can be translated into PQL queries follow:
 
 
 ### a Queries with no such that and pattern clause
 
-<br>
+<br></br>
 
 **Q1. What are the procedures in the program?**
 
@@ -914,7 +975,7 @@ _Select p_
 
 The declaration “procedure p” refers to entities of type procedures found in the SIMPLE program that is analyzed. This query returns as a result all the procedures in the program. The results are displayed as a list of procedure names.
 
-With respect to [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), the results of evaluating the query are:
+With respect to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), the results of evaluating the query are:
 
 -- answer: _procedures “main”, “readPoint”, “printResults”, “computeCentroid”_
 
@@ -925,8 +986,6 @@ In your SPA implementation, the format of the result should be a list of strings
 The order of the names of the procedures does not matter. Hence, another correct result is: 
 
 -- answer: _printResults, main, readPoint, computeCentroid_
-
-<br>
 
 **Q2. What are the variables in the program?**
 
@@ -1035,7 +1094,7 @@ Another way to identify a sub-expression is to use brackets, and every bracket i
 
 Do not forget that expression in SIMPLE are left-associative (by [CSG](#23-syntax-grammar-of-simple)).
 
-With reference to [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), the following questions can be translated into PQL queries:
+With reference to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), the following questions can be translated into PQL queries:
 
 **Q9. Find assignments that contain expression count + 1 on the right hand side**
 
@@ -1061,7 +1120,7 @@ _Select newa pattern newa ( “normSq” , \_“cenX \* cenX”\_)_
 
 -- answer: _statement #14_
 
-### d Queries with one pattern clause and one such that
+### d Queries with one pattern clause and one such that clause
 
 **Q11: Find while loops with assignment to variable “count”**
 
@@ -1148,7 +1207,7 @@ a | b     - a or b
 
 brackets ( and ) are used for grouping
 
-<br>
+<br></br>
 
 **Lexical tokens:**
 
@@ -1178,7 +1237,7 @@ design-entity : ‘stmt’ | ‘read’ | ‘print’ | ‘call’ | ‘while’
 
 ‘prog\_line’ | ‘procedure’ 
 
-<br>
+<br></br>
 
 **Grammar Rules:**
 
@@ -1196,7 +1255,7 @@ suchthat-cl : ‘such that’ relCond
 
 pattern-cl : ‘pattern’ patternCond
 
-<br>
+<br></br>
 
 attrCond : attrCompare ( ‘and’ attrCompare )\*
 
@@ -1212,9 +1271,7 @@ attrRef : synonym ‘.’ attrName
 
 relCond : relRef ( ‘and’ relRef )\*
 
-relRef : ModifiesP | ModifiesS | UsesP | UsesS | Calls | CallsT |
-
-      Parent | ParentT | Follows | FollowsT | Next | NextT | Affects | AffectsT
+relRef : ModifiesP | ModifiesS | UsesP | UsesS | Calls | CallsT | Parent | ParentT | Follows | FollowsT | Next | NextT | Affects | AffectsT
 
 ModifiesP : ‘Modifies’ ‘(’ entRef ‘,’ entRef ‘)’
 
@@ -1304,7 +1361,8 @@ stmt.stmt#, read.stmt#, print.stmt#, call.stmt#, while.stmt#, if.stmt#, assign.s
 
 ### 4.2.3 Query examples
 
-With respect to [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), a few examples of questions that can be translated into PQL queries (using the basic and advanced relationships) follow:
+<!-- TODO: fill link -->
+With respect to [Code 5](), a few examples of questions that can be translated into PQL queries (using the basic and advanced relationships) follow:
 
 **Q15: What are the procedures in the program call another procedure?**
 
@@ -1417,6 +1475,8 @@ _procedure p, q;_
 _Select <p,q > such that Calls (p, q)_
 
 --- answer: _<First, Second>, <Second, Third>_
+
+<br></br>
 
 The following queries do not refer to a SIMPLE program source code. They are meant to help you understand how to use PQL.
 
@@ -1614,7 +1674,7 @@ Answer: If there is a procedure that calls some other procedure in the program, 
 
 ### 4.2.8 Format for PQL queries
 
-A [complete grammar](#421-full-grammar-of-pql) of PQL is shown above. The following is a general format of PQL queries:
+A [complete grammar of PQL](#421-full-grammar-of-pql) is shown above. The following is a general format of PQL queries:
 
 select-cl : declaration\*  Select result-cl ( with-cl | suchthat-cl | pattern-cl )\*
 
