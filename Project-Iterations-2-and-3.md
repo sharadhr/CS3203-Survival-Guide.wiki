@@ -44,7 +44,7 @@ CS3203 is a team project and is evaluated as such. Different students may contri
 
 All the students in team share equal responsibility for creating team spirit, and making the team work as a whole. Should a problem arise, each student must be willing to work towards resolving the problem. Do not hesitate to ask your consultation tutor for mediation - in the past almost all problems could be helped if addressed early. Each student should deliver work products according to the project plans set by the whole team. 
 
-Reminder: Read this document ahead of approaching deadlines. Ask your lecturer or consultation tutor, should you have any queries.
+_Reminder: Read this document ahead of approaching deadlines. Ask your lecturer or consultation tutor, should you have any queries._
 
 # Revision of the Prototype
 
@@ -79,7 +79,7 @@ Here is a list of suggested activities for this revision stage:
 
 **Submission:**
 
-1. **Report**: Create a PDF file, named **Team<XX>.pdf**, where <XX> is your team number. The PDF file should include **the team number**, as well as **the full names, and email addresses of the team members.**
+1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and email addresses of the team members.**
 2. Submit Report to LumiNUS -> Files -> Student Submission -> Iteration 2.
 3. Each team should submit only **one** copy of the report. For multiple submissions received from the same team, we will mark the most recent one.
 4. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
@@ -89,8 +89,8 @@ Here is a list of suggested activities for this revision stage:
 
 **Late Submission Policy:**
 
-Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 25)
-We will **not** accept your report after **Tue, 23 Mar, 2pm**.
+* Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 25)
+* We will **not** accept your report after **Tue, 23 Mar, 2pm**.
 
 # 1. The scope of implementation in Iteration 2
 
@@ -118,13 +118,13 @@ Queries should involve multiple **such that, with,** and **pattern** clauses, wi
 
 Queries should involve the following relationships:
 
-Follows, Follows*, Parent, Parent*
+Follows, Follows\*, Parent, Parent\*
 
 Modifies, Uses (for all statements including procedure calls, as well as procedures)
 
-Calls, Calls*
+Calls, Calls\*
 
-Next, Next*
+Next, Next\*
 
 <br></br>
 
@@ -134,19 +134,19 @@ LETTER: A-Z | a-z -- capital or small letter
 
 DIGIT: 0-9
 
-IDENT : LETTER ( LETTER | DIGIT )*
+IDENT : LETTER ( LETTER | DIGIT )\*
 
-NAME : LETTER ( LETTER | DIGIT )*
+NAME : LETTER ( LETTER | DIGIT )\*
 
 INTEGER : DIGIT+
 
 synonym : IDENT
 
-stmtRef : synonym | ‘_’ | INTEGER
+stmtRef : synonym | ‘\_’ | INTEGER
 
-entRef : synonym | ‘_’ | ‘"’ IDENT ‘"’
+entRef : synonym | ‘\_’ | ‘"’ IDENT ‘"’
 
-lineRef : synonym | ‘_’ | INTEGER
+lineRef : synonym | ‘\_’ | INTEGER
 
 elem : synonym | attrRef
 
@@ -154,19 +154,19 @@ attrName : ‘procName’| ‘varName’ | ‘value’ | ‘stmt#’
 
 design-entity : ‘stmt’ | ‘read’ | ‘print’ | ‘call’ | ‘while’ | ‘if’ | ‘assign’ | ‘variable’ | ‘constant’ |    
 
-‘prog_line’ | ‘procedure’
+‘prog\_line’ | ‘procedure’
 
 <br></br>
 
 Grammar Rules:
 
-select-cl : declaration* ‘Select’ result-cl ( suchthat-cl | with-cl | pattern-cl )*
+select-cl : declaration\* ‘Select’ result-cl ( suchthat-cl | with-cl | pattern-cl )\*
 
-declaration : design-entity synonym ( ‘,’ synonym )* ‘;’
+declaration : design-entity synonym ( ‘,’ synonym )\* ‘;’
 
 result-cl : tuple | ‘BOOLEAN’
 
-tuple: elem | ‘<’ elem ( ‘,’ elem )* ‘>’
+tuple: elem | ‘\<’ elem ( ‘,’ elem )\* ‘\>’
 
 with-cl : ‘with’ attrCond
 
@@ -176,23 +176,21 @@ pattern-cl : ‘pattern’ patternCond
 
 <br></br>
 
-attrCond : attrCompare ( ‘and’ attrCompare )*
+attrCond : attrCompare ( ‘and’ attrCompare )\*
 
 attrCompare : ref ‘=’ ref
 
 ref : ‘”’ IDENT ‘”’ | INTEGER | attrRef | synonym
 
-//synonym must be of type ‘prog_line’
+//synonym must be of type ‘prog\_line’
 
 attrRef : synonym ‘.’ attrName
 
 <br></br>
 
-relCond : relRef ( ‘and’ relRef )*
+relCond : relRef ( ‘and’ relRef )\*
 
-relRef : ModifiesP | ModifiesS | UsesP | UsesS | Calls | CallsT |
-
-      Parent | ParentT | Follows | FollowsT | Next | NextT |
+relRef : ModifiesP | ModifiesS | UsesP | UsesS | Calls | CallsT | Parent | ParentT | Follows | FollowsT | Next | NextT |
 
 ModifiesP : ‘Modifies’ ‘(’ entRef ‘,’ entRef ‘)’
 
@@ -202,27 +200,27 @@ UsesP : ‘Uses’ ‘(’ entRef ‘,’ entRef ‘)’
 
 UsesS : ‘Uses’ ‘(’ stmtRef ‘,’ entRef ‘)’
 
-// The first argument for Modifies and Uses cannot be ‘_’ because it is unclear whether the ‘_’ stands for a statement or a procedure.
+// The first argument for Modifies and Uses cannot be ‘\_’ because it is unclear whether the ‘\_’ stands for a statement or a procedure.
 
 Calls : ‘Calls’ ‘(’ entRef ‘,’ entRef ‘)’
 
-CallsT : ‘Calls*’ ‘(’ entRef ‘,’ entRef ‘)’
+CallsT : ‘Calls\*’ ‘(’ entRef ‘,’ entRef ‘)’
 
 Parent : ‘Parent’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-ParentT : ‘Parent*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
+ParentT : ‘Parent\*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
 Follows : ‘Follows’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-FollowsT : ‘Follows*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
+FollowsT : ‘Follows\*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
 Next : ‘Next’ ‘(’ lineRef ‘,’ lineRef ‘)’
 
-NextT : ‘Next*’ ‘(’ lineRef ‘,’ lineRef ‘)’
+NextT : ‘Next\*’ ‘(’ lineRef ‘,’ lineRef ‘)’
 
 <br></br>
 
-patternCond : pattern ( ‘and’ pattern )*
+patternCond : pattern ( ‘and’ pattern )\*
 
 pattern : assign | while | if
 
@@ -230,23 +228,23 @@ assign : syn-assign ‘(‘ entRef ‘,’ expression-spec ‘)’
 
 // syn-assign must be of type ‘assign’.
 
-expression-spec :  ‘"‘ expr’"’ | ‘_’ ‘"’ expr ‘"’ ‘_’ | ‘_’
+expression-spec :  ‘"‘ expr’"’ | ‘\_’ ‘"’ expr ‘"’ ‘\_’ | ‘\_’
 
 expr: expr ‘+’ term | expr ‘-’ term | term
 
-term: term ‘*’ factor | term ‘/’ factor | term ‘%’ factor | factor
+term: term ‘\*’ factor | term ‘/’ factor | term ‘%’ factor | factor
 
-factor: var_name | const_value | ‘(’ expr ‘)’
+factor: var\_name | const\_value | ‘(’ expr ‘)’
 
-var_name: NAME
+var\_name: NAME
 
-const_value : INTEGER
+const\_value : INTEGER
 
-if : syn-if ‘(’ entRef ‘,’ ‘_’ ‘,’ ‘_’ ‘)’
+if : syn-if ‘(’ entRef ‘,’ ‘\_’ ‘,’ ‘\_’ ‘)’
 
 // syn-if must be of type ‘if’
 
-while : syn-while ‘(’ entRef ‘,’ ‘_’ ‘)’
+while : syn-while ‘(’ entRef ‘,’ ‘\_’ ‘)’
 
 // syn-while must be of type ‘while’
 
@@ -271,7 +269,7 @@ The proposal for such an extension should be discussed with the consultation tut
 Note that the complexity of the proposed extension might vary from team to team. Your consultation tutor will advise you regarding the complexity of your extension. Different complexities will translate into different number of marks awarded to the team (if defined in Iteration 2 and implemented correctly in Iteration 3).
 
 ## 1.6 Constraints
-Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation.
+Your solution must be scalable, therefore pre-computing Next\*, Affects and Affects\* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next\*, Affects and Affects\* on demand, during query evaluation.
 
 # 2. Report
 Structure your report as described in [Project Report Template](../tree/main/report-template/report-template.docx).
@@ -308,10 +306,10 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 
 **Submission**:
 
-1. **Report**: Create a PDF file, named Team<XX>.pdf, where <XX> is your team number. The PDF file should include **the team number**, as well as **the full names, email addresses of the team members.** (We may need to contact you during testing.)
-2. **Code**: Create one folder, named **Code<XX>**, where <XX> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with AutoTester) that we will build, run and test. Include here the code for the extensions.
-3. **Test Cases**: Create one folder, named "Tests<XX>", where <XX> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should cover full (basic + advanced) SPA requirements.
-4. Place the report and the Code and Test folders in another folder named **Team<XX>**, and archive it in a file named **Team<XX>.zip**. Submit the archive via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3**.
+1. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, email addresses of the team members.** (We may need to contact you during testing.)
+2. **Code**: Create one folder, named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with AutoTester) that we will build, run and test. Include here the code for the extensions.
+3. **Test Cases**: Create one folder, named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should cover full (basic + advanced) SPA requirements.
+4. Place the report and the Code and Test folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3**.
 5. Detailed guidelines for LumiNUS submission are given in [**Appendix A**](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3).
 6. Each team should submit only one copy of the report and code. For multiple submissions received from the same team, we will mark the most recent one.
 7. Your code submitted on LumiNUS will be reviewed and graded. The grade for this code review counts towards the final grade.
@@ -331,7 +329,7 @@ Full SPA requirements as described in the Wiki page Full SPA requirements.
 (Note: Your priority for this iteration should be on completing the full SPA requirements. You should consider implementing extensions only if you have sufficient time and manpower to spare. Please discuss with your consultation tutor and formulate your plan accordingly.)
 
 ## 4.1 Challenges in Iteration 3
-* Affects and Affects*,
+* Affects and Affects\*,
 * Query evaluation optimization strategies,
 * System testing for your full SPA
 
@@ -342,7 +340,7 @@ Once the extension is implemented, your system should still follow (and work acc
 
 ## 4.3 Constraints
 
-Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation. Please follow the instructions for Iteration 2.
+Your solution must be scalable, therefore pre-computing Next\*, Affects and Affects\* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next\*, Affects and Affects\* on demand, during query evaluation. Please follow the instructions for Iteration 2.
 
 # 5. Report
 
@@ -394,7 +392,7 @@ The extensions are evaluated based on the correctness of the implementation and 
 ## LumiNUS Submission
 
 **How to submit:**
-Create a folder called **Team<XX>** with your code, documentation and supplementary information. Archive this folder in an archive called **Team<XX>.zip**, where <XX> is your team's number.
+Create a folder called **Team\<XX\>** with your code, documentation and supplementary information. Archive this folder in an archive called **Team\<XX\>.zip**, where \<XX\> is your team's number.
 
 Submit the archive via LumiNUS:
 
@@ -402,10 +400,10 @@ Submit the archive via LumiNUS:
 
 **What to submit:**
 
-As we only use the source code from your submission archive for testing, please ensure that you have included all required files. In the folder called Team<XX>, include the following:
+As we only use the source code from your submission archive for testing, please ensure that you have included all required files. In the folder called Team\<XX\>, include the following:
 
-1. File **Team<XX>.pdf** containing the final report.
-2. Directory called **Code<XX>** containing (at least):
+1. File **Team\<XX\>.pdf** containing the final report.
+2. Directory called **Code\<XX\>** containing (at least):
 
     * Source code of SPA. 
 
@@ -423,7 +421,7 @@ As we only use the source code from your submission archive for testing, please 
 
         * txtfile with instructions on how to compile and run your SPA, and any other information we may need in order to test your SPA.
     
-    * Directory called **Tests<XX>** containing tests you used for System Testing. These tests should be written in AutoTester format. Organize your tests in a logical way and write a README file to explain how to run them. In addition, include testcases for your extensions, if any, in a directory called test_extensions.
+    * Directory called **Tests\<XX\>** containing tests you used for System Testing. These tests should be written in AutoTester format. Organize your tests in a logical way and write a README file to explain how to run them. In addition, include testcases for your extensions, if any, in a directory called test\_extensions.
 
 **Important notes:**
 
@@ -472,10 +470,10 @@ procedure Bill {
 02      call Mary;
 03      y = x + 6;
 04      x = 5;
-05      z = x * y + 2; }
+05      z = x \* y + 2; }
 
 procedure Mary {
-06      y = x * 3;
+06      y = x \* 3;
 07      call John;
 08      z = x + y; }
 
@@ -483,7 +481,7 @@ procedure John {
 09      if (i > 0) then {
 10              x = x + z; } }
         else {
-11              y = x * y; } }
+11              y = x \* y; } }
 ```
 ![figure-12](images/fig12.png)
 
@@ -525,7 +523,7 @@ A **control flow path** (n<sub>1</sub>, …, n<sub>k</sub>) in CFGBip is the one
 
 **Definition 2: AffectsBip**
 
-Let a1 and a2 be two assignment statements such that a1 modifies value of variable v and a2 uses the value of variable v. **AffectsBip** (a1, a2) holds if there is a control flow path in CFGBip from a1 to a2, i.e., NextBip*(a1, a2), such that v is not modified in any assignment statement on that path (excluding a1 and a2).
+Let a1 and a2 be two assignment statements such that a1 modifies value of variable v and a2 uses the value of variable v. **AffectsBip** (a1, a2) holds if there is a control flow path in CFGBip from a1 to a2, i.e., NextBip\*(a1, a2), such that v is not modified in any assignment statement on that path (excluding a1 and a2).
 
 **_Extension b_: General case of CFGBip and AffectsBip**
 
@@ -559,7 +557,7 @@ In the first attempt to capture valid control flows, we embed a new instance of 
 
 ![figure-14](images/fig14.png)
 
-We define NextBip, NextBip*, control flow path, AffectsBip and AffectsBip* in the same way as in Extension 2a for a single-call-only case.
+We define NextBip, NextBip\*, control flow path, AffectsBip and AffectsBip\* in the same way as in Extension 2a for a single-call-only case.
 
 **2. Generalized CFGBip with labeled edges**
 
@@ -605,11 +603,11 @@ Definition of **NextBip** is the same as before, except that BranchIn and Branch
 
 A **control flow path** (n<sub>1</sub>, …, n<sub>k</sub>) in CFGBip is the one in which NextBip (n<sub>i, n<sub>i+1</sub>)  and any traversed link BranchIn is followed by BranchBack with same label, with no other BranchBack links from the same procedure between them.
 
-**NextBip*** (n<sub>1</sub>, n<sub>k</sub>) holds for any program lines such that there is a control flow path from n<sub>1</sub> to n<sub>k</sub>.
+**NextBip\*** (n<sub>1</sub>, n<sub>k</sub>) holds for any program lines such that there is a control flow path from n<sub>1</sub> to n<sub>k</sub>.
 
 **Definition 4: AffectsBip**
 
-Let a1 and a2 be two assignment statements such that a1 modifies value of variable v and a2 uses the value of variable v. **AffectsBip** (a1, a2) holds if there is a control flow path from a1 to a2 – i.e., NextBip*(a1, a2) – such that v is not modified in any assignment statement on that path (excluding a1 and a2).
+Let a1 and a2 be two assignment statements such that a1 modifies value of variable v and a2 uses the value of variable v. **AffectsBip** (a1, a2) holds if there is a control flow path from a1 to a2 – i.e., NextBip\*(a1, a2) – such that v is not modified in any assignment statement on that path (excluding a1 and a2).
 
 **Definition 5: AffectsBip\***
 
@@ -632,7 +630,7 @@ procedure C {
 07      c = d; }
 ```
 
-Is AffectsBip* (7, 4) true or false? If we define **AffectsBip\*** simply as a transitive closure of **AffectsBip**, the answer should be true because AffectBip (7, 6) and AffectsBip (6, 5) and AffectsBip (5, 4).
+Is AffectsBip\* (7, 4) true or false? If we define **AffectsBip\*** simply as a transitive closure of **AffectsBip**, the answer should be true because AffectBip (7, 6) and AffectsBip (6, 5) and AffectsBip (5, 4).
 
 **PQL queries with NextBip, NextBip\*, AffectsBip, and AffectsBip\***
 
@@ -644,11 +642,11 @@ relRef : ModifiesP | ModifiesS | UsesP | UsesS | Calls | CallsT | Parent | Paren
 
 NextBip : ‘NextBip’ ‘(’ lineRef ‘,’ lineRef ‘)’
 
-NextBipT : ‘NextBip*’ ‘(’ lineRef ‘,’ lineRef ‘)’
+NextBipT : ‘NextBip\*’ ‘(’ lineRef ‘,’ lineRef ‘)’
 
 AffectsBip : ‘AffectsBip’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
-AffectsBipT : ‘AffectsBip*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
+AffectsBipT : ‘AffectsBip\*’ ‘(’ stmtRef ‘,’ stmtRef ‘)’
 
 **Hints**
 
