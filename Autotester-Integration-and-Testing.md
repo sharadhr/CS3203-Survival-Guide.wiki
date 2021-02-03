@@ -1,13 +1,11 @@
 * [Introduction](#introduction)
-* 3\. [AutoTester Integration and Documentation](#autotester-integration-and-documentation)
+* 3\. [AutoTester Integration](#autotester-integration)
     * 3.1. [Compiling and running the AutoTester](#compiling-and-running-the-autotester)
     * 3.2. [Integration between SPA and AutoTester](#32-integration-between-spa-and-autotester)
-* [FAQ](#faq)
 
+In this section, we will cover the required integration and subsequent testing that you should cover in your Autotester project. We will not cover the platform specific build pr
 
-In this section, we will cover the required integration and subsequent testing that you should cover in your Autotester project. 
-
-# AutoTester Integration and Documentation
+# AutoTester Integration
 
 Your SPA implementation will be tested using an automated tester called Autotester. The AutoTester is implemented in C++11, and it is integrated in the StartupSPASolution. 
 
