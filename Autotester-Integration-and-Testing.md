@@ -1,66 +1,90 @@
 * [Introduction](#introduction)
-* 3\. [AutoTester Integration](#autotester-integration)
-    * 3.1. [Compiling and running the AutoTester](#compiling-and-running-the-autotester)
-    * 3.2. [Integration between SPA and AutoTester](#32-integration-between-spa-and-autotester)
+* [AutoTester Integration](#autotester-integration)
+    * [Running the AutoTester](#running-the-autotester)
+    * [Integration between SPA and AutoTester](#integration-between-spa-and-autotester)
+* [Unit/Integration Testing](#autotester-integration)
 
-In this section, we will cover the required integration and subsequent testing that you should cover in your Autotester project. We will not cover the platform specific build pr
+# Introduction
+
+In this section, we will cover the required integration and subsequent testing that you should cover in your Autotester project. We will not cover the platform specific build and install instructions, you may refer to the respective parts - [Windows Visual Studio Startup SPA Solution](Windows-Startup-SPA-Solution) and [Cross-platform Cmake Startup SPA Solution](Cross-platform-Startup-SPA-Solution).
 
 # AutoTester Integration
 
-Your SPA implementation will be tested using an automated tester called Autotester. The AutoTester is implemented in C++11, and it is integrated in the StartupSPASolution. 
-
+Your SPA implementation will be tested using an automated tester called Autotester. The AutoTester is implemented in C++11, and it is integrated in your SPA Solution Project. 
 The system testing during project evaluation is done using the AutoTester! Hence integrate and use AutoTester as early as possible!
 
-## Compiling and running the AutoTester
+> **Question: Where is the Autotester main function?**
+>
+> You would not be able to find the main function in SPA Solution Project. You can think of it in this manner - the main function is in the client's code and the implementation is hidden from you. Your code will interface with the autotester via a well-defined API. In short, you should not change the AutoTester source files to add a method main, instead implement the API found in `TestWrapper.h`. See [Integration between SPA and AutoTester](#integration-between-spa-and-autotester) for more details.
 
-AutoTester is compiled using Cmake, by linking the autotester libraries and spa libraries.. 
+## Running the AutoTester
 
-Important: The 'main' method is located in the AutoTester library (which is already linked in the Autotester project). Therefore, you should not change the AutoTester source files to add a method main. 
+```
+<Autotester-binary> <SIMPLE-source> <SIMPLE-queries> <output-xml> -f <query-id>
+```
 
-To run the AutoTester from a command prompt, navigate to the executable file and input: 
+The AutoTester binary accepts three arguments and one optional argument:
 
-> AutoTester ..\Tests\Sample_source.txt ..\Tests\Sample_queries.txt ..\Tests\out.xml
+1. `<SIMPLE-source>` The file path of the SIMPLE source. This file contains the SIMPLE source code that will be analyzed in test format. 
+2. `<SIMPLE-queries>` The file path containing the queries
+This file contains the queries that have to be evaluated based on the SIMPLE source code. The file may contain multiple queries, one after another. 
+3. `<output-xml>` The file path of the output xml from this run.
+4. `-f <query-id>` The specific Query-Id from which the tests will start the run from, referring to the query ids from `<SIMPLE-queries>` file.
 
-The AutoTester accepts three arguments:
+The paths are dependent on the platform. After navigating to the location of the autotester, you can run autotester against the Sample source and queries. For example:
 
-The name of the file containing the SIMPLE source
-This file contains the SIMPLE source code that will be analyzed in test format. 
+* Mac/Linux via CMake: `./autotester ../../../tests/Sample_source.txt ../../../tests/Sample_queries.txt ../../../tests/out.xml`
+* Windows via VS: `.\AutoTester.exe ..\Tests\Sample_source.txt ..\Tests\Sample_queries.txt ..\Tests\out.xml`
 
-The name of the file containing the queries
-This file contains the queries that have to be evaluated based on the SIMPLE source code. The file may contain multiple queries, one after another. Each query is defined using 5 lines, as shown in the following example:
+### Format of SIMPLE queries
 
-1 - comment → Query id and comment
+The file may contain multiple queries, one after another. Each query is defined using 5 lines, as shown in the following example. The text after → is for illustration and clarity of explaination, and the text should not exist in the queries file.
 
-while w; → declaration for PQL query
+```
+1 - comment                       → Query id and comment
+while w;                          → declaration for PQL query
+Select w such that Parent(w, 7)   → PQL query 
+None                              → expected result of the query
+5000                              → time limit (in ms)
+```
 
-Select w such that Parent(w, 7) → PQL query 
+The query id should be unique, although the autotester will run though if the queries id are not unique.
 
-None → expected result of the query
+Here, we shall now discuss the different formats of the returned results:
 
-5000 → time limit (in ms) 
+    Select BOOLEAN ......
 
-Note that the AutoTester will compare the results returned by your SPA with the expected results shown in the file and decide if the query passed (total match) or failed (results are not matched). 
+For boolean results, the results list contains only one element - "true" or "false", with all characters in lowercase.
 
-* The output file to store the results of the testing
+    Select a such that ....
 
-You may find a few sample input files in “tests” folder.
+For example, if your answer is 9, 7, 1 and 3, then the results list will contain 4 string elements: "9", "7", "1" and "3". Note that you only need to return the statement number(s) if the synonym in the Select clause is of type statement, assign, while or if. If the synonym is of type variable or procedure, return the variable and procedure names respectively. 
 
-Alternatively, you may run AutoTester with additional arguments:
+If there are no results, just leave the results list empty. Don't add anything to the results list, not even an empty string. The following queries deal with empty results in this manner.
 
-> AutoTester ..\Tests\Sample_source.txt ..\Tests\Sample_queries.txt ..\Tests\out.xml -f Query-Id
+    Select <p, s> such that ...
 
-'-f Query-Id' runs AutoTester from a specific Query-Id onwards from the queries file ('Sample_queries.txt')
+For tuple results, each result is stored as a string in the results list. However, each component of a result must be separated by one space. For example, if the results are <p, 1>, <q, 4>, then the results list will contain 2 elements: "p 1" and "q 4". Notice that there is only one space between p and 1 as well as q and 4 (_two or more spaces are not allowed_).
 
-> AutoTester ..\Tests\Sample_source.txt ..\Tests\Sample_queries.txt ..\Tests\out.xml -n Query-Id -t Time-Allowed
+    Select s.stmt#... or Select <p.procName, v.varName>...
 
-'-n Query-Id -t Time-Allowed' runs AutoTester for a specific Query-Id in the queries file ('Sample_queries.txt'). The query evaluation is stopped after 'Time-Allowed' miliseconds
+The format of the results is similar to the previous two cases. For example, if the results to "Select s.stmt#..." are 1 and 6, the results list will contain 2 elements: "1" and "6".
 
-Once the testing is completed, you can view the results of the testing by opening out.xml using Mozilla Firefox (see below for troubleshooting notes).
+> **How are the results matched?**
+>
+> The order of the results is not important. The AutoTester will do the sorting of the results for you. The AutoTester will also remove any duplicates it finds in the answers. For example, if you return the answers "1", "3", "3", "2", "3", the AutoTester will consider your answers to be just "1", "2" and "3". Note that when the result is a procedure name or variable name, make sure you do not change the casing. For example, if the result is procedure First, it should be returned as "First", not "first" or "FIRST" or "FiRSt" etc.
 
-Notes: 
+### Output XML
 
-* Remember to visit about:config in the location (address) bar and change the preference "privacy.file_unique_origin" to false. (You only need to do this once.)
-* Make sure that analysis.xsl file is located in the same folder with your xml output file. You may find “analysis.xsl” in the tests folder.
+![Output XML](images/fig19.png)
+
+The AutoTester will compare the results returned by your SPA with the expected results shown in the file and decide if the query passed (total match) or failed (results are not matched). Once the testing is completed an xml file is generated, you can view the results of the testing by opening `out.xml` using a browser (shown above).
+
+The XML would need the XML style file `analysis.xsl` to be in the same folder to be displayed correctly using the browser. You may find `analysis.xsl` in the tests folder.
+
+> **Recommended browser - Firefox**
+> 
+> Remember to visit `about:config` in the location (address) bar and change the preference `privacy.file_unique_origin` to false. Note that you only need to do this once.
 
 ## Integration between SPA and AutoTester
 
@@ -94,35 +118,11 @@ class TestWrapper : public AbstractWrapper {
 #endif
 ```
 
-First, in the header file (TestWrapper.h), include any other header files necessary for compiling the TestWrapper class. If you need to use instance variables in your implementation, create a private section in the class specification and declare your instance variables there. Next, you need to implement the 3 methods specified in TestWrapper.h by writing code for the methods in TestWrapper.cpp.
+First, in the header file `TestWrapper.h`, include any other header files necessary for compiling the TestWrapper class. If you need to use instance variables in your implementation, create a private section in the class specification and declare your instance variables there. Next, you need to implement the 3 methods specified in `TestWrapper.h` by writing code for the methods in `TestWrapper.cpp`:
 
-The first method is the default constructor. In this method, you can create objects that you will need later on for parsing and query evaluation. You can also do any initialization your need for your SPA here. 
-
-The second method is called parse. The AutoTester will pass the name of the SIMPLE source file through parameter "filename" of this method. What you need to do here is to write code that will invoke the parser/design extractor of your SPA to create the PKB components from the source file.
-
-The third method is called evaluate. It has 2 parameters: query will contain the query string while results will store the answers to the query. Here, you will write code that will invoke your SPA to evaluate the query. The answers to the query will be subsequently stored in the results list.
-
-The PQL query comes in the form of a single line (even though it is given as two lines in the test case file - those two lines are concatenated by the AutoTester with a space in the middle). For example, "assign a; stmt s; Select <a, s> such that Parent(s, a)". There are only spaces between the declarations and the query (not a newline). On the other hand, answers to the query must be stored as std::strings in the results list. For example, if the answer to the query is 1 2, 1 5 and 1 8, results will contain 3 elements: "1 2", "1 5" and "1 8". We shall now discuss the different formats of the returned results:
-
-    a. Select BOOLEAN ......
-
-For boolean results, the results list contains only one element - "true" or "false", with all characters in lowercase.
-
-    a. Select a such that ....
-
-For example, if your answer is 9, 7, 1 and 3, then the results list will contain 4 string elements: "9", "7", "1" and "3". Note that you only need to return the statement number(s) if the synonym in the Select clause is of type statement, assign, while or if. If the synonym is of type variable or procedure, return the variable and procedure names respectively.
-
-    a. Select <p, s> such that ...
-
-For tuple results, each result is stored as a string in the results list. However, each component of a result must be separated by one space. For example, if the results are <p, 1>, <q, 4>, then the results list will contain 2 elements: "p 1" and "q 4". Notice that there is only one space between p and 1 as well as q and 4 (two or more spaces are not allowed).
-
-    a. Select s.stmt#... or Select <p.procName, v.varName>...
-
-The format of the results is similar to the previous two cases. For example, if the results to "Select s.stmt#..." are 1 and 6, the results list will contain 2 elements: "1" and "6".
-
-    a. If there are no results, just leave the results list empty. Don't add anything to the results list, not even an empty string.
-
-Important: The order of the results is not important. The AutoTester will do the sorting of the results for you. The AutoTester will also remove any duplicates it finds in the answers. For example, if you return the answers "1", "3", "3", "2", "3", the AutoTester will consider your answers to be just "1", "2" and "3". Note also that when the result is a procedure name or variable name, make sure you do not change the casing. For example, if the result is procedure First, it should be returned as "First", not "first" or "FIRST" or "FiRSt" etc.
+1. The first method is the default constructor `TestWrapper()`, you can create objects that you will need later on for parsing and query evaluation. You can also do any initialization your need for your SPA here. Remember to also implement the destructor `~TestWrapper()`.
+2. For the method `virtual void parse(std::string filename);`, the AutoTester will pass the name of the SIMPLE source file through parameter "filename" of this method. What you need to do here is to write code that will invoke the parser/design extractor of your SPA to create the PKB components from the source file.
+3. For the method `virtual void evaluate(std::string query, std::list<std::string>& results);`, it has 2 parameters: query will contain the query string while results will store the answers to the query. Here, you will write code that will invoke your SPA to evaluate the query. The answers to the query will be subsequently stored in the results list.
 
 The AutoTester works in a cooperative mode. In other words, instead of forcing your program to stop whenever the time limit is reached during the evaluation of a query, it will first signal to your program to stop. Then, it waits for a couple of seconds for your program to do any clean up e.g. deallocating memory. If your program returns within the extended time limit, the AutoTester will continue with the next query. Otherwise, it will print out a message to inform us that the program has refused to terminate, in which case we will forcefully terminate the whole testing and give a full penalty for that query. To do the checking of the stop signal, you need to add some code into your own SPA program as sketched out in the following pseudocode:
 
@@ -140,3 +140,17 @@ for each query_clause in query do
 ```
 
 However, in many instances it is impossible to catch and implement the GlobalStop, so no penalty is applied if you do not implement it. 
+
+# Unit/Integration Testing
+
+Unit and Integration Testing in handled differently on Visual Studio and CMake, using different testing frameworks. You can read more in the links below.
+
+1. Windows Visual Studio Startup SPA Solution - [Visual Studio Testing Framework](https://docs.microsoft.com/en-us/visualstudio/test/writing-unit-tests-for-c-cpp?view=vs-2019#basic-test-workflow)
+2. Cross-platform Cmake Startup SPA Solution - [Catch2](https://github.com/catchorg/Catch2/blob/devel/docs/tutorial.md) 
+
+
+We have included some code stubs to start you off, screenshots are shown below for both project types. Fill in the test cases as needed for Unit Testing and Integration Testing.
+
+![Output XML](images/fig20.png)
+
+![Output XML](images/fig21.png)
