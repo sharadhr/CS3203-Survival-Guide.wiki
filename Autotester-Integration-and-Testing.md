@@ -1,3 +1,10 @@
+* [Introduction](#introduction)
+* 3\. [AutoTester Integration and Documentation](#autotester-integration-and-documentation)
+    * 3.1. [Compiling and running the AutoTester](#compiling-and-running-the-autotester)
+    * 3.2. [Integration between SPA and AutoTester](#32-integration-between-spa-and-autotester)
+* [FAQ](#faq)
+
+
 In this section, we will cover the required integration and subsequent testing that you should cover in your Autotester project. 
 
 # AutoTester Integration and Documentation
@@ -57,7 +64,7 @@ Notes:
 * Remember to visit about:config in the location (address) bar and change the preference "privacy.file_unique_origin" to false. (You only need to do this once.)
 * Make sure that analysis.xsl file is located in the same folder with your xml output file. You may find “analysis.xsl” in the tests folder.
 
-## 3.2. Integration between SPA and AutoTester
+## Integration between SPA and AutoTester
 
 To call your SPA code from AutoTester, you only need to implement the TestWrapper class (already located in the AutoTester project). The following is the source of TestWrapper.h:
 
