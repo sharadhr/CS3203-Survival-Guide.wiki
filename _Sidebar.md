@@ -5,6 +5,7 @@
 
 [**Tools**](Tools)
 * [Downloads (updated week 2)](Downloads-(updated-week-2))
+* [Autotester Integration and Testing](Autotester-Integration-and-Testing))
 * [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
 * [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-Solution)
 * [Version Control System and Code Repository](Version-Control-System-and-Code-Repository)
