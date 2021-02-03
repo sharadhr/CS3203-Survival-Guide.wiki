@@ -2,7 +2,7 @@
 * [AutoTester Integration](#autotester-integration)
     * [Running the AutoTester](#running-the-autotester)
     * [Integration between SPA and AutoTester](#integration-between-spa-and-autotester)
-* [Unit/Integration Testing](#autotester-integration)
+* [Unit/Integration Testing](#unitintegration-testing)
 
 # Introduction
 
