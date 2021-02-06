@@ -86,7 +86,7 @@ procedure ProcB {
 3.  print a; }
 ```
 
-A: No. In full SPA terminology, the word nested refers to the fact that s1 is a container statement and s2 appears directly in the statement list of s1.
+A: No. In full SPA terminology, the word nested refers to the fact that s1 is a container statement and s2 appears directly (or indirectly) in the statement list of s1.
 <br><br><br>
 
 Q: What is the maximum size / length of digits / characters for INTEGER and NAME are?
