@@ -347,7 +347,7 @@ Your solution must be scalable, therefore **pre-computing Next\*, Affects and Af
 
 # 5. Report
 
-Structure your report as described in [Project Report Template](../tree/main/report-template/report-template.docx).
+Structure your report as described in [Project Report Template](../raw/main/report-template/report-template.docx).
 
 It is important to make your report clear and readable. Make it as concise as possible, but also complete. Use good examples to illustrate your design.
 
