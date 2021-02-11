@@ -784,10 +784,10 @@ procedure q {
 
 6.    x = 5;
 7.    t = 4; 
-8.    if (z>0) then {
-9.        t = x + 1;}
+8.    if ( z > 0 ) then {
+9.        t = x + 1; }
        else {
-10.      y = z + x;}
+10.       y = z + x; }
 11.  x = t + 1; }
 ```
 
