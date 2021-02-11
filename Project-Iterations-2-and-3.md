@@ -108,7 +108,7 @@ Implement parser to parse complete source language SIMPLE, according to the SIMP
 * Implement **Basic Query Evaluator** (see [Section 1.4](#14-query-evaluator))
 * Start planning the optimization strategies for Query Evaluator.
 
-**The scope of PQL for Iteration 2:**
+**The sugested scope of PQL for Iteration 2:**
 
 Queries should allow tuple or BOOLEAN in the select clause.
 
