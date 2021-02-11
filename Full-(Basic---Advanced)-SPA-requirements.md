@@ -763,9 +763,11 @@ Suppose you have the following codes:
 
 ##### Code 7: Sample code for Affects with procedure calls
 ```
-1    x=a; 
-2    call p;
-3    v=x;
+procedure p {
+1.    x = a; 
+2.    call p;
+3.    v = x;
+}
 ```
 
 ##### Code 8: Sample code for Affects with procedure call and if statement
