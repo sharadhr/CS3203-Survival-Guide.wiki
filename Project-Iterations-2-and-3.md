@@ -79,7 +79,7 @@ Here is a list of suggested activities for this revision stage:
 
 **Submission:**
 
-1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and email addresses of the team members.**
+1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and matriculation number the team members.**
 2. Submit Report to LumiNUS -> Files -> Student Submission -> Iteration 2.
 3. Each team should submit only **one** copy of the report. For multiple submissions received from the same team, we will mark the most recent one.
 4. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
@@ -96,7 +96,7 @@ Here is a list of suggested activities for this revision stage:
 
 ## 1.1 Parsing source language SIMPLE
 
-Implement parser to parse complete source language SIMPLE, according to the SIMPLE grammar rules (Section 2 of the Wiki page).
+Implement parser to parse complete source language SIMPLE, according to the SIMPLE grammar rules as stated in [Section 2 of the Full SPA requirement](../Full-(Basic---Advanced)-SPA-requirements#2-source-language-simple).
 
 ## 1.2 PKB contents
 * Follows, Parent
