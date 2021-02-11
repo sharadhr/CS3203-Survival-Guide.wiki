@@ -275,7 +275,7 @@ Note that the complexity of the proposed extension might vary from team to team.
 Your solution must be scalable, therefore pre-computing Next\*, Affects and Affects\* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next\*, Affects and Affects\* on demand, during query evaluation.
 
 # 2. Report
-Structure your report as described in [Project Report Template](../tree/main/report-template/report-template.docx).
+Structure your report as described in [Project Report Template](../raw/main/report-template/report-template.docx).
 
 Your report should describe your whole project. You can repeat some information from the previous report so that the report is complete and standalone. (We will NOT check your previous report for information.)
 
