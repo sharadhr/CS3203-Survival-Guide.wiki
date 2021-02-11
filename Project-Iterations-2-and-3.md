@@ -5,7 +5,7 @@
 * [Introduction](#introduction)
 * [Revision of the Prototype](#revision-of-the-prototype)
 * [Iteration 2 Submission Instructions](#iteration-2-submission-instructions)
-* 1\. [The scope of implementation in Iteration 2](#1-the-scope-of-implementation-in-iteration-2)
+* 1\. [Suggested scope of implementation in Iteration 2](#1-suggested-scope-of-implementation-in-iteration-2)
     * 1.1 [Parsing source language SIMPLE](#11-parsing-source-language-simple)
     * 1.2 [PKB contents](#12-pkb-contents)
     * 1.3 [Query Processor](#13-query-processor)
