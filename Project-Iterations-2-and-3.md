@@ -96,7 +96,7 @@ Here is a list of suggested activities for this revision stage:
 
 ## 1.1 Parsing source language SIMPLE
 
-Implement parser to parse complete source language SIMPLE, according to the SIMPLE grammar rules as stated in [Section 2 of the Full SPA requirement](../Full-(Basic---Advanced)-SPA-requirements#2-source-language-simple).
+Implement parser to parse complete source language SIMPLE, according to the SIMPLE grammar rules as stated in [Section 2 of the Full SPA requirement](../wiki/Full-(Basic---Advanced)-SPA-requirements#2-source-language-simple).
 
 ## 1.2 PKB contents
 * Follows, Parent
