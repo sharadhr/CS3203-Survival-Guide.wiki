@@ -20,11 +20,11 @@
 <!---        * a\. [Follows/Follows*](#a-follows/follows)
             * b\. [Parent/Parent*](#b-parent/parent)
             * c\. [Uses](#c-uses)
-            * d\. [Modifies](#d-modifies) -->
+            * d\. [Modifies](#d-modifies) --->
         * 3.4.2\. [Advanced Relationships](#342-advanced-relationships)
 <!---        * e. [Calls/Calls*](#e-calls/calls)
             * f. [Next/Next*](#f-next/next)
-            * g. [Affects/Affects*](#g-affects/affects) -->
+            * g. [Affects/Affects*](#g-affects/affects) --->
 * 4\. [Query Language (PQL)](#4-query-language-pql)
     * 4.1\. [Basic Query Language](41-basic-query-language)
         * [Grammar of basic PQL:](#grammar-of-basic-pql)
