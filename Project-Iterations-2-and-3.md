@@ -24,7 +24,7 @@
 * [Appendix A: Guidelines for LumiNUS Submission and Presentation for Iteration 3](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3)
     * [LumiNUS Submission](#luminus-submission)
     * [Presentation in Week 13:](#presentation-in-week-13)
-* [Appendix B: Example of Extension Definition](#appendix-b-example-of-extension-definition)
+* [Appendix B: Extension Definition](#appendix-b-extension-definition)
 
 # Introduction
 
@@ -455,7 +455,7 @@ What to cover during the presentation:
 * Do NOT present things we already know from the Wiki page (e.g., what is SPA). You do not need to explain the design of every single component unless there is something special you want to tell us.
 * Basically, you should make use of the presentation to sell your SPA and convince us that your hard work this semester deserves a good grade. Therefore, concentrate mainly on your achievements and those special features of your SPA.
 
-# Appendix B: Example of Extension Definition
+# Appendix B: Extension Definition
 
 **Inter-procedural Affects and Affects\***
 
