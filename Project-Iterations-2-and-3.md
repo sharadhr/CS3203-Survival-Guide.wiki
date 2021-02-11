@@ -92,7 +92,10 @@ Here is a list of suggested activities for this revision stage:
 * Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 25)
 * We will **not** accept your report after **Tue, 23 Mar, 2pm**.
 
-# 1. The scope of implementation in Iteration 2
+# 1. Suggested scope of implementation in Iteration 2
+
+In this iteration, your team will choose a subset of the [Full SPA requirement](../wiki/Full-(Basic---Advanced)-SPA-requirements) to implement.
+The following subsections are some of the recommendations that your team can take.
 
 ## 1.1 Parsing source language SIMPLE
 
@@ -108,7 +111,7 @@ Implement parser to parse complete source language SIMPLE, according to the SIMP
 * Implement **Basic Query Evaluator** (see [Section 1.4](#14-query-evaluator))
 * Start planning the optimization strategies for Query Evaluator.
 
-**The sugested scope of PQL for Iteration 2:**
+**The suggested scope of PQL for Iteration 2:**
 
 Queries should allow tuple or BOOLEAN in the select clause.
 
