@@ -15,7 +15,7 @@
 * 2\. [Report](#2-report)
 * 3\. [Rough marking scheme](#3-rough-marking-scheme)
 * [Iteration 3 Submission Instructions](#iteration-3-submission-instructions)
-* 4\. [Suggested scope of implementation in Iteration 3](#4-suggested-scope-of-implementation-in-iteration-3)
+* 4\. [Scope of implementation in Iteration 3](#4-scope-of-implementation-in-iteration-3)
     * 4.1 [Challenges in Iteration 3](#41-challenges-in-iteration-3)
     * 4.2 [Extensions](#42-extensions)
     * 4.3 [Constraints](#43-constraints)
@@ -325,9 +325,9 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 * Penalty for code submission within 24 hours after the deadline: 6 points (out of 40)
 * We will not accept your report and/or code after **Sat, 17 Nov, 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
 
-# 4. Suggested scope of implementation in Iteration 3
+# 4. Scope of implementation in Iteration 3
 
-Full SPA requirements as described in the Wiki page Full SPA requirements.
+Full SPA requirements as described in the [Full SPA requirement](../wiki/Full-(Basic---Advanced)-SPA-requirements).
 
 (Note: Your priority for this iteration should be on completing the full SPA requirements. You should consider implementing extensions only if you have sufficient time and manpower to spare. Please discuss with your consultation tutor and formulate your plan accordingly.)
 
@@ -343,7 +343,7 @@ Once the extension is implemented, your system should still follow (and work acc
 
 ## 4.3 Constraints
 
-Your solution must be scalable, therefore pre-computing Next\*, Affects and Affects\* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next\*, Affects and Affects\* on demand, during query evaluation. Please follow the instructions for Iteration 2.
+Your solution must be scalable, therefore **pre-computing Next\*, Affects and Affects\* for all program statements and storing it is not acceptable**. Design efficient algorithms to compute Next\*, Affects and Affects\* on demand, during query evaluation. Please follow the instructions for Iteration 2.
 
 # 5. Report
 
