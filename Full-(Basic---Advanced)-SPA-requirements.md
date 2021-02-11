@@ -807,9 +807,11 @@ Suppose you have the following code:
 
 ##### Code 9: Sample code for Affects with read statement
 ```
-1   x=a; 
-2   read x;
-3   v=x;
+procedure p {
+1.    x = a; 
+2.    read x;
+3.    v = x;
+}
 ```
 
 In [Code 9](#code-9-sample-code-for-affects-with-read-statement), Affects (1, 3) does not hold because 2 modifies x on the paths from 1 to 3. 
