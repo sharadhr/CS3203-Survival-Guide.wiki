@@ -1171,7 +1171,7 @@ The format of the result returned by PQL queries is summarized below:
 
 ## 4.2 Advanced Query Language
 
-Basic queries in PQL contain:
+Queries in PQL contain:
 
 * Declaration of synonyms to be used in the query
     * Example: procedure p; variable v;  (p: entity procedure, v: entity variable)
