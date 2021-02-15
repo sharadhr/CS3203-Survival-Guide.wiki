@@ -44,7 +44,7 @@ The file may contain multiple queries, one after another. Each query is defined 
 1 - comment                       → Query id and comment
 while w;                          → declaration for PQL query
 Select w such that Parent(w, 7)   → PQL query 
-None                              → expected result of the query
+none                              → expected result of the query
 5000                              → time limit (in ms)
 ```
 
