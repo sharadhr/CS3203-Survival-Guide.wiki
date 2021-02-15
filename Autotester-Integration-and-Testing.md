@@ -80,7 +80,7 @@ All teams will need to deal with empty results correctly.
 There are 2 places where one needs to deal with empty results, namely:
 
 1. The `queries.txt` file that lists the system test cases for the particular source code.
-2. Returning results PQL Evaluator to the Autotester, within your implementation.
+2. Returning results PQL Evaluator to the Autotester, within your implementation. See below for more discussion.
 
 Firstly, there are differences as to how the empty results are dealt with, for example in the `queries.txt` file,
 ```
