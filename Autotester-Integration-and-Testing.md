@@ -82,7 +82,7 @@ There are 2 places where one needs to deal with empty results, namely:
 1. The `queries.txt` file that lists the system test cases for the particular source code.
 2. Returning results PQL Evaluator to the Autotester, within your implementation.
 
-There are differences as to how the empty results are dealt with, for example in the `queries.txt` file,
+Firstly, there are differences as to how the empty results are dealt with, for example in the `queries.txt` file,
 ```
 1 - Impossible situation
 stmt s;
@@ -101,6 +101,7 @@ Select s such that Follows*(s, s)
 10000
 ```
 
+Secondly, when one implements `virtual void evaluate(std::string query, std::list<std::string>& results);` of `TestWrapper`, you must not insert any element into `std::list<std::string>& results`. Do not populate the list results with any values, not even the keyword `none`. ie. `results.size() == 0` must be true if there are no results.
 
 ### Output XML
 
