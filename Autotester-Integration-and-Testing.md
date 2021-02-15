@@ -74,6 +74,34 @@ The format of the results is similar to the previous two cases. For example, if 
 >
 > The order of the results is not important. The AutoTester will do the sorting of the results for you. The AutoTester will also remove any duplicates it finds in the answers. For example, if you return the answers "1", "3", "3", "2", "3", the AutoTester will consider your answers to be just "1", "2" and "3". Note that when the result is a procedure name or variable name, make sure you do not change the casing. For example, if the result is procedure First, it should be returned as "First", not "first" or "FIRST" or "FiRSt" etc.
 
+#### Proper treatment of empty results
+
+All teams will need to deal with empty results correctly.
+There are 2 places where one needs to deal with empty results, namely:
+
+1. The `queries.txt` file that lists the system test cases for the particular source code.
+2. Returning results PQL Evaluator to the Autotester, within your implementation.
+
+There are differences as to how the empty results are dealt with, for example in the `queries.txt` file,
+```
+1 - Impossible situation
+stmt s;
+Select s such that Follows*(s, s)
+none
+10000
+```
+
+The recommended format is to refer explicitly as `none` for no results. You can also refer to no results as a blank line, we will use these 2 formats interchangeably.
+
+```
+1 - Impossible situation
+stmt s;
+Select s such that Follows*(s, s)
+
+10000
+```
+
+
 ### Output XML
 
 ![Output XML](images/fig19.png)
