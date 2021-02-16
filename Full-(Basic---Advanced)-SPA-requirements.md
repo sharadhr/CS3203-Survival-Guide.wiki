@@ -450,6 +450,8 @@ Note that there is one CFG per procedure. Furthermore, the while statement (head
 
 Following is a CFG for a procedure in [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)
 
+Note that the T/F label is not necessary, and is only for your understanding.
+
 ##### Figure 6: CFG for procedure computeCentroid in [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)
 ![figure-18](images/fig18.png)
 
