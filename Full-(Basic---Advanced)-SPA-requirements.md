@@ -1586,9 +1586,10 @@ procedure p {
 7.          y = 3; } } } }
 ```
 
-
+The following queries will yield these answers for [Code 10](#code-10-sample-code-for-if-and-while-patterns):
 
 `if ifs; while w;`
+
 * `Select ifs pattern ifs(_,_,_)` will return `4`, as only stmt 4 is a if statement uses variable(s) in condition
 * `Select w pattern w(_,_)` will return `5` as only stmt 5 is a while statement uses variable(s) in condition
 * `Select <ifs, v> pattern ifs(v,_,_)` will return `4 x`
