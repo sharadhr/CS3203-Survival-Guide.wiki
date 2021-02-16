@@ -263,7 +263,7 @@ The two main factors that have to do with effective query evaluation are (i) the
 
 ## 1.5 Extensions
 
-Students have to propose and formally define extensions of SPA. You are free to extend any part of the specification (SIMPLE source code, design abstractions, PQL specification) and / or the GUI. An example of an extension of the specification can be found at the end of this document in [Appendix B](#appendix-b-example-of-extension-definition). Note that this example is rather complex. You are not expected to propose similarly complex extensions. As for the GUI, possible extensions include (but are not limited to) display of information about the design entities, query history, and execution of the source program.
+Students have to propose and formally define extensions of SPA. You are free to extend any part of the specification (SIMPLE source code, design abstractions, PQL specification) and / or the GUI. An example of an extension of the specification can be found at the end of this document in [Appendix B](#appendix-b-extension-definition). Note that this example is rather complex. You are not expected to propose similarly complex extensions. As for the GUI, possible extensions include (but are not limited to) display of information about the design entities, query history, and execution of the source program.
 
 The proposal for such an extension should be discussed with the consultation tutor before the submission. The proposed extension should be defined and explained in **Iteration 2**, and fully implemented by the team (code and test cases) by the end of **Iteration 3**.
 
@@ -332,7 +332,7 @@ Full SPA requirements as described in the [Full SPA requirement](../wiki/Full-(B
 * System testing for your full SPA
 
 ## 4.2 Extensions
-Students should implement and test in Iteration 3 the extensions of the SPA proposed in [Appendix B](#appendix-b-example-of-extension-definition), and **not the extension that the team proposed** in Iteration 2 report. Present the details in the report, and submit your code and test cases together with Iteration 3 of the SPA.
+Students should implement and test in Iteration 3 the extensions of the SPA proposed in [Appendix B](#appendix-b-extension-definition), and **not the extension that the team proposed** in Iteration 2 report. Present the details in the report, and submit your code and test cases together with Iteration 3 of the SPA.
 
 Once the extension is implemented, your system should still follow (and work accordingly) to the main specification of the SPA. **Extensions should only add functionalities, not change functionalities.**
 
@@ -352,7 +352,7 @@ Do not forget to update the write-up on the extensions and the documentation for
 
 # 6. Rough marking scheme
 
-Iteration 3 accounts for **45%** of the final grade. The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation, **5** from Report, **2** from Code Review, **6** from Presentation and **4** from Extensions. (Weightage is subject to change without prior notice.)
+Iteration 3 accounts for **45%** of the final grade. The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation (correctness & performance), **5** from Report, **2** from Code Review, **6** from Presentation and **4** from Extensions. (Weightage is subject to change without prior notice.)
 
 ## 6.1 AutoTester Evaluation
 
@@ -419,7 +419,7 @@ As we only use the source code from your submission archive for testing, please 
 
 **Important notes:**
 
-* We use **AutoTester** to test your submission. Ensure that your code is integrated and works correctly with AutoTester. See the documentation for tools (e.g., https://bit.ly/cs3203-startupVS) for more information.
+* We use **AutoTester** to test your submission. Ensure that your code is integrated and works correctly with AutoTester. See the documentation for tools for more information.
 * We will test your implementation with a set of SIMPLE source codes and PQL queries. Failed test-cases will be discussed after your presentation.
 * Please use the **sample SIMPLE code on LumiNUS -> CS3203 -> Files -> Tools** to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
 * If the SPA does not return an answer for a PQL query after **5,000ms**, we assume an 'infinite loop' situation and the test-case is considered failed.
