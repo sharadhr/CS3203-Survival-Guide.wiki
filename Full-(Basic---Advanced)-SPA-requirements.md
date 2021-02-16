@@ -1572,8 +1572,8 @@ There are three types of pattern clauses:
 3. While pattern clauses
 
 In assignment patterns, it is described to matching expressions patterns in assignments.
-For if patterns and while patterns, we are looking at matching control variable used in the expressions.
-* A control variable is a variable used in a expression for a container statement.
+For if patterns and while patterns, we are looking at matching control variable used in the conditional expression.
+* A control variable is a variable used in the conditional expression for a container statement.
 
 Note that if pattern and while pattern has 3 and 2 arguments within the parenthesis respectively.
 Out of which, the second and third arguments can only be a wildcard underscore.
