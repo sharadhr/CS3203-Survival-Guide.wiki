@@ -30,10 +30,11 @@
         * 4.2.2\. [Summary of Program Design Models](#422-summary-of-program-design-models)
         * 4.2.3\. [Query examples](#423-query-examples)
         * 4.2.4\. [Allowable arguments of relationships in program queries](#424-allowable-arguments-of-relationships-in-program-queries)
-        * 4.2.5\. [Return arguments](#425-return-arguments)
-        * 4.2.6\. [Invalid Queries](#426-invalid-queries)
-        * 4.2.7\. [“Meaningless” Queries](#427-meaningless-queries)
-        * 4.2.8\. [Format for PQL queries](#428-format-for-pql-queries)
+        * 4.2.5\. [Pattern clauses](#425-pattern-clauses)
+        * 4.2.6\. [Return arguments](#426-return-arguments)
+        * 4.2.7\. [Invalid Queries](#427-invalid-queries)
+        * 4.2.8\. [“Meaningless” Queries](#428-meaningless-queries)
+        * 4.2.9\. [Format for PQL queries](#429-format-for-pql-queries)
 
 # 1 Motivation
 
@@ -1563,7 +1564,36 @@ Relationship arguments are program design entities such as procedure, statement 
 6. Synonyms of stmt, assign, call, read, print, while and if can appear in place of program lines (and vice-versa). Statement numbers are then interpreted as program lines.
 7. Synonym of type assign, call, read, print, while and if can appear in place of type stmt (and vice-versa). 
 
-### 4.2.5 Return arguments
+### 4.2.5 Pattern clauses
+
+There are three types of pattern clauses:
+1. Assign pattern clauses (as discussed in Basic SPA requirements)
+2. If pattern clauses
+3. While pattern clauses
+
+Using the following SIMPLE source code as an example:
+##### Code 10: Sample code for if and while patterns
+```
+procedure p {
+1.  if (1 == 2) then {
+2.      while (3 == 4) {
+3.          x = 1; } }
+    else {
+4.      if (x == 1) then {
+5.          while (y == x) {
+6.              z = 2; } }
+        else {
+7.          y = 3; } } } }
+```
+
+The following queries will yield these answers for (Code 10):
+'if ifs; while w;'
+* `Select ifs pattern ifs(\_,\_,\_)` will return `4`, as only stmt 4 is a if statement uses a variable in condition
+* `Select w pattern w(\_,\_)` will return `5` as only stmt 5 is a while statement uses a variable in condition
+* `Select <ifs, v> pattern ifs(v,\_,\_)` will return `4 x`
+* `Select <w, v> pattern w(v,\_)` will return `5 x, 5 y`
+
+### 4.2.6 Return arguments
 
 The format of the result returned by PQL queries is summarized below:
 
@@ -1595,8 +1625,7 @@ If there are no results for a query at all, the returning of results for this qu
 * In AutoTester ():
     * Do not populate the list of results with any values (not even keyword “none”)
 
-
-### 4.2.6 Invalid Queries
+### 4.2.7 Invalid Queries
 
 Query Parser must be able determine whether a given query is valid or invalid. 
 
@@ -1619,7 +1648,7 @@ If a query is syntactically valid but semantically invalid, the returning of res
 
 For the system testing in the project evaluation, you may assume that the test cases used are all **syntactically** valid.  If you are making additional assumptions about the system output for semantically invalid queries, please mention them clearly in your report.
 
-### 4.2.7 “Meaningless” Queries
+### 4.2.8 “Meaningless” Queries
 
 Query Processor must be prepared to evaluate any query that is valid (both syntactically and semantically), even if some of these queries may have little use and make little sense. 
 
@@ -1657,7 +1686,7 @@ Answer: This query means exactly: Select all the pairs <p, q>  such that there e
 
 Answer: If there is a procedure that calls some other procedure in the program, the result is TRUE; otherwise, the result is FALSE.
 
-### 4.2.8 Format for PQL queries
+### 4.2.9 Format for PQL queries
 
 A [complete grammar of PQL](#421-full-grammar-of-pql) is shown above. The following is a general format of PQL queries:
 
