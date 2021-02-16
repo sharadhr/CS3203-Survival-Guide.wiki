@@ -11,14 +11,12 @@
     * 1.3 [Query Processor](#13-query-processor)
     * 1.4 [Query Evaluator](#14-query-evaluator)
     * 1.5 [Extensions](#15-extensions)
-    * 1.6 [Constraints](#16-constraints)
 * 2\. [Report](#2-report)
 * 3\. [Rough marking scheme](#3-rough-marking-scheme)
 * [Iteration 3 Submission Instructions](#iteration-3-submission-instructions)
 * 4\. [Scope of implementation in Iteration 3](#4-scope-of-implementation-in-iteration-3)
     * 4.1 [Challenges in Iteration 3](#41-challenges-in-iteration-3)
     * 4.2 [Extensions](#42-extensions)
-    * 4.3 [Constraints](#43-constraints)
 * 5\. [Report](#5-report)
 * 6\. [Rough marking scheme](#6-rough-marking-scheme)
 * [Appendix A: Guidelines for LumiNUS Submission and Presentation for Iteration 3](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3)
@@ -271,9 +269,6 @@ The proposal for such an extension should be discussed with the consultation tut
 
 Note that the complexity of the proposed extension might vary from team to team. Your consultation tutor will advise you regarding the complexity of your extension. Different complexities will translate into different number of marks awarded to the team (if defined in Iteration 2 and implemented correctly in Iteration 3).
 
-## 1.6 Constraints
-Your solution must be scalable, therefore pre-computing Next\*, Affects and Affects\* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next\*, Affects and Affects\* on demand, during query evaluation.
-
 # 2. Report
 Structure your report as described in [Project Report Template](../raw/main/report-template/report-template.docx).
 
@@ -340,10 +335,6 @@ Full SPA requirements as described in the [Full SPA requirement](../wiki/Full-(B
 Students should implement and test in Iteration 3 the extensions of the SPA proposed in [Appendix B](#appendix-b-example-of-extension-definition), and **not the extension that the team proposed** in Iteration 2 report. Present the details in the report, and submit your code and test cases together with Iteration 3 of the SPA.
 
 Once the extension is implemented, your system should still follow (and work accordingly) to the main specification of the SPA. **Extensions should only add functionalities, not change functionalities.**
-
-## 4.3 Constraints
-
-Your solution must be scalable, therefore **pre-computing Next\*, Affects and Affects\* for all program statements and storing it is not acceptable**. Design efficient algorithms to compute Next\*, Affects and Affects\* on demand, during query evaluation. Please follow the instructions for Iteration 2.
 
 # 5. Report
 
