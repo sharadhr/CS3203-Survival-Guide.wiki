@@ -21,7 +21,7 @@
 * 6\. [Rough marking scheme](#6-rough-marking-scheme)
 * [Appendix A: Guidelines for LumiNUS Submission and Presentation for Iteration 3](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3)
     * [LumiNUS Submission](#luminus-submission)
-    * [Presentation in Week 13:](#presentation-in-week-13)
+    * [Presentation in Week 13](#presentation-in-week-13)
 * [Appendix B: Extension Definition](#appendix-b-extension-definition)
 
 # Introduction
@@ -425,7 +425,7 @@ As we only use the source code from your submission archive for testing, please 
 * If the SPA does not return an answer for a PQL query after **5,000ms**, we assume an 'infinite loop' situation and the test-case is considered failed.
 * We evaluate your code organization and the match between your implementation and the abstract API calls described in the report.
 
-## Presentation in Week 13:
+## Presentation in Week 13
 
 Each team will be allocated to a 45-minute time slot. All team members must be present for the presentation at the allocated time slot. All presentations are private (i.e., you are not allowed to attend the presentation of another team).
 
