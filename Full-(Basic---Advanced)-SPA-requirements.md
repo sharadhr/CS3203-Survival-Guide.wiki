@@ -1586,7 +1586,7 @@ procedure p {
 7.          y = 3; } } } }
 ```
 
-The following queries will yield these answers for [Code 10](#code-10-sample-code-for-if-and-while-patterns):
+The following queries will yield these answers:
 
 `if ifs; while w;`
 
