@@ -1571,6 +1571,9 @@ There are three types of pattern clauses:
 2. If pattern clauses
 3. While pattern clauses
 
+Note that if pattern and while pattern has 3 and 2 arguments within the parenthesis respectively.
+Out of which, only the first argument can be a variable synonym.
+
 Using the following SIMPLE source code as an example:
 #### Code 10: Sample code for if and while patterns
 ```
