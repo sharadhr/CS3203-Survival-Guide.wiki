@@ -26,21 +26,21 @@
 
 # Introduction
 
-**Project overview**
+**Project Overview**
 
-You have completed Iteration 1 (Prototype), which covers a subset of the basic SPA requirements. Before moving on to the next iteration, you should read the comments from Iteration 1 carefully and think about how to address those comments. You should also consider revising your prototype in preparation for the subsequent iterations.
+You have completed Iteration 1 (Prototype), which covers a subset of the basic SPA requirements. Before moving on to the next iteration, you should analyse the outcome and feedback of Iteration 1 carefully and think about how to revise your prototype and report in preparation for the subsequent iterations.
 
-In Iterations 2 and 3, you are to extend the system from the previous iteration until it covers the full (i.e., basic + advanced) set of SPA requirements as described in the Wiki page of full SPA Requirements. At the end of each iteration, your system should be fully operational and can be tested against (at least a subset of) the SPA requirements.
+In Iterations 2 and 3, you are to extend the SPA system from the previous iteration until it covers the full (i.e., basic + advanced) set of SPA requirements as described in the Wiki page of full SPA Requirements. At the end of each iteration, your system should be fully operational and can be tested against (at least a subset of) the SPA requirements.
 
-In addition, you are required to define and implement some extensions of the specification and / or the GUI.
+In addition, you are required to define and implement some extensions of the specification.
 
 The scope provided in this document for each iteration can be adjusted. Please use the opportunity of weekly consultations to discuss your plans with your consultation tutor.
 
-**Team work**
+**Teamwork**
 
-CS3203 is a team project and is evaluated as such. Different students may contribute in different way, according to their skills, abilities and project plans set by the whole team.  But all the students are expected to put similar effort to the project. 
+CS3203 is a team project and is evaluated as such. Different students may contribute in different ways, according to their skills, abilities, and project plans set by the whole team.  But all the students are expected to put similar effort into the project. 
 
-All the students in team share equal responsibility for creating team spirit, and making the team work as a whole. Should a problem arise, each student must be willing to work towards resolving the problem. Do not hesitate to ask your consultation tutor for mediation - in the past almost all problems could be helped if addressed early. Each student should deliver work products according to the project plans set by the whole team. 
+All the students in the team share equal responsibility for creating team spirit and making the teamwork as a whole. Should a problem arise, each student must be willing to work towards resolving the problem. Do not hesitate to ask your consultation tutor for mediation - in the past, almost all problems could be helped if addressed early. Each student should deliver work products according to the project plans set by the whole team. 
 
 _Reminder: Read this document ahead of approaching deadlines. Ask your lecturer or consultation tutor, should you have any queries._
 
@@ -48,13 +48,13 @@ _Reminder: Read this document ahead of approaching deadlines. Ask your lecturer 
 
 You have two development iterations in front of you, and SPA will get more complicated in time. What counts is that you succeed at the end, so set your priorities accordingly and adopt a long-term perspective.
 
-Therefore, it is advisable for you to spend some time (e.g., roughly one week) in revising the prototype to set up a firm foundation for the subsequent iterations. You do not have to implement any new functionality in this revision stage. Just clean, refine your design and implementation, improve design decisions.
+Therefore, it is advisable for you to spend some time (e.g., roughly one week) revising the prototype to set up a firm foundation for the subsequent iterations. You do not have to implement any new functionality in this revision stage. Just clean, refine your design and implementation, improve design decisions.
 
-Do not rush into extending your prototype immediately. You may need a different set up for a full-blown SPA. Assess your prototype in the view of long-term development. **You may even decide to discard it and start anew.**
+Do not rush into extending your prototype immediately. You may need a different setup for a full-blown SPA. Assess your prototype in view of long-term development. **You may even decide to discard it and start anew.**
 
 Here is a list of suggested activities for this revision stage:
 
-1. Reflect on major decisions regarding how you organize the SPA program. Adopt simple and practical solution of how SPA components (Parser, Design Extractor or Query Evaluator) access data stored in the PKB
+1. Reflect on major decisions regarding how you organize the SPA program. Adopt a simple and practical solution of how SPA components (Parser, Design Extractor, or Query Evaluator) access data stored in the PKB
 2. Revise your abstract APIs (if appropriate) and concrete APIs
 3. Revise your coding standards.
 4. Propose and compare at least two alternative design decisions for each of the following:
