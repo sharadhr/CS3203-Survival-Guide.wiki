@@ -1579,16 +1579,12 @@ The returning of tuple results for a query should be done as follows:
 * On paper/tutorial/tests:
     * Elements of the tuple separated by space
     * Different tuples separate by comma
-    * Example: Select <a, p, s> … returns
-
-3 First 10, 5 Second 4, …
+    * Example: `Select <a, p, s> …` returns `3 First 10, 5 Second 4, …`
 
 * In AutoTester ():
     * Elements of the tuple separated by space in a string
     * Each tuple string is an element in the list of strings returned   by evaluate (TestWrapper)
-    * Example: Select <a, p, s> … returns a list of strings
-
-First element: “3 First 10”, second element: “5 Second 4”
+    * Example: `Select <a, p, s> …` returns a list of strings where first element is `3 First 10`, second element is `5 Second 4` etc.
 
 If there are no results for a query at all, the returning of results for this query should be done as follows:
 
