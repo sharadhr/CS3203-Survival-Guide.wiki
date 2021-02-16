@@ -73,11 +73,11 @@ Here is a list of suggested activities for this revision stage:
 
 # Iteration 2 Submission Instructions
 
-**_Deadline_: Mon, 22 Mar, 2pm.**                      
+**_Deadline_: Mon, 22 Mar, 2 pm.**                      
 
 **Submission:**
 
-1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and matriculation number the team members.**
+1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and matriculation number of the team members.**
 2. Submit Report to LumiNUS -> Files -> Student Submission -> Iteration 2.
 3. Each team should submit only **one** copy of the report. For multiple submissions received from the same team, we will mark the most recent one.
 4. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
@@ -90,7 +90,7 @@ Here is a list of suggested activities for this revision stage:
 * Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 25)
 * We will **not** accept your report after **Tue, 23 Mar, 2pm**.
 
-# 1. Suggested scope of implementation in Iteration 2
+# 1. Suggested scope of the implementation in Iteration 2
 
 In this iteration, your team will choose a subset of the [Full SPA requirement](../wiki/Full-(Basic---Advanced)-SPA-requirements) to implement.
 The following subsections are some of the recommendations that your team can take.
@@ -251,28 +251,28 @@ while : syn-while ‘(’ entRef ‘,’ ‘\_’ ‘)’
 
 ## 1.4 Query Evaluator
 
-Start by designing the best possible Basic Query Evaluator (BQE) that can correctly evaluate any query without optimizations. Query involving many relationships must be evaluated incrementally, in steps. In the design of BQE, pay attention to computing and representing intermediate query results.
+Start by designing the best possible Basic Query Evaluator (BQE) that can correctly evaluate any query without optimizations. A query involving many relationships must be evaluated incrementally, in steps. In the design of BQE, pay attention to computing and representing intermediate query results.
 
 Work out a strategy for Basic Query Evaluator to evaluate queries with multiple conditions.
 
-Consider optimization strategies. BQE should be prepared to employ various optimization strategies such as re-arranging the order in which to evaluate relationships in a query and many others. You will have to experiment with various optimization strategies and that is why it is important that different optimization strategies can be plugged-into your BQE. BQE should not depend on any specific optimization strategy, but easily work with any optimization strategy you can think of.
+Consider optimization strategies. BQE should be prepared to employ various optimization strategies such as re-arranging the order in which to evaluate relationships in a query and many others. You will have to experiment with various optimization strategies and that is why it is important that different optimization strategies can be plugged-into your BQE. BQE should not depend on any specific optimization strategy but easily work with any optimization strategy you can think of.
 
-You can cache intermediate query results as you evaluate query. But you cannot cache across queries, i.e., you should not use cached results computed in one query to evaluate another query.
+You can cache intermediate query results as you evaluate the query. But you cannot cache across queries, i.e., you should not use cached results computed in one query to evaluate another query.
 
-The two main factors that have to do with effective query evaluation are (i) the size of the intermediate result and (ii) the evaluation time. Optimizations should reduce the size of the intermediate result and/or the evaluation time. Changing the order in which you evaluate relationships in a query, as well as extra information about the source program may help you evaluate queries in more effective way. Assess various optimizations analytically before you implement them.
+The two main factors that have to do with effective query evaluation are (i) the size of the intermediate result and (ii) the evaluation time. Optimizations should reduce the size of the intermediate result and/or the evaluation time. Changing the order in which you evaluate relationships in a query, as well as extra information about the source program may help you evaluate queries in a more effective way. Assess various optimizations analytically before you implement them.
 
 ## 1.5 Extensions
 
-Students have to propose and formally define extensions of SPA. You are free to extend any part of the specification (SIMPLE source code, design abstractions, PQL specification) and / or the GUI. An example of an extension of the specification can be found at the end of this document in [Appendix B](#appendix-b-extension-definition). Note that this example is rather complex. You are not expected to propose similarly complex extensions. As for the GUI, possible extensions include (but are not limited to) display of information about the design entities, query history, and execution of the source program.
+Students have to propose and formally define extensions of SPA. You are free to extend any part of the specification (SIMPLE source code, design abstractions, PQL specification) and/or the GUI. An example of an extension of the specification can be found at the end of this document in [Appendix B](#appendix-b-extension-definition). Note that this example is rather complex. You are not expected to propose similarly complex extensions. As for the GUI, possible extensions include (but are not limited to) the display of information about the design entities, query history, and execution of the source program.
 
-The proposal for such an extension should be discussed with the consultation tutor before the submission. The proposed extension should be defined and explained in **Iteration 2**, and fully implemented by the team (code and test cases) by the end of **Iteration 3**.
+The proposal for such an extension should be discussed with the consultation tutor before the submission. The proposed extension should be defined and explained in **Iteration 2**. It does not require implementation by the team.
 
-Note that the complexity of the proposed extension might vary from team to team. Your consultation tutor will advise you regarding the complexity of your extension. Different complexities will translate into different number of marks awarded to the team (if defined in Iteration 2 and implemented correctly in Iteration 3).
+Note that the complexity of the proposed extension might vary from team to team. Your consultation tutor will advise you regarding the complexity of your extension. Different complexities will translate into a different number of marks awarded to the team (in Iteration 2).
 
 # 2. Report
 Structure your report as described in [Project Report Template](../raw/main/report-template/report-template.docx).
 
-Your report should describe your whole project. You can repeat some information from the previous report so that the report is complete and standalone. (We will NOT check your previous report for information.)
+Your report should describe your whole project. It should be complete and standalone. You can repeat information from the iteration-1 draft report. (We will NOT check your previous draft report for information.)
 
 However, avoid repeating material contained in the Wiki page. If necessary, simply make a reference to the specific section of the Wiki page.
 
@@ -311,14 +311,14 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 5. Detailed guidelines for LumiNUS submission are given in [**Appendix A**](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3).
 6. Each team should submit only one copy of the report and code. For multiple submissions received from the same team, we will mark the most recent one.
 7. Your code submitted on LumiNUS will be reviewed and graded. The grade for this code review counts towards the final grade.
-8. You are required to give a project presentation in Week 13. See [**Appendix A**](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3) for guidelines. A schedule will be posted in LumiNUS one week before.
+8. You are required to give a project presentation after the Iteration-3 submission. See [**Appendix A**](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3) for guidelines. A schedule will be posted in LumiNUS one week before.
 9. This iteration accounts for 45% of the final grade. See [**Section 6**](#6-rough-marking-scheme) below for details.
 
 **Late Submission Policy:**
 
 * Penalty for report submission within 24 hours after the deadline: 2 points (out of 40)
 * Penalty for code submission within 24 hours after the deadline: 6 points (out of 40)
-* We will not accept your report and/or code after **Sat, 17 Nov, 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
+* We will not accept your report and/or code after **Sat, 17 Apr, 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
 
 # 4. Scope of implementation in Iteration 3
 
@@ -330,6 +330,7 @@ Full SPA requirements as described in the [Full SPA requirement](../wiki/Full-(B
 * Affects and Affects\*,
 * Query evaluation optimization strategies,
 * System testing for your full SPA
+* Extensions
 
 ## 4.2 Extensions
 Students should implement and test in Iteration 3 the extensions of the SPA proposed in [Appendix B](#appendix-b-extension-definition), and **not the extension that the team proposed** in Iteration 2 report. Present the details in the report, and submit your code and test cases together with Iteration 3 of the SPA.
@@ -342,9 +343,9 @@ Structure your report as described in [Project Report Template](../raw/main/repo
 
 It is important to make your report clear and readable. Make it as concise as possible, but also complete. Use good examples to illustrate your design.
 
-Emphasize in the report whatever you think is a strong point in your project that may affect your grade (e.g., design solutions to the challenges in Iteration 3, well thought-out design decisions, extensive system testing and extensions). Be brief about things that we already know well.
+Emphasize in the report whatever you think is a strong point in your project that may affect your grade (e.g., design solutions to the challenges in Iteration 3, well-thought-out design decisions, extensive system testing, and extensions). Be brief about things that we already know well.
 
-Your report should describe your whole project. You can repeat some information from other reports so that your report is complete and standalone. (We will NOT check the past reports for information).
+Your report should describe your whole project. You can repeat some information from previous reports so that your report is complete and standalone. (We will NOT check the past reports for information).
 
 However, avoid repeating material contained in the Wiki page. If necessary, simply make a reference to the specific section of the page.
 
@@ -352,13 +353,13 @@ Do not forget to update the write-up on the extensions and the documentation for
 
 # 6. Rough marking scheme
 
-Iteration 3 accounts for **45%** of the final grade. The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation (correctness & performance), **5** from Report, **2** from Code Review, **6** from Presentation and **4** from Extensions. (Weightage is subject to change without prior notice.)
+Iteration 3 accounts for **45%** of the final grade. The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation (correctness & performance), **5** from Report, **2** from Code Review, **5** from Presentation and **5** from Extensions. (Weightage is subject to change without prior notice.)
 
 ## 6.1 AutoTester Evaluation
 
 All submissions are evaluated by AutoTester with a long (~500 lines) and complicated source program with ~500 (mostly valid) queries.
 
-The failed test cases are analyzed in the same way as Iteration 1.
+The failed test cases are analyzed in the same way as Iteration 1. 
 
 ## 6.2 Report
 
@@ -374,19 +375,19 @@ The presentations are evaluated based on content (e.g., introduction, component-
 
 ## 6.5 Extensions
 
-The extensions are evaluated based on the correctness of the implementation and the quality of the write-up in the report.
+The extensions are evaluated based on the correctness of the implementation, testing, and the quality of the write-up in the report.
 
 ## 6.6 Additional Notes
 
 * The marking process is not mark-for-mark but ranking-based.
-* Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss about such matters.
+* Individual penalty/bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss such matters.
 
 # Appendix A: Guidelines for LumiNUS Submission and Presentation for Iteration 3
 
 ## LumiNUS Submission
 
 **How to submit:**
-Create a folder called **Team\<XX\>** with your code, documentation and supplementary information. Archive this folder in an archive called **Team\<XX\>.zip**, where \<XX\> is your team's number.
+Create a folder called **Team\<XX\>** with your code, documentation, and supplementary information. Archive this folder in an archive called **Team\<XX\>.zip**, where \<XX\> is your team's number.
 
 Submit the archive via LumiNUS:
 
@@ -403,26 +404,26 @@ As we only use the source code from your submission archive for testing, please 
 
     * Solution file (.sln) for Visual Studio 2019 (and additional project files). The solution (and all projects included) should build and run without errors in "Release" configuration.
 
-    * txtfile with instructions on how to compile and run the auto-tester on your SPA, the name of your solution that has to be built and the path to the executable produced. Mention also which Visual Studio version to use and which configuration to use (Release/Debug). In case no VS version and configuration are mentioned, we will build and run using VS2019 in Release configuration. Do ensure that the solution files from your submission build and produce the correct executable.
+    * txtfile with instructions on how to compile and run the auto-tester on your SPA, the name of your solution that has to be built, and the path to the executable produced. Mention also which Visual Studio version to use and which configuration to use (Release/Debug). In case no VS version and configuration are mentioned, we will build and run using VS2019 in Release configuration. Ensure that the solution files from your submission build and produce the correct executable.
 
     * The files you used to compile and run your auto-tester (mainly your TestWrapper class). Put them in a directory called _AutoTester_.
 
     * Test programs (projects) you used for testing your SPA (unit and integration), for example, your cppunit test files and/or any test files you developed for your own testing; put them in directories called _UnitTesting_ and _IntegrationTesting_.
 
-    * If you implemented any bonus and/or extensions (any notable features), then include code for extra features in a directory extensionsas follows:
+    * If you implemented any bonus and/or extensions (any notable features), then include code for extra features in a directory 'extensions' as follows:
 
         * If your source code of SPA with additional features is different from the basic SPA, then put source files in a directory called source. If your extensions are integrated with the Basic SPA implementation, there is no need to have a separate directory source.
 
         * txtfile with instructions on how to compile and run your SPA, and any other information we may need in order to test your SPA.
     
-    * Directory called **Tests\<XX\>** containing tests you used for System Testing. These tests should be written in AutoTester format. Organize your tests in a logical way and write a README file to explain how to run them. In addition, include testcases for your extensions, if any, in a directory called test\_extensions.
+    * Directory called **Tests\<XX\>** containing tests you used for System Testing. These tests should be written in AutoTester format. Organize your tests in a logical way and write a README file to explain how to run them. In addition, include test cases for your extensions, if any, in a directory called test\_extensions.
 
 **Important notes:**
 
 * We use **AutoTester** to test your submission. Ensure that your code is integrated and works correctly with AutoTester. See the documentation for tools for more information.
 * We will test your implementation with a set of SIMPLE source codes and PQL queries. Failed test-cases will be discussed after your presentation.
-* Please use the **sample SIMPLE code on LumiNUS -> CS3203 -> Files -> Tools** to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
-* If the SPA does not return an answer for a PQL query after **5,000ms**, we assume an 'infinite loop' situation and the test-case is considered failed.
+* Please use the **sample SIMPLE code on LumiNUS -> CS3203 -> Files -> Tools** to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to the correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
+* If the SPA does not return an answer for a PQL query after **5,000ms**, we assume an 'infinite loop' situation, and the test-case is considered failed.
 * We evaluate your code organization and the match between your implementation and the abstract API calls described in the report.
 
 ## Presentation in Week 13
@@ -440,9 +441,9 @@ What to cover during the presentation:
 * How did you plan the development process?
 * What features have you implemented? Any bonus features?
 * What is the architecture of your system?
-* Any achievements that you feel are important and that make your project special? Any solutions or approach that you think is unique and / or beneficial? Illustrate your points with examples.
-* How did you test your system to ensure its correctness / efficiency?
-* Any software engineering principles / practices that you have followed?
+* Any achievements that you feel are important and that make your project special? Any solutions or approach that you think is unique and/or beneficial? Illustrate your points with examples.
+* How did you test your system to ensure its correctness/efficiency?
+* Any software engineering principles/practices that you have followed?
 * Do NOT present things we already know from the Wiki page (e.g., what is SPA). You do not need to explain the design of every single component unless there is something special you want to tell us.
 * Basically, you should make use of the presentation to sell your SPA and convince us that your hard work this semester deserves a good grade. Therefore, concentrate mainly on your achievements and those special features of your SPA.
 
@@ -521,7 +522,7 @@ Let a1 and a2 be two assignment statements such that a1 modifies value of variab
 
 **_Extension b_: General case of CFGBip and AffectsBip**
 
-Under single-call-only assumption, each procedure has at most one BranchIn link (when procedure is called) and one BranchBack link (when execution of a procedure is completed). If we relax single-call-only assumption, then any procedure that is called many times will have many BranchIn and BranchBack links. These links must be properly traversed to properly capture control flows in a program. For example, path 3, 4, 9, 10, dummy, 8 in a graph below is not a valid control flow path.
+Under single-call-only assumption, each procedure has at most one BranchIn link (when procedure is called) and one BranchBack link (when the execution of a procedure is completed). If we relax single-call-only assumption, then any procedure that is called many times will have many BranchIn and BranchBack links. These links must be properly traversed to properly capture control flows in a program. For example, path 3, 4, 9, 10, dummy, 8 in a graph below is not a valid control flow path.
 
 ```
 procedure Bill {
@@ -579,15 +580,15 @@ procedure John {
 
 ![figure-15](images/fig15.png)
 
-As before, dashed arrows show Next relationship as defined in the handou, and solid arrows define inter-procedural Branch control flows. We label BranchIn and BranchBack links with line numbers of respective procedure calls that yield those links.
+As before, dashed arrows show Next relationship as defined in the SPA requirements, and solid arrows define inter-procedural Branch control flows. We label BranchIn and BranchBack links with line numbers of respective procedure calls that yield those links.
 
 Notice that procedure John is called twice (lines 4 and 7).
 
 Suppose we want to find all assignments a such that AffectsBip (1, a). We traverse CFG along Next links from line 1 as long as we do not hit a procedure call. Line 2 is "call Mary". We suspend traversal of CFG for procedure Bill and BranchIn to the first line of procedure Mary (line 6) and traverse control flow paths in procedure Mary to find assignments affected by assignment 1. We find that assignment 6 is affected. As procedure John is called in line 7, we BranchIn to the first line of procedure John. Exploring control flow paths in John, we find that assignments 10 and 11 are affected by assignment 1.
 
-Because there is path 9, 11 in procedure John on which x is not modified, we BranchBack to procedure Mary (link labeled with 7) and continue analysis from line 8. We find that assignment 8 is affected by assignment 1.  Now we BranchBack to line 3 of procedure Bill and continue analysis. We find that assignment 3 is affected by assignment 1. Line 4 is "call John". We BranchIn to the first line of procedure John, repeat the same analysis and BranchBack to line 5 of procedure Bill (via link labeled 4). We find that assignment 5 is also affected by assignment 1 which completes analysis.
+Because there is path 9, 11 in procedure John on which x is not modified, we BranchBack to procedure Mary (link labeled with 7) and continue analysis from line 8. We find that assignment 8 is affected by assignment 1.  Now we BranchBack to line 3 of procedure Bill and continue analysis. We find that assignment 3 is affected by assignment 1. Line 4 is "call John". We BranchIn to the first line of procedure John, repeat the same analysis, and BranchBack to line 5 of procedure Bill (via link labeled 4). We find that assignment 5 is also affected by assignment 1 which completes the analysis.
 
-Of course we can optimize the above analysis by avoiding to revisit procedures in case the result of analysis is known to be the same as before.
+Of course, we can optimize the above analysis by avoiding to revisit procedures in case the result of the analysis is known to be the same as before.
 
 **Definition 3: Labeled NextBip and NextBip\***
 
@@ -624,7 +625,7 @@ procedure C {
 07      c = d; }
 ```
 
-Is AffectsBip\* (7, 4) true or false? If we define **AffectsBip\*** simply as a transitive closure of **AffectsBip**, the answer should be true because AffectBip (7, 6) and AffectsBip (6, 5) and AffectsBip (5, 4).
+Is AffectsBip\* (7, 4) true or false? If we define **AffectsBip\*** simply as a transitive closure of **AffectsBip**, the answer should be true because of AffectBip (7, 6) and AffectsBip (6, 5) and AffectsBip (5, 4).
 
 **PQL queries with NextBip, NextBip\*, AffectsBip, and AffectsBip\***
 
