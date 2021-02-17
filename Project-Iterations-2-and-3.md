@@ -284,7 +284,7 @@ Iteration 2 accounts for **5%** of the final grade. The maximum mark for Iterati
 
 ## 3.1 Report
 
-The reports are marked based on the same criteria as Iteration 1.
+The reports are marked based on the description given in the [Project Report Template](../raw/main/report-template/report-template.docx).
 
 ## 3.2 Demo
 
@@ -316,8 +316,7 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 
 **Late Submission Policy:**
 
-* Penalty for report submission within 24 hours after the deadline: 2 points (out of 45)
-* Penalty for code submission within 24 hours after the deadline: 6 points (out of 45)
+* Penalty for submission within 24 hours after the deadline: up to 9 points (20% out of 45 points)
 * We will not accept your report and/or code after **Sat, 17 Apr, 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
 
 # 4. Scope of implementation in Iteration 3
