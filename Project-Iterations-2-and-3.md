@@ -376,6 +376,7 @@ The presentations are evaluated based on content (e.g., introduction, component-
 ## 6.5 Extensions
 
 The extensions are evaluated based on the correctness of the implementation, testing, and the quality of the write-up in the report.
+You can only implement the extension based on [Appendix B: Extension Definition](#appendix-b-extension-definition).
 
 ## 6.6 Additional Notes
 
