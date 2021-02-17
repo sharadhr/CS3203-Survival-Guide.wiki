@@ -82,7 +82,7 @@ Here is a list of suggested activities for this revision stage:
 3. Each team should submit only **one** copy of the report. For multiple submissions received from the same team, we will mark the most recent one.
 4. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
 5. Demonstrate your solution during the next consultation (e.g. on **Tue, 24 Mar**). You should use your own test cases during the demonstration. The test cases should illustrate the features you have added to the prototype, such as the ones related to procedures and with clauses.
-6. Your code found in the VCS repository for Iteration 2 will be reviewed and the comments will be sent to you.
+6. Your code found in the repository for Iteration 2 will be reviewed and the comments will be sent to you.
 7. This iteration accounts for **5%** of the final grade. See [Section 3](#3-rough-marking-scheme) for the rough marking scheme.
 
 **Late Submission Policy:**
@@ -316,8 +316,8 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 
 **Late Submission Policy:**
 
-* Penalty for report submission within 24 hours after the deadline: 2 points (out of 40)
-* Penalty for code submission within 24 hours after the deadline: 6 points (out of 40)
+* Penalty for report submission within 24 hours after the deadline: 2 points (out of 45)
+* Penalty for code submission within 24 hours after the deadline: 6 points (out of 45)
 * We will not accept your report and/or code after **Sat, 17 Apr, 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
 
 # 4. Scope of implementation in Iteration 3
