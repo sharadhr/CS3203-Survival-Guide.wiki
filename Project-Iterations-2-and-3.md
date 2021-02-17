@@ -296,7 +296,7 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 
 * Once again, the marking process is not mark-for-mark but ranking-based.
 * There will be no individual penalty / bonus for this Iteration. Nevertheless, please report to the teaching team as soon as possible if someone in the team is making very little contributions. Do take note it is important to work things out with these members so that they could catch up on contributions. Otherwise, the whole team might suffer (e.g., internal conflicts, lack of manpower).
-* Code Review will be conducted on your system (in the GitHub repository) and the comments will be sent to you. It will be counted towards your marks for Iteration 3 so please remember to address the comments by then.
+* If you need another code review similar to Iteration 1, please contact your consultation tutor. It will be counted towards your marks for Iteration 3 so please remember to address the comments by then.
 
 # Iteration 3 Submission Instructions
 
