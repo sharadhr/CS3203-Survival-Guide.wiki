@@ -1576,7 +1576,8 @@ For if patterns and while patterns, we are looking at matching control variable 
 * A control variable is a variable used in the conditional expression for a container statement.
 
 Note that if pattern and while pattern has 3 and 2 arguments within the parenthesis respectively.
-Out of which, the second and third arguments can only be a wildcard underscore.
+Similar to assign pattern, the first argument within the parenthesis can only be a variable synonym, a wildcard underscore, or a variable name (in quotation marks).
+However, for the second (and third) argument, it can only be a wildcard underscore.
 
 Using the following SIMPLE source code as an example:
 #### Code 10: Sample code for if and while patterns
