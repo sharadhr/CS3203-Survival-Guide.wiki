@@ -1,7 +1,8 @@
+<!---
 # Page is under construction. Information may not be accurate.
 
 ![under_construction](images/under_construction.png)
-
+--->
 * [Introduction](#introduction)
 * [Revision of the Prototype](#revision-of-the-prototype)
 * [Iteration 2 Submission Instructions](#iteration-2-submission-instructions)
