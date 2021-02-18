@@ -14,8 +14,8 @@
 [**SPA requirements**](SPA-Requirements)
 * [Basic SPA Requirements](Basic-SPA-Requirements)
 * [Basic SPA Requirements FAQ](Basic-SPA-Requirements-FAQ)
-<!-- * [Full (Basic + Advanced) SPA requirements (Will be released in Recess Week)](SPA-Requirements) -->
+* [Full (Basic + Advanced) SPA requirements](Full-(Basic-and-Advanced)-SPA-requirements)
 
 [**Project Requirements**](Project-Requirements)
 * [Project Iteration 1](Project-Iteration-1)
-<!-- * [Project Iterations 2 and 3 (Will be released in Recess Week)](Project-Requirements) -->
+* [Project Iteration 2 and 3](Project-Iterations-2-and-3)
