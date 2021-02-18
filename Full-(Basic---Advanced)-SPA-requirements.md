@@ -1,7 +1,8 @@
+<!---
 # Page is under construction. Information may not be accurate.
 
 ![under_construction](images/under_construction.png)
-
+--->
 * 1\. [Motivation](#1-motivation)
     * 1.1\. [What is a SPA and how is it used?](#11-what-is-a-SPA-and-how-is-it-used)
     * 1.2\. [How does a SPA work?](#12-how-does-a-SPA-work)
