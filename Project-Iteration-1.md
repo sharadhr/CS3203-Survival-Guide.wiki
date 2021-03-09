@@ -349,7 +349,7 @@ Submit the archive via LumiNUS:
 Please include the following inside the folder **Team\<XX\>**:
 
 <!-- 1. **Team\<XX\>.pdf**: Your team’s report, in PDF format. -->
-1. **Tests\<XX\>**: Folder containing at least THREE test cases, written in AutoTester format. Each test case should be a pair of files: SIMPLE program and its corresponding query file, as described below. You should be able to run Autotester using these files as argument, ie: exe Sample\_source.txt Sample\_queries.txt out.xml
+1. **Tests\<XX\>**: Folder containing at least THREE test cases (please put the test cases directly inside this folder, ie. flat folder structure only), written in AutoTester format. Each test case should be a pair of files: SIMPLE program and its corresponding query file, as described below. You should be able to run Autotester using these files as argument, ie: exe Sample\_source.txt Sample\_queries.txt out.xml
 
     1. **\<TEST-DESCRIPTION\>\_queries.txt**: Queries file that is written in the AutoTester format, each queries.txt includes comprehensive testing for each type of query condition (at least 3 for Follows, at least 3 for Modifies, etc…) and 10 queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
 
