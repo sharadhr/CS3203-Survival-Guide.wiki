@@ -762,7 +762,7 @@ Suppose you have the following codes:
 ```
 procedure p {
 1.    x = a; 
-2.    call p;
+2.    call q;
 3.    v = x;
 }
 ```
@@ -788,7 +788,7 @@ procedure q {
 11.  x = t + 1; }
 ```
 
-In [Code 7](#code-7-sample-code-for-affects-with-procedure-calls), if procedure p modifies variable x, that is Modifies (p, “x”) holds, then assignment Affects (1, 3) DOES NOT HOLD, as procedure call ‘kills’ the value of x as assigned in statement 1. If procedure p does not modify variable x; then Affects (1,3) HOLDS. 
+In [Code 7](#code-7-sample-code-for-affects-with-procedure-calls), if procedure q modifies variable x, that is Modifies (p, “x”) holds, then assignment Affects (1, 3) DOES NOT HOLD, as procedure call ‘kills’ the value of x as assigned in statement 1. If procedure q does not modify variable x; then Affects (1,3) HOLDS. 
 
 In [Code 8](#code-8-sample-code-for-affects-with-procedure-call-and-if-statement), Affects (1,5) and Affects (2,5) do not hold as both x and y are modified in procedure q. Even though modification of variable y in procedure q is only conditional, we take it as if variable y was always modified when procedure q is called (which is in sync with our definition of Modifies for procedures). We make this assumption to simplify analysis for SPA. Affects (3,10) do not hold because assignments 3 and 10 are in different procedures. 
 
