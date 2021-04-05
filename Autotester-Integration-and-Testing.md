@@ -3,6 +3,7 @@
     * [Running the AutoTester](#running-the-autotester)
     * [Integration between SPA and AutoTester](#integration-between-spa-and-autotester)
 * [Unit/Integration Testing](#unitintegration-testing)
+* [Query Timing Histogram](#query-timing-histogram)
 
 # Introduction
 
@@ -178,8 +179,36 @@ Unit and Integration Testing in handled differently on Visual Studio and CMake, 
 2. Cross-platform Cmake Startup SPA Solution - [Catch2](https://github.com/catchorg/Catch2/blob/devel/docs/tutorial.md) 
 
 
-We have included some code stubs to start you off, screenshots are shown below for both project types. Fill in the test cases as needed for Unit Testing and Integration Testing.
+We have included some code stubs to start you off; screenshots are shown below for both project types. Fill in the test cases as needed for Unit Testing and Integration Testing.
 
 ![Output XML](images/fig20.png)
 
 ![Output XML](images/fig21.png)
+
+# Query Timing Histogram
+
+> This section is under construction and subject to changes.
+
+This section would describe the technicalities used to plot the query timings histogram.
+Query timings would be taken into consideration for grading only when the SPA achieves full correctness.
+
+We understand that different platform has different performance characteristics due to the differences in OS system calls and different compiler. Considering that, we will be using the following strategy to compare between teams:
+
+* All teams in each target platform would be consistently run on the same hardware with the same compiler/linker etc.
+* All teams that have chosen Windows to be their target platform would be considered the platform for comparison. Windows is chosen as the platform for comparison as the majority of the teams' target platform is Windows. Timings on other platforms would be converted before comparison. Here, we define some useful metrics to enable non-Windows timings to be adjusted. The average time difference between Windows and Mac timings is given below and will be used to adjust other teams' timings.
+
+    <img src="https://latex.codecogs.com/gif.latex?\overline{delta_M} = \frac{1}{||\mathbb{W}||}\sum_{\forall i \in \mathbb{W}}(timing_W^{(i)} - timing_M^{(i)})" />, 
+
+    <img src="https://latex.codecogs.com/gif.latex?\overline{delta_L} = \frac{1}{||\mathbb{W}||}\sum_{\forall i \in \mathbb{W}}(timing_W^{(i)} - timing_L^{(i)})" />,
+
+    where <img src="https://latex.codecogs.com/gif.latex?timing_W^{(i)}" /> is the i-th SPA project timings on windows (project's target is Windows), <img src="https://latex.codecogs.com/gif.latex?timing_M^{(i)}" /> is the same i-th SPA project but run on MacOS, <img src="https://latex.codecogs.com/gif.latex?timing_L^{(i)}" /> is the same i-th SPA project but run on Linux. 
+
+    <img src="https://latex.codecogs.com/gif.latex?\mathbb{W}" /> is the set of SPA project which has Windows as its target platform.
+
+* All teams that have chosen MacOS to be their target platform would be built and run on both their target platform and on Windows. We will convert the MacOS timings to their Windows equivalents using the <img src="https://latex.codecogs.com/gif.latex?delta_M" /> computed previously. We will also compile and run the SPA project in Windows directly and take the minimum of the 2 timings to be the finalized timing:
+
+    <img src="https://latex.codecogs.com/gif.latex?\min{(timing_M + delta_M, timing_W)}" />, 
+
+* All teams that have chosen Linux would be processed in the same manner as the Mac teams.
+
+![Query Timing Histogram(images/fig22.png)
