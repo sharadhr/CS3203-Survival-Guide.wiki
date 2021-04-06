@@ -187,8 +187,6 @@ We have included some code stubs to start you off; screenshots are shown below f
 
 # Query Timing Histogram
 
-> This section is under construction and subject to changes.
-
 This section would describe the technicalities used to plot the query timings histogram.
 Query timings would be taken into consideration for grading only when the SPA achieves full correctness.
 The discussion below is on the average query timing across all queries and it will be used primarily for grading.
