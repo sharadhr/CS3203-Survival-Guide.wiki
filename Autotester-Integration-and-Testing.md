@@ -205,11 +205,8 @@ We understand that different platform has different performance characteristics 
     <img src="https://latex.codecogs.com/gif.latex?\overline{delta_L} = \frac{1}{||\mathbb{W}||}\sum_{\forall i \in \mathbb{W}}(timing_W^{(i)} - timing_L^{(i)})" />,
 
     where <img src="https://latex.codecogs.com/gif.latex?timing_W^{(i)}" /> is the i-th SPA project timings on windows (project's target is Windows), 
-
     <img src="https://latex.codecogs.com/gif.latex?timing_M^{(i)}" /> is the same i-th SPA project but run on MacOS, 
-
     <img src="https://latex.codecogs.com/gif.latex?timing_L^{(i)}" /> is the same i-th SPA project but run on Linux. 
-
     <img src="https://latex.codecogs.com/gif.latex?\mathbb{W}" /> is the set of SPA project which has Windows as its target platform.
 
 * All teams that have chosen MacOS to be their target platform would be built and run on both MacOS and on Windows. We will convert the MacOS timings to their Windows equivalents using the <img src="https://latex.codecogs.com/gif.latex?delta_M" /> computed previously. We will also compile and run the SPA project in Windows directly and take the minimum of the 2 timings - Windows equivalent timing converted from MacOS timing and Windows timing of the MacOS project, to be the finalized timing:
