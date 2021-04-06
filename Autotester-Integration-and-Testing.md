@@ -204,7 +204,11 @@ We understand that different platform has different performance characteristics 
 
     <img src="https://latex.codecogs.com/gif.latex?\overline{delta_L} = \frac{1}{||\mathbb{W}||}\sum_{\forall i \in \mathbb{W}}(timing_W^{(i)} - timing_L^{(i)})" />,
 
-    where <img src="https://latex.codecogs.com/gif.latex?timing_W^{(i)}" /> is the i-th SPA project timings on windows (project's target is Windows), <img src="https://latex.codecogs.com/gif.latex?timing_M^{(i)}" /> is the same i-th SPA project but run on MacOS, <img src="https://latex.codecogs.com/gif.latex?timing_L^{(i)}" /> is the same i-th SPA project but run on Linux. 
+    where <img src="https://latex.codecogs.com/gif.latex?timing_W^{(i)}" /> is the i-th SPA project timings on windows (project's target is Windows), 
+
+    <img src="https://latex.codecogs.com/gif.latex?timing_M^{(i)}" /> is the same i-th SPA project but run on MacOS, 
+
+    <img src="https://latex.codecogs.com/gif.latex?timing_L^{(i)}" /> is the same i-th SPA project but run on Linux. 
 
     <img src="https://latex.codecogs.com/gif.latex?\mathbb{W}" /> is the set of SPA project which has Windows as its target platform.
 
