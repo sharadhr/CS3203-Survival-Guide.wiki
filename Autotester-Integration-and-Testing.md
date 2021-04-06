@@ -191,11 +191,14 @@ We have included some code stubs to start you off; screenshots are shown below f
 
 This section would describe the technicalities used to plot the query timings histogram.
 Query timings would be taken into consideration for grading only when the SPA achieves full correctness.
+The discussion below is on the average query timing across all queries and it will be used primarily for grading.
+However, we can use the histogram curves to distinguish teams that are close.
+In the case where the strategy cannot be applied (ie. MacOS cannot be built on Windows), we will use our discretion (ie. use the adjusted MacOS timings) to maintain fairness as much as possible.
 
 We understand that different platform has different performance characteristics due to the differences in OS system calls and different compiler. Considering that, we will be using the following strategy to compare between teams:
 
 * All teams in each target platform would be consistently run on the same hardware with the same compiler/linker etc.
-* All teams that have chosen Windows to be their target platform would be considered the platform for comparison. Windows is chosen as the platform for comparison as the majority of the teams' target platform is Windows. Timings on other platforms would be converted before comparison. Here, we define some useful metrics to enable non-Windows timings to be adjusted. The average time difference between Windows and Mac timings is given below and will be used to adjust other teams' timings.
+* All teams that have chosen Windows to be their target platform would be considered the common platform for comparison. Windows is chosen as the platform for comparison as the majority of the teams' target platform is Windows. Timings on other platforms would be converted to a Windows equivalent timing as a point in the comparison. Here, we define some useful metrics to enable non-Windows timings to be adjusted. The average time difference between Windows and Mac timings is given below and will only be used to adjust other teams' timings.
 
     <img src="https://latex.codecogs.com/gif.latex?\overline{delta_M} = \frac{1}{||\mathbb{W}||}\sum_{\forall i \in \mathbb{W}}(timing_W^{(i)} - timing_M^{(i)})" />, 
 
@@ -205,10 +208,10 @@ We understand that different platform has different performance characteristics 
 
     <img src="https://latex.codecogs.com/gif.latex?\mathbb{W}" /> is the set of SPA project which has Windows as its target platform.
 
-* All teams that have chosen MacOS to be their target platform would be built and run on both their target platform and on Windows. We will convert the MacOS timings to their Windows equivalents using the <img src="https://latex.codecogs.com/gif.latex?delta_M" /> computed previously. We will also compile and run the SPA project in Windows directly and take the minimum of the 2 timings to be the finalized timing:
+* All teams that have chosen MacOS to be their target platform would be built and run on both MacOS and on Windows. We will convert the MacOS timings to their Windows equivalents using the <img src="https://latex.codecogs.com/gif.latex?delta_M" /> computed previously. We will also compile and run the SPA project in Windows directly and take the minimum of the 2 timings - Windows equivalent timing converted from MacOS timing and Windows timing of the MacOS project, to be the finalized timing:
 
     <img src="https://latex.codecogs.com/gif.latex?\min{(timing_M + delta_M, timing_W)}" />, 
 
-* All teams that have chosen Linux would be processed in the same manner as the Mac teams.
+* All teams that have chosen Linux would be processed in the same manner as the Mac teams, where instead of MacOS we will run on Linux and use the <img src="https://latex.codecogs.com/gif.latex?delta_L" /> instead.
 
-![Query Timing Histogram(images/fig22.png)
+* Teams should not adjust the optimization flags and keep the configuration that was given. Optimization should be done through design. 
