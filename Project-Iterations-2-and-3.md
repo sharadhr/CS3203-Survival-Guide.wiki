@@ -417,7 +417,7 @@ As we only use the source code from your submission archive for testing, please 
 
         * txtfile with instructions on how to compile and run your SPA, and any other information we may need in order to test your SPA.
     
-    * Directory called **Tests\<XX\>** containing tests you used for System Testing. These tests should be written in AutoTester format. Organize your tests in a logical way and write a README file to explain how to run them. In addition, include test cases for your extensions, if any, in a directory called test\_extensions.
+3. Directory called **Tests\<XX\>** containing tests you used for System Testing. These tests should be written in AutoTester format. Organize your tests in a logical way and write a README file to explain how to run them. In addition, include test cases for your extensions, if any, in a directory called test\_extensions.
 
 **Important notes:**
 
