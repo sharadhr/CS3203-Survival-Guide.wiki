@@ -6,12 +6,12 @@ The process is divided into 2 steps:
 
 \- Form a group of 2-3 people
 
-\- Register your group on LumiNUS under Class & Groups -> Class Group -> Project Team Formation by **_2pm on Mon, 18 Jan in Week 2_**
+\- Register your group on LumiNUS under Class & Groups -> Class Group -> Project Team Formation by **_2pm on Mon, 16 Aug in Week 2_**
 
 **Step 2: randomly get some team members**
 
 \- Groups (and anyone without a group) will be randomly paired to form teams of six
 
-\- Teams will be announced by **_6pm on Mon, 18 Jan in Week 2_**
+\- Teams will be announced by **_6pm on Mon, 16 Aug in Week 2_**
 
-\- Let us know if you have any issue in working with students in your team by the end of **_Tue, 19 Jan in Week 2_**
+\- Let us know if you have any issue in working with students in your team by the end of **_Tue, 17 Aug in Week 2_**
