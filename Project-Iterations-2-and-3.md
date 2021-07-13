@@ -301,8 +301,8 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 
 # Iteration 3 Submission Instructions
 
-**_Code Submission Deadline_: Fri, 5 Nov, 11:59pm.**  <br/>
-**_Report Submission Deadline_: Mon, 8 Nov, 9am.**
+_Code Submission Deadline_: **Fri, 5 Nov, 11:59pm.**  <br/>
+_Report Submission Deadline_: **Mon, 8 Nov, 9am.**
 
 **Submission**:
 
