@@ -74,7 +74,7 @@ Here is a list of suggested activities for this revision stage:
 
 # Iteration 2 Submission Instructions
 
-**_Deadline_: Mon, 22 Mar, 2 pm.**                      
+**_Deadline_: Mon, 18 Oct, 2 pm.**                      
 
 **Submission:**
 
@@ -89,7 +89,7 @@ Here is a list of suggested activities for this revision stage:
 **Late Submission Policy:**
 
 * Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 25)
-* We will **not** accept your report after **Tue, 23 Mar, 2pm**.
+* We will **not** accept your report after **Tue, 19 Oct, 2pm**.
 
 # 1. Suggested scope of the implementation in Iteration 2
 
