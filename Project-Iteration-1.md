@@ -12,7 +12,7 @@
     * 7.1 [SPA Source Processor and PKB](#71-spa-source-processor-and-pkb)
     * 7.2 [Query Processor](#72-query-processor)
     * 7.3 [User Interface](#73-user-interface)
-* 8\. [Report Draft](#8-report-draft)
+* 8\. [Report](#8-report)
 * 9\. [Rough marking scheme](#9-rough-marking-scheme)
     * 9.1 [AutoTester Evaluation](#91-autotester-evaluation)
     * 9.2 [Additional Notes](#92-additional-notes)
@@ -21,7 +21,7 @@
 
 # Submission Instructions
 
-*Code Submission Deadline*: **Mon, 20 Sep, 2pm**
+*Code Submission Deadline*: **Mon, 20 Sep, 2pm** <br>
 *Report Submission Deadline*: **Mon, 27 Sep, 2pm**
 
 **Submission**:
@@ -30,7 +30,7 @@
 2. **Test Cases**: Create one folder, named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e.g., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
 3. Place the two folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 Code**.
 4. Detailed guidelines for code submission are given in [**Appendix B**](#appendix-b-guidelines-for-code-submission).
-5. **Report Draft**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 (Report)**. You should also provide the URL of the online version of the document to your tutor for comment/edit access.
+5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 (Report)**. You should also provide the URL of the online version of the document to your tutor for comment/edit access.
 6. Each team should submit only **one** copy of the code and the report. For multiple submissions received from the same team, we will mark the most recent one.
 7. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
 8. This iteration accounts for 15% of the final grade. See [**Section 9**](#9-rough-marking-scheme) for the rough marking scheme.
@@ -301,7 +301,7 @@ This section is not a sequence of development activities. It is a checklist of i
 
 There is no need to extend the given GUI or implement your own GUI yet. Focus on developing and testing your SPA functionality.
 
-# 8. Report Draft
+# 8. Report
 
 Follow the [Project Report Template](../raw/main/report-template/report-template.docx).
 
@@ -309,11 +309,11 @@ There is no page limit for the report, and the ideal length highly depends on th
 
 Avoid repeating material contained in the Handout. If necessary, simply make a reference to the specific section of the Handout.
 
-The report draft will be reviewed by your tutor so you can perfect your report in subsequent iterations.
+The report will be reviewed by your tutor so you can perfect your report in subsequent iterations.
 
 # 9. Rough marking scheme
 
-Iteration 1 accounts for **15%** of the final grade. The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation. However, not submitting the report draft of a substantial quality before your Week 7 consultation will result in a deduction of 10 marks in Iteration 1. (Weightage is subject to change without prior notice.)
+Iteration 1 accounts for **15%** of the final grade. The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation. However, not submitting the report of a substantial quality before your Week 7 consultation will result in a deduction of 10 marks in Iteration 1. (Weightage is subject to change without prior notice.)
 
 ## 9.1 AutoTester Evaluation
 
