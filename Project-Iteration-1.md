@@ -16,7 +16,7 @@
 * 9\. [Rough marking scheme](#9-rough-marking-scheme)
     * 9.1 [AutoTester Evaluation](#91-autotester-evaluation)
     * 9.2 [Additional Notes](#92-additional-notes)
-* [Appendix A: Guidelines for LumiNUS Submission](#appendix-a-guidelines-for-code-submission)
+* [Appendix A: Guidelines for Code Submission](#appendix-a-guidelines-for-code-submission)
 * [Appendix B: Running check-submission.py](#appendix-b-running-check-submissionpy)
 
 # Submission Instructions
@@ -337,7 +337,7 @@ Create a folder called **Team\<XX\>** with your code, documentation and suppleme
 
 Submit the archive via LumiNUS:
 
-* LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1
+* LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 (Code)
 
 **What to submit:**
 
