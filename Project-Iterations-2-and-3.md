@@ -386,9 +386,9 @@ You can only implement the extension based on [Appendix B: Extension Definition]
 * The marking process is not mark-for-mark but ranking-based.
 * Individual penalty/bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss such matters.
 
-# Appendix A: Guidelines for Code Submission to LumiNUS and Presentation for Iteration 3
+# Appendix A: Guidelines for Code Submission and Presentation for Iteration 3
 
-## Code Submission to LumiNUS
+## Code Submission
 
 **How to submit:**
 Create a folder called **Team\<XX\>** with your code, test cases, and supplementary information. Archive this folder in an archive called **Team\<XX\>.zip**, where \<XX\> is your team's number.
