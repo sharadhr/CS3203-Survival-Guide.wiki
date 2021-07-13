@@ -281,7 +281,11 @@ Integrate the new parts organically into the report and condense the existing pa
 
 # 3. Rough marking scheme
 
-Iteration 2 accounts for **5%** of the final grade. The maximum mark for Iteration 2 is **25** marks: **20** from the write-up on the main system and **5** from the write-up on the extensions. Issues identified through the demo may lead to a deduction of up to **5** marks. (Weightage is subject to change without prior notice.)
+Iteration 2 accounts for **5%** of the final grade. 
+
+The maximum mark for Iteration 2 is **25** marks: **20** from the write-up on the main system and **5** from the write-up on the extensions. Issues identified through the demo may lead to a deduction of up to **5** marks. 
+
+(Weightage is subject to change without prior notice.)
 
 ## 3.1 Report
 
@@ -356,7 +360,11 @@ Do not forget to update the write-up on the extensions and the documentation for
 
 # 6. Rough marking scheme
 
-Iteration 3 accounts for **45%** of the final grade. The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation (correctness & performance), **5** from Report, **2** from Code Review, **5** from Presentation and **5** from Extensions. (Weightage is subject to change without prior notice.)
+Iteration 3 accounts for **45%** of the final grade. 
+
+The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation (correctness & performance), **5** from Report, **2** from Code Review, **5** from Presentation and **5** from Extensions. 
+
+(Weightage is subject to change without prior notice.)
 
 ## 6.1 AutoTester Evaluation
 
