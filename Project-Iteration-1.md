@@ -309,7 +309,9 @@ The report will be reviewed by your tutor so you can perfect your report in subs
 
 # 9. Rough marking scheme
 
-Iteration 1 accounts for **15%** of the final grade. The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation. 
+Iteration 1 accounts for **15%** of the final grade. 
+
+The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation. 
 
 However, not submitting the report with quality will result in a deduction of maximum 10 marks in Iteration 1. A quality report should have all the report sections being filled up as required.
 
