@@ -29,7 +29,7 @@
 1. **Code**: Create one folder, named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with Autotester) that we will build, run and test.
 2. **Test Cases**: Create one folder, named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e.g., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
 3. Place the two folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 Code**.
-4. Detailed guidelines for code submission are given in [**Appendix B**](#appendix-b-guidelines-for-code-submission).
+4. Detailed guidelines for code submission are given in [**Appendix A**](#appendix-a-guidelines-for-code-submission).
 5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 (Report)**. You should also provide the URL of the online version of the document to your tutor for comment/edit access.
 6. Each team should submit only **one** copy of the code and the report. For multiple submissions received from the same team, we will mark the most recent one.
 7. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
@@ -329,7 +329,7 @@ The failed test cases will be analyzed to identify the number of unique errors a
 
 # Appendix A: Guidelines for Code Submission
 
-For your convenience (optional, not mandatory), we have provided a python script which will perform some (not all) of the submission requirements. The python script and its accompanying instructions are as described in [Appendix C](#appendix-c-running-check-submissionpy). Nonetheless, you are responsible for ensuring that your submission adheres to the guidelines.
+For your convenience (optional, not mandatory), we have provided a python script which will perform some (not all) of the submission requirements. The python script and its accompanying instructions are as described in [Appendix B](#appendix-b-running-check-submissionpy). Nonetheless, you are responsible for ensuring that your submission adheres to the guidelines.
 
 **How to submit:**
 
