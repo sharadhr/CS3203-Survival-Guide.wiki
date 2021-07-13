@@ -318,10 +318,10 @@ _Report Submission Deadline_: **Mon, 8 Nov, 9am.**
 
 **Late Submission Policy:**
 
-* Penalty for code submission within 24 hours after the deadline: up to 6 points (~13% out of 45 points)
-* We will not accept your code after **Sat, 6 Nov, 11:59pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
-* Penalty for report submission within 24 hours after the deadline: up to 3 points (~7% out of 45 points)
-* We will not accept your report after **Tue, 9 Nov, 9am**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
+* Penalty for **code** submission within 24 hours after the deadline: up to 6 points (~13% out of 45 points)
+* We will **not** accept your code after **Sat, 6 Nov, 11:59pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
+* Penalty for **report** submission within 24 hours after the deadline: up to 3 points (~7% out of 45 points)
+* We will **not** accept your report after **Tue, 9 Nov, 9am**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
 
 # 4. Scope of implementation in Iteration 3
 
