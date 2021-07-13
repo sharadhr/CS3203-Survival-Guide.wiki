@@ -21,7 +21,7 @@
 * 5\. [Report](#5-report)
 * 6\. [Rough marking scheme](#6-rough-marking-scheme)
 * [Appendix A: Guidelines for Code Submission to LumiNUS and Presentation for Iteration 3](#appendix-a-guidelines-for-luminus-code-submission-and-presentation-for-iteration-3)
-    * [Code Submission to LumiNUS Submission](#luminus-code-submission)
+    * [Code Submission to LumiNUS](#luminus-code-submission)
     * [Presentation](#presentation)
 * [Appendix B: Extension Definition](#appendix-b-extension-definition)
 
