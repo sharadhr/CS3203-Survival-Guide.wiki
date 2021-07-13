@@ -78,7 +78,7 @@ Here is a list of suggested activities for this revision stage:
 
 **Submission:**
 
-1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and matriculation number of the team members.**
+1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members.**
 2. Submit Report to LumiNUS -> Files -> Student Submission -> Iteration 2.
 3. Each team should submit only **one** copy of the report. For multiple submissions received from the same team, we will mark the most recent one.
 4. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
@@ -310,7 +310,7 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 2. **Test Cases**: Create one folder, named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should cover full (basic + advanced) SPA requirements.
 3. Place the Code and Test folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Code)**.
 4. Detailed guidelines for Code Submission to LumiNUS are given in [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-presentation-for-iteration-3).
-5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Report)**.
+5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Report)**.
 6. Each team should submit only one copy of the report and code. For multiple submissions received from the same team, we will mark the most recent one.
 7. Your code submitted on LumiNUS will be reviewed and graded. The grade for this code review counts towards the final grade.
 8. You are required to give a project presentation after the Iteration-3 submission. See [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-presentation-for-iteration-3) for guidelines. A schedule will be posted in LumiNUS one week before.
