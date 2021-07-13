@@ -41,10 +41,6 @@
 * Penalty for **report** submission within 24 hours after the deadline: 10 points (out of 100)
 * We will **not** accept your code after **Tue, 28 Sep, 2pm**.
 
-**Quality Policy:**
-* Penalty for not submitting a report with quality: up to 10 points (out of 100)
-* A quality report should have all the report sections being filled up as required.
-
 # 1.  General requirements for SPA prototype
 
 You are to develop an SPA prototype, which is a fully operational mini-SPA. This prototype should allow you to enter a source program (written in SIMPLE) and some queries (written in a subset of PQL). It should parse the source program, build some of the design abstractions in PKB, evaluate the queries and display the query results.
@@ -313,7 +309,11 @@ The report will be reviewed by your tutor so you can perfect your report in subs
 
 # 9. Rough marking scheme
 
-Iteration 1 accounts for **15%** of the final grade. The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation. However, not submitting the report of a substantial quality before your Week 7 consultation will result in a deduction of 10 marks in Iteration 1. (Weightage is subject to change without prior notice.)
+Iteration 1 accounts for **15%** of the final grade. The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation. 
+
+However, not submitting the report with quality will result in a deduction of maximum 10 marks in Iteration 1. A quality report should have all the report sections being filled up as required.
+
+(Weightage is subject to change without prior notice.)
 
 ## 9.1 AutoTester Evaluation
 
