@@ -20,8 +20,8 @@
     * 4.2 [Extensions](#42-extensions)
 * 5\. [Report](#5-report)
 * 6\. [Rough marking scheme](#6-rough-marking-scheme)
-* [Appendix A: Guidelines for LumiNUS Submission and Presentation for Iteration 3](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3)
-    * [LumiNUS Submission](#luminus-submission)
+* [Appendix A: Guidelines for Code Submission to LumiNUS and Presentation for Iteration 3](#appendix-a-guidelines-for-luminus-code-submission-and-presentation-for-iteration-3)
+    * [Code Submission to LumiNUS Submission](#luminus-code-submission)
     * [Presentation](#presentation)
 * [Appendix B: Extension Definition](#appendix-b-extension-definition)
 
@@ -309,11 +309,11 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 1. **Code**: Create one folder, named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file which should include **the team number**, as well as **the full names, email addresses of the team members.** (We may need to contact you during testing.) It should also contain a Visual Studio 2019 Solution with all your code (integrated with AutoTester) that we will build, run and test. Include here the code for the extensions. 
 2. **Test Cases**: Create one folder, named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should cover full (basic + advanced) SPA requirements.
 3. Place the Code and Test folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Code)**.
-4. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Report)**.
-5. Detailed guidelines for LumiNUS submission are given in [**Appendix A**](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3).
+4. Detailed guidelines for Code Submission to LumiNUS are given in [**Appendix A**](#appendix-a-guidelines-for-luminus-code-submission-and-presentation-for-iteration-3).
+5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Report)**.
 6. Each team should submit only one copy of the report and code. For multiple submissions received from the same team, we will mark the most recent one.
 7. Your code submitted on LumiNUS will be reviewed and graded. The grade for this code review counts towards the final grade.
-8. You are required to give a project presentation after the Iteration-3 submission. See [**Appendix A**](#appendix-a-guidelines-for-luminus-submission-and-presentation-for-iteration-3) for guidelines. A schedule will be posted in LumiNUS one week before.
+8. You are required to give a project presentation after the Iteration-3 submission. See [**Appendix A**](#appendix-a-guidelines-for-luminus-code-submission-and-presentation-for-iteration-3) for guidelines. A schedule will be posted in LumiNUS one week before.
 9. This iteration accounts for 45% of the final grade. See [**Section 6**](#6-rough-marking-scheme) below for details.
 
 **Late Submission Policy:**
@@ -386,9 +386,9 @@ You can only implement the extension based on [Appendix B: Extension Definition]
 * The marking process is not mark-for-mark but ranking-based.
 * Individual penalty/bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss such matters.
 
-# Appendix A: Guidelines for LumiNUS Submission and Presentation for Iteration 3
+# Appendix A: Guidelines for Code Submission to LumiNUS and Presentation for Iteration 3
 
-## LumiNUS Submission
+## Code Submission to LumiNUS
 
 **How to submit:**
 Create a folder called **Team\<XX\>** with your code, test cases, and supplementary information. Archive this folder in an archive called **Team\<XX\>.zip**, where \<XX\> is your team's number.
