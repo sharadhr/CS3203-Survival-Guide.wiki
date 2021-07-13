@@ -37,9 +37,9 @@
 
 **Late Submission Policy:**
 * Penalty for **code** submission within 24 hours after the deadline: 15 points (out of 100)
-* We will **not** accept your code after **Tue, 21 Sep, 2pm**.
+* We will **not** accept your code after **Tue, 21 Sep, 2pm**. If you do not submit by then, your score for Iteration 1 will be 0.
 * Penalty for **report** submission within 24 hours after the deadline: 10 points (out of 100)
-* We will **not** accept your code after **Tue, 28 Sep, 2pm**.
+* We will **not** accept your code after **Tue, 28 Sep, 2pm**. If you do not submit by then, your score for Iteration 1 will be 0.
 
 # 1.  General requirements for SPA prototype
 
@@ -313,7 +313,7 @@ Iteration 1 accounts for **15%** of the final grade.
 
 The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation. 
 
-However, not submitting the report with quality will result in a deduction of maximum 10 marks in Iteration 1. A quality report should have all the report sections being filled up as required.
+However, submitting a report with insufficient quality will result in a deduction of maximum 10 marks in Iteration 1 (on top of the late submission penalty if any). A quality report should have all the report sections being filled up as required with a decent amount of effort.
 
 (Weightage is subject to change without prior notice.)
 
