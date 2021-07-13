@@ -39,7 +39,7 @@
 * Penalty for **code** submission within 24 hours after the deadline: 15 points (out of 100)
 * We will **not** accept your code after **Tue, 21 Sep, 2pm**. If you do not submit by then, your score for Iteration 1 will be 0.
 * Penalty for **report** submission within 24 hours after the deadline: 10 points (out of 100)
-* We will **not** accept your code after **Tue, 28 Sep, 2pm**. If you do not submit by then, your score for Iteration 1 will be 0.
+* We will **not** accept your report after **Tue, 28 Sep, 2pm**. If you do not submit by then, your score for Iteration 1 will be 0.
 
 # 1.  General requirements for SPA prototype
 
