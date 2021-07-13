@@ -38,7 +38,7 @@
 **Late Submission Policy:**
 * Penalty for **code** submission within 24 hours after the deadline: 15 points (out of 100)
 * We will **not** accept your code after **Tue, 21 Sep, 2pm**.
-* Penalty for **report** submission after the deadline: 10 points (out of 100)
+* Penalty for **report** submission within 24 hours after the deadline: 10 points (out of 100)
 * We will **not** accept your code after **Tue, 28 Sep, 2pm**.
 
 **Quality Policy:**
