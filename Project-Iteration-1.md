@@ -41,7 +41,7 @@
 
 **Submission**:
 
-1. **Report Draft**: Prepare your shared report document (e.g. OneDrive / Google Docs) and provide the URL for your tutor for comment/edit access.
+1. **Report Draft**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 (Report)**. You should also provide the URL of the online version of the document to your tutor for comment/edit access.
 
 **Late Submission Policy:**
 * Penalty for **report draft** submission after the deadline: 10 points (out of 100)
