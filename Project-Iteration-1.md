@@ -16,39 +16,34 @@
 * 9\. [Rough marking scheme](#9-rough-marking-scheme)
     * 9.1 [AutoTester Evaluation](#91-autotester-evaluation)
     * 9.2 [Additional Notes](#92-additional-notes)
-* [Appendix A: Guidelines for LumiNUS Submission](#appendix-a-guidelines-for-luminus-submission)
+* [Appendix A: Guidelines for LumiNUS Submission](#appendix-a-guidelines-for-code-submission)
 * [Appendix B: Running check-submission.py](#appendix-b-running-check-submissionpy)
 
 # Submission Instructions
 
-*Code & Test Cases Deadline*: **Mon, 20 Sep, 2pm**
+*Code Submission Deadline*: **Mon, 20 Sep, 2pm**
+*Report Submission Deadline*: **Mon, 27 Sep, 2pm**
 
 **Submission**:
 
 1. **Code**: Create one folder, named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file and the Visual Studio 2019 Solution with all your code (integrated with Autotester) that we will build, run and test.
 2. **Test Cases**: Create one folder, named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should consist of at least **THREE** queries for each type of query condition (e.g., three for Follows, three for Modifies, three for pattern, etc.) and **TEN** queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
 3. Place the two folders in another folder named **Team\<XX\>**, and archive it in a file named **Team\<XX\>.zip**. Submit the archive to **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 Code**.
-4. Detailed guidelines for LumiNUS submission are given in [**Appendix B**](#appendix-b-guidelines-for-luminus-submission).
-5. Each team should submit only **one** copy of the code. For multiple submissions received from the same team, we will mark the most recent one.
-6. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
-7. This iteration accounts for 15% of the final grade. See [**Section 9**](#9-rough-marking-scheme) for the rough marking scheme.
+4. Detailed guidelines for code submission are given in [**Appendix B**](#appendix-b-guidelines-for-code-submission).
+5. **Report Draft**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 (Report)**. You should also provide the URL of the online version of the document to your tutor for comment/edit access.
+6. Each team should submit only **one** copy of the code and the report. For multiple submissions received from the same team, we will mark the most recent one.
+7. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
+8. This iteration accounts for 15% of the final grade. See [**Section 9**](#9-rough-marking-scheme) for the rough marking scheme.
 
 **Late Submission Policy:**
-* Penalty for **code & test cases** submission within 24 hours after the deadline: 15 points (out of 100)
+* Penalty for **code** submission within 24 hours after the deadline: 15 points (out of 100)
 * We will **not** accept your code after **Tue, 21 Sep, 2pm**.
-
-*Report Draft Deadline*: **Mon, 27 Sep, 2pm**
-
-**Submission**:
-
-1. **Report Draft**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 (Report)**. You should also provide the URL of the online version of the document to your tutor for comment/edit access.
-
-**Late Submission Policy:**
-* Penalty for **report draft** submission after the deadline: 10 points (out of 100)
+* Penalty for **report** submission after the deadline: 10 points (out of 100)
+* We will **not** accept your code after **Tue, 28 Sep, 2pm**.
 
 **Quality Policy:**
-* Penalty for not submitting a draft with quality: up to 10 points (out of 100)
-* A quality draft should have all the report sections being filled up as required.
+* Penalty for not submitting a report with quality: up to 10 points (out of 100)
+* A quality report should have all the report sections being filled up as required.
 
 # 1.  General requirements for SPA prototype
 
@@ -332,7 +327,7 @@ The failed test cases will be analyzed to identify the number of unique errors a
 * Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss about such matters.
 * Code Review will be conducted on your system and the comments will be sent to you. It will be counted towards your marks for Iteration 3 so please remember to address the comments by then.
 
-# Appendix A: Guidelines for LumiNUS Submission
+# Appendix A: Guidelines for Code Submission
 
 For your convenience (optional, not mandatory), we have provided a python script which will perform some (not all) of the submission requirements. The python script and its accompanying instructions are as described in [Appendix C](#appendix-c-running-check-submissionpy). Nonetheless, you are responsible for ensuring that your submission adheres to the guidelines.
 
