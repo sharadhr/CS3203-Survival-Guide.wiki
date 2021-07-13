@@ -391,18 +391,17 @@ You can only implement the extension based on [Appendix B: Extension Definition]
 ## LumiNUS Submission
 
 **How to submit:**
-Create a folder called **Team\<XX\>** with your code, documentation, and supplementary information. Archive this folder in an archive called **Team\<XX\>.zip**, where \<XX\> is your team's number.
+Create a folder called **Team\<XX\>** with your code, test cases, and supplementary information. Archive this folder in an archive called **Team\<XX\>.zip**, where \<XX\> is your team's number.
 
 Submit the archive via LumiNUS:
 
-* LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3
+* LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Code)
 
 **What to submit:**
 
 As we only use the source code from your submission archive for testing, please ensure that you have included all required files. In the folder called Team\<XX\>, include the following:
 
-1. File **Team\<XX\>.pdf** containing the final report.
-2. Directory called **Code\<XX\>** containing (at least):
+1. Directory called **Code\<XX\>** containing (at least):
 
     * Source code of SPA. 
 
@@ -420,7 +419,7 @@ As we only use the source code from your submission archive for testing, please 
 
         * txtfile with instructions on how to compile and run your SPA, and any other information we may need in order to test your SPA.
     
-3. Directory called **Tests\<XX\>** containing tests you used for System Testing. These tests should be written in AutoTester format. Organize your tests in a logical way and write a README file to explain how to run them. In addition, include test cases for your extensions, if any, in a directory called test\_extensions.
+2. Directory called **Tests\<XX\>** containing tests you used for System Testing. These tests should be written in AutoTester format. Organize your tests in a logical way and write a README file to explain how to run them. In addition, include test cases for your extensions, if any, in a directory called test\_extensions.
 
 **Important notes:**
 
