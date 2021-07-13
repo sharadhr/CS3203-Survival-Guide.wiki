@@ -74,7 +74,7 @@ Here is a list of suggested activities for this revision stage:
 
 # Iteration 2 Submission Instructions
 
-**_Deadline_: Mon, 18 Oct, 2 pm.**                      
+_Deadline_: **Mon, 18 Oct, 2 pm.**                      
 
 **Submission:**
 
