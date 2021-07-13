@@ -21,7 +21,7 @@
 
 # Submission Instructions
 
-*Code & Test Cases Deadline*: **Mon, 22 Feb, 2pm**
+*Code & Test Cases Deadline*: **Mon, 20 Sep, 2pm**
 
 **Submission**:
 
@@ -35,13 +35,13 @@
 
 **Late Submission Policy:**
 * Penalty for **code & test cases** submission within 24 hours after the deadline: 15 points (out of 100)
-* We will **not** accept your code after **Tue, 23 Feb, 2pm**.
+* We will **not** accept your code after **Tue, 21 Sep, 2pm**.
 
-*Report Draft Deadline*: **Before Week 7 Consultation**
+*Report Draft Deadline*: **Mon, 27 Sep, 2pm**
 
 **Submission**:
 
-1. **Report Draft**: Prepare your shared report document (e.g. OneDrive / Google Docs) and provide the URL for your tutor for comment/edit access. It is recommended to place the report draft in your team channel on Microsoft Teams.
+1. **Report Draft**: Prepare your shared report document (e.g. OneDrive / Google Docs) and provide the URL for your tutor for comment/edit access.
 
 **Late Submission Policy:**
 * Penalty for **report draft** submission after the deadline: 10 points (out of 100)
