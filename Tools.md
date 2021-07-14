@@ -13,12 +13,11 @@ For CS3203, we recommend the following tools:
 
 * **Design Tools**: You can use AgroUML, Visio and other tools for creating and maintaining the UML models of your project.  
 
+<!-- TODO: Confusing. Need to revamp.
 
 # AutoTester
 
 Your SPA implementation will be tested using the AutoTester. You should ensure that your team's submission work with AutoTester without any failure.
-
-<!-- TODO: Confusing. Need to revamp.
 
 ## Automatic Project Testing
 
@@ -26,4 +25,4 @@ The Automatic Project Testing offers a start-up point for your project developme
 
 You should either use this sample or the AutoTester. This sample solution already contains the AutoTester library, so you do not need to download the AutoTester package from the website. However, you need to read the documentation about the AutoTester to be able to integrate your code with the AutoTester. -->
 
-*The details of the tools will be released in the Wiki by the end of Week 1 and there will be a tools lab in Week 2 to help the students resolve any technical issues related to the tools.*
+*There will be an optional tools lab in Week 2 to help you resolve any technical issues related to the tools.*

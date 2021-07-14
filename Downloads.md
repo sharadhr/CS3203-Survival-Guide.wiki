@@ -1,8 +1,8 @@
 This page provides the links to the project-related files.
 
-For the downloading and installing of software and packages (e.g. Visual Studio 2019, QT), please refer to the specific guide in the Wiki.
+For the downloading and installing of software and packages (e.g. Visual Studio 2019, QT), please refer to the guide specific to each startup solution in the Wiki.
 
-In addition, the file packages for the start up solutions are mainly for you to try out and decide which one your team will use. They will be available in the Git repo provided as described in [Version Control System and Repository](Version-Control-System-and-Code-Repository).
+The file packages for each start up solution are mainly for you to try out and decide which one your team will use. They will be available in the GitHub repository provided as described in [Version Control System and Repository](Version-Control-System-and-Code-Repository).
 
 # Windows Startup SPA Solution
 
@@ -34,4 +34,4 @@ This Python script is included in the startup solution, which allows you to chec
 <!-- TODO: fix the script? -->
 **Note that this is currently outdated for Iteration 1 usage.**
 
-Related GitHub Wiki page: [Project Iteration 1#Appendix B](Project-Iteration-1#appendix-b-running-check-submissionpy)
+Related GitHub Wiki page: [Project Iteration 1 Appendix B](Project-Iteration-1#appendix-b-running-check-submissionpy)
