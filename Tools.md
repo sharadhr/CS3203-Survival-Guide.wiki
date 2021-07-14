@@ -25,4 +25,4 @@ The Automatic Project Testing offers a start-up point for your project developme
 
 You should either use this sample or the AutoTester. This sample solution already contains the AutoTester library, so you do not need to download the AutoTester package from the website. However, you need to read the documentation about the AutoTester to be able to integrate your code with the AutoTester. -->
 
-*There will be an optional tools lab in Week 2 to help you resolve any technical issues related to the tools.*
+***There will be an optional tools lab in Week 2 to help you resolve any technical issues related to the tools.***
