@@ -1,6 +1,6 @@
 * 1\. [AutoTester](#1-autotester)
     * 1.1. [Running the AutoTester](#11-running-the-autotester)
-    * 1.2. [Format of PQL queries & its results](#12-format-of-pql-queriesits-results)
+    * 1.2. [Format of PQL queries & its results](#12-format-of-pql-queries--its-results)
     * 1.3. [PQL Queries with empty results](#13-pql-queries-with-empty-results)
     * 1.4. [Output XML](#14-output-xml)
     * 1.5. [Integration between SPA and AutoTester](#15-integration-between-spa-and-autotester)
@@ -18,7 +18,7 @@ The system testing during project evaluation is done using the AutoTester. Hence
 
 > **Q: Where is the Autotester main function?**
 >
-> **A:** You would not be able to find the main function in SPA Solution Project. You can think of it in this manner - the main function is in the client's code and the implementation is hidden from you. Your code will interface with the autotester via a well-defined API. In short, you should not change the AutoTester source files to add a method main, instead implement the API found in `TestWrapper.h`. See [1.2. Integration between SPA and AutoTester](#12-integration-between-spa-and-autotester) for more details.
+> **A:** You would not be able to find the main function in SPA Solution Project. You can think of it in this manner - the main function is in the client's code and the implementation is hidden from you. Your code will interface with the autotester via a well-defined API. In short, you should not change the AutoTester source files to add a method main, instead implement the API found in `TestWrapper.h`. See [1.5. Integration between SPA and AutoTester](#15-integration-between-spa-and-autotester) for more details.
 
 ## 1.1. Running the AutoTester
 
