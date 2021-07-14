@@ -12,7 +12,7 @@ Related page: [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
 
 # Cross-platform Startup SPA Solution
 
-[CP_StartupSPASolution.zip](../../raw/main/CP_StartupSPASolution/CP_StartupSPASolution.zip)
+[CP_StartupSPASolution.zip](../raw/main/CP_StartupSPASolution/CP_StartupSPASolution.zip)
 <!--(../tree/master/CP_StartupSPASolution/CP_StartupSPASolution.zip)-->
 
 Related page: [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-Solution)
