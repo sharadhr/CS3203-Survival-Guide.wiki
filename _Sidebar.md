@@ -4,7 +4,7 @@
 [**Team formation**](Team-formation)
 
 [**Tools**](Tools)
-* [Downloads (updated week 2)](Downloads-(updated-week-2))
+* [Downloads](Downloads)
 * [Autotester Integration and Testing](Autotester-Integration-and-Testing)
 * [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
 * [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-Solution)
@@ -14,8 +14,8 @@
 [**SPA requirements**](SPA-Requirements)
 * [Basic SPA Requirements](Basic-SPA-Requirements)
 * [Basic SPA Requirements FAQ](Basic-SPA-Requirements-FAQ)
-* [Full (Basic + Advanced) SPA requirements](Full-(Basic-and-Advanced)-SPA-requirements)
+<!--* [Full (Basic + Advanced) SPA requirements](Full-(Basic-and-Advanced)-SPA-requirements)-->
 
 [**Project Requirements**](Project-Requirements)
 * [Project Iteration 1](Project-Iteration-1)
-* [Project Iteration 2 and 3](Project-Iterations-2-and-3)
+<!--* [Project Iteration 2 and 3](Project-Iterations-2-and-3)-->
