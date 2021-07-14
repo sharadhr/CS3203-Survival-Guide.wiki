@@ -19,21 +19,19 @@ Please ensure that your project builds correctly on local machines, even if it b
 
 GitHub Actions is one of the tools that you can use for kick-starting CI directly in your repository. It makes use of workflows, which are custom automated processes that you can set up in your repository to build, test, package, release or deploy any project on GitHub. A workflow should be configured using YAML syntax, and save them as workflow files in your repository. You must store workflows in the .github/workflows directory in the root of your repository.
 
-For more information about GitHub Actions, please refer [here](https://docs.github.com/en/actions/getting-started-with-github-actions/about-github-actions).
-
-For more information about workflows, please refer [here](https://docs.github.com/en/actions/configuring-and-managing-workflows/configuring-a-workflow).
+Please refer GitHub Docs on [GitHub Actions](https://docs.github.com/en/actions/learn-github-actions) for more information.
 
 ## 2.1. GitHub Actions Usage Guidelines
 
 As there are limits for GitHub Actions usage for organizations, and there is currently a rise in the number of teams wanting to make use of GitHub Actions, the following are a few guidelines that you should follow when using GitHub Actions in your project repository to ensure fair usage for all the teams.
 
-1. **Processes to be automated**: You can automate build processes and make use of a linter to check for stylistic errors. You can also automate any testing, which include unit testing, integration testing, regression testing and system testing. If you would like to use GitHub Actions for other processes, please check with the teaching team.
+1. **Processes to be automated**: You can automate build processes and make use of a linter to check for stylistic errors. You can also automate any testing, which include unit testing, integration testing, regression testing and system testing. ***If you would like to use GitHub Actions for other processes, please check with the teaching team.***
 
-2. **Type of build**: You should only automate build processes on Release mode. You **should not** automate it on Debug mode.
+2. **Type of build**: You should only automate build processes on Release mode. ***You should not automate it on Debug mode.***
 
-3. **Type of platform**: You should also automate build processes on only one target platform.
+3. **Type of platform**: You should also automate build processes on only one target platform. ***If you would like to target multiple platforms, please check with the teaching team.***
 
-4. **Events that can trigger workflow**: You should configure all workflow to start after pushing commits or merging a pull request to the remote Git repository’s master branch. You should not configure your workflow to start after any pushes or merges to any other branches.
+4. **Events that can trigger workflow**: You should configure all workflow to start after pushing commits or merging a pull request to the remote Git repository’s master branch. ***You should not configure your workflow to start after any pushes or merges to any other branches.***
 
 5. **Frequency of triggering workflow**: You should only run your workflow at most twice a day on average. If you are doing triggering your workflow from pushes or merging more than twice a day on average, please execute your workflow on a schedule instead.
 
@@ -43,7 +41,6 @@ As there are limits for GitHub Actions usage for organizations, and there is cur
 
 The following are sample workflows that you can use for Github Actions.
 
-<!-- Need to upload the files and correct the links -->
 [Workflow for building on Windows CMake solution](../tree/main/github-actions-yml-files/build-cp-windows.yml)
 
 [Workflow for building on MacOS](../tree/main/github-actions-yml-files/build-cp-mac.yml)
@@ -60,6 +57,6 @@ target_link_options(autotester PUBLIC "-no-pie")
 
 # 3. Other CI tools
 
-If you wish to automate additional processes such as testing, please make use of other CI tools instead, such as TravisCI or AppVeyor.
+You can make use of other CI tools instead, such as TravisCI or AppVeyor.
 
-Please note that these CI tools requires a paid account to automate processes on private repositories.
+Please note that these CI tools may require a paid account to automate processes on private repositories.
