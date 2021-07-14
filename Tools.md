@@ -1,9 +1,9 @@
 A software team needs a set of good tools to build a product.  
 For CS3203, we recommend the following tools:  
 
-* **C++ compiler**: Visual Studio 2019. Please avoid using older versions of Visual Studio because you may have problems integrating with AutoTester. You can also use other C++ compilers such as CLion (for macOS).
+* **C++ Compiler**: Visual Studio 2019. Please avoid using older versions of Visual Studio because you may have problems integrating with AutoTester. You can also use other C++ compilers such as CLion (for macOS).
 
-* **Version control system**: You are required to use Git with the GitHub repository provided.  
+* **Version Control System (VCS)**: You are required to use Git with the GitHub repository provided.  
 
 * **Unit Testing Framework**: You can use VS Unit Testing, cppUnit, or any other frameworks. You may even write your own framework.  
 
