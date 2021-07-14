@@ -380,7 +380,7 @@ Please do not include any unnecessary files such as temporary files or binaries:
 
 * We use **AutoTester** to test your submission. Ensure that your code is integrated and works correctly with AutoTester.
 * We will test your implementation with a set of SIMPLE source codes and PQL queries. Failed test cases will be discussed at your first consultation after the submission.
-* Please use the **sample SIMPLE code** from the [Downloads (updated week 2)](Downloads-(updated-week-2)) page to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
+* Please use the **sample SIMPLE code** from the [Downloads](Downloads) page to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
 * If the SPA does not return an answer for a PQL query after **5,000ms**, we assume an 'infinite loop' situation and the test case is considered failed.
 
 # Appendix B: Running check-submission.py
@@ -389,7 +389,7 @@ You may wish (optional, not mandatory) to run a python script to check if your s
 
 **Installing and setup:**
 
-* Download the script check-submission.py from the [Downloads (updated week 2)](Downloads-(updated-week-2))  page.
+* Download the script check-submission.py from the [Downloads](Downloads)  page.
 
 * Download the latest version of Python from https://www.python.org/downloads/. You may download any version of Python, the script is written to work with both Python 2 and 3.
 
