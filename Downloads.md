@@ -6,31 +6,32 @@ In addition, the file packages for the start up solutions are mainly for you to 
 
 # Windows Startup SPA Solution
 
-[WIN_StartupSPASolution.zip](../tree/master/WIN_StartupSPASolution/WIN_StartupSPASolution.zip)
+[WIN_StartupSPASolution.zip](../raw/main/WIN_StartupSPASolution/WIN_StartupSPASolution.zip)
 
-Related page: [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
+Related GitHub Wiki page: [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
 
 # Cross-platform Startup SPA Solution
 
 [CP_StartupSPASolution.zip](../raw/main/CP_StartupSPASolution/CP_StartupSPASolution.zip)
-<!--(../tree/master/CP_StartupSPASolution/CP_StartupSPASolution.zip)-->
 
-Related page: [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-Solution)
+Related GitHub Wiki page: [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-Solution)
 
-# Slides for Tools Lab (To be conducted in Week 2)
-<!--TODO: broken link-->
-[CS3203-TOOLS.pdf](../tree/master/Slides_for_Tools_Lab)
+# Tools Lab Slides
+[tools-lab.pdf](../raw/main/tools-lab-slides/tools-lab.pdf)
 
-# Sample SIMPLE source program for testing Iteration 1 parser (included in the Startup Solutions)
-<!--TODO: broken link-->
-[prototype_sample_SIMPLE_source.txt](../tree/main/Sample_SIMPLE_source_program/prototype_sample_SIMPLE_source.txt)
+# Sample SIMPLE Source Program
+[prototype_sample_SIMPLE_source.txt](../raw/main/sample-simple-source-programs/prototype_sample_SIMPLE_source.txt)
 
-Note that you will need to remove "\\x" in your source program as it is only used for your understanding.
+This SIMPLE source program is included in the startup solution, which allows you to test your source parser in Iteration 1.
 
-# Python script for checking the format of the submissions (included in the Startup Solutions)
-<!--TODO: broken link-->
-[check-submission.py](../tree/main/check_submission_script/check-submission.py)
+Note that you will need to remove "\\x" in the source program as it is only used for your understanding.
 
-Note that this is outdated for Iteration 1 usage.
+# Python Script
+[check-submission.py](../raw/main/check-submission-script/check-submission.py)
 
-Related page: [Project Iteration 1#Appendix B](Project-Iteration-1#appendix-b-running-check-submissionpy)
+This Python script is included in the startup solution, which allows you to check the format of your submission.
+
+<!-- TODO: fix the script? -->
+**Note that this is currently outdated for Iteration 1 usage.**
+
+Related GitHub Wiki page: [Project Iteration 1#Appendix B](Project-Iteration-1#appendix-b-running-check-submissionpy)
