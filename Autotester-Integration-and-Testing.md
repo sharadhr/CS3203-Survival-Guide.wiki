@@ -1,6 +1,9 @@
-* 1\. [AutoTester Integration](#1-autotester-integration)
-    * 1.1. [1.1 Running the AutoTester](#11-running-the-autotester)
-    * 1.2. [1.2 Integration between SPA and AutoTester](#12-integration-between-spa-and-autotester)
+* 1\. [AutoTester](#1-autotester)
+    * 1.1. [Running the AutoTester](#11-running-the-autotester)
+    * 1.2. [Format of PQL queries & its results](#12-format-of-pql-queriesits-results)
+    * 1.3. [PQL Queries with empty results](#13-pql-queries-with-empty-results)
+    * 1.4. [Output XML](#14-output-xml)
+    * 1.5. [Integration between SPA and AutoTester](#15-integration-between-spa-and-autotester)
 * 2\. [Unit/Integration Testing](#2-unitintegration-testing)
 * 3\. [Query Timing Histogram](#3-query-timing-histogram)
 
@@ -8,7 +11,7 @@ This section covers the required integration and subsequent testing that you sho
 
 For platform-specific build-and-install instructions, please refer to [Windows Visual Studio Startup SPA Solution GitHub Wiki Page](Windows-Startup-SPA-Solution) and [Cross-platform Startup SPA Solution GitHub Wiki Page](Cross-platform-Startup-SPA-Solution) respectively.
 
-# 1. AutoTester Integration
+# 1. AutoTester
 
 Your SPA implementation will be tested using an automated tester called AutoTester. The AutoTester is implemented in C++11, and it is integrated in your SPA Solution Project.
 The system testing during project evaluation is done using the AutoTester. Hence, integrate and use AutoTester as early as possible!
@@ -35,7 +38,7 @@ The paths are dependent on the platform. After navigating to the location of the
 * Mac/Linux via CMake: `./autotester ../../../tests/Sample_source.txt ../../../tests/Sample_queries.txt ../../../tests/out.xml`
 * Windows via VS: `.\AutoTester.exe ..\Tests\Sample_source.txt ..\Tests\Sample_queries.txt ..\Tests\out.xml`
 
-### Format of PQL queries & its results
+## 1.2 Format of PQL queries & its results
 
 The file may contain multiple queries, one after another. Each query is defined using 5 lines, as shown in the following example. The text after → is for illustration and clarity of explanation, and should not exist in the queries file.
 
@@ -78,7 +81,7 @@ The order of the results is not important. The AutoTester will do the sorting of
 
 Note that the results for procedure names and variable names are case-sensitive.
 
-### PQL Queries with empty results
+## 1.3 PQL Queries with empty results
 
 The AutoTester expects no results for a query if the query in the query file expects `none` as a result, or if there is a blank line. For example:
 ```
@@ -99,7 +102,7 @@ Select s such that Follows*(s, s)
 
 When you implements `virtual void evaluate(std::string query, std::list<std::string>& results);` of `TestWrapper`, you must not insert any element into `std::list<std::string>& results`. Do not populate the list results with any values, not even the keyword `none`. ie. `results.size() == 0` must be true if there are no results.
 
-### Output XML
+## 1.4 Output XML
 
 ![Output XML](images/fig19.png)
 
@@ -111,7 +114,7 @@ The XML would need the XML style file `analysis.xsl` to be in the same folder to
 >
 > Remember to visit `about:config` in the location (address) bar and change the preference `privacy.file_unique_origin` to false. Note that you only need to do this once.
 
-## 1.2. Integration between SPA and AutoTester
+## 1.5. Integration between SPA and AutoTester
 
 To call your SPA code from AutoTester, you only need to implement the TestWrapper class (already located in the AutoTester project). The following is the source of TestWrapper.h:
 
