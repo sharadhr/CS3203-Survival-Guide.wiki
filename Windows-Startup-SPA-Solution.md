@@ -53,17 +53,19 @@ You will need to do the following to ensure that the GUI will work:
 
 1. During installation of QT 5.14.2, ensure that MSVC 2017 32-bit is checked during installation of QT Framework. Although we are using Visual Studio 2019, binaries built for Visual Studio 2015 are compatible with it.
 
-2. In Visual Studio, ensure that QT Visual Studio Tools is installed via `Extensions -> Manage Extensions -> Online` and searching for Qt Visual Studio Tools. As of time of writing, the version used is `2.7.1.18`. You may need to restart Visual Studio.
+2. In Visual Studio, ensure that QT Visual Studio Tools is installed via `Extensions > Manage Extensions > Online` and searching for Qt Visual Studio Tools. As of time of writing, the version used is `2.7.1.18`. You may need to restart Visual Studio.
 
     These are required to effectively work with QT as it automates such things as [automoccing](https://doc.qt.io/qt-5.14/moc.html) (generate additional C++ code for QObject system) or code generation for UI forms and selecting QT dependencies without fiddling with Visual Studio property pages.
 
-3. In Visual Studio, set the QT dependencies via `Extensions -> QT VS Tools → QT Options -> Add`.
+3. In Visual Studio, set the QT dependencies via `Extensions > QT VS Tools > QT Versions`.
 
-    Paste the file path of the QT binaries `C:\Qt\Qt5.14.2\5.14.2\msvc2017` or using the file browsing functionality, navigate to your QT folder installation.
+    Paste the file path of the QT binaries `C:\Qt\Qt5.14.2\5.14.2\msvc2017`, and name the version "Qt5.14.2".
 
-4. Set the QT folder installation `C:\Qt\Qt5.14.2\5.14.2\msvc2017\bin` to `%PATH%` environment variable via `System Properties->Environment Variables`.
+4. Set the QT folder installation `C:\Qt\Qt5.14.2\5.14.2\msvc2017\bin` to `%PATH%` environment variable via `System Properties > Environment Variables`.
 
-5. In the GUI Project settings (`Right-click on Gui project > Qt Project Settings > Qt Modules tab`), ensure that the checkbox for `Core`, `GUI` and `Widgets` are checked.
+5. In the GUI Project settings (`Right-click on Gui project > Qt > Qt Project Settings`), ensure that the version corresponds to what you have named in point 3.
+
+6. Also, in the GUI Project settings (`Right-click on Gui project > Qt > Qt Project Settings > Qt Modules tab`), ensure that the checkbox for `Core`, `GUI` and `Widgets` are checked.
 
 ***Downloading the packages and installing might take more than one hour!***
 
@@ -119,7 +121,7 @@ StartupSPASolution.sln solution contains five projects:
 
 ## 2.2. Running the Projects in StartupSPASolution
 
-To run your projects from Visual Studio, first set your start-up project to either AutoTester or Gui.
+To run your projects from Visual Studio, first set your start-up project to either AutoTester or Gui (`Right-click on Autotester or Gui Project > Set as Startup Project`).
 
 Note that only AutoTester and Gui project can be executed using the Run option from VS (green Run button). UnitTesting and IntegrationTesting have to be run from Tests menu, while SPA is a library without a main function (cannot run).
 
