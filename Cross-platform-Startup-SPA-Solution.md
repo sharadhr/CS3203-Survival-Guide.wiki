@@ -46,7 +46,7 @@ Before adopting this Cross-platform Startup SPA Solution, please note that:
 # 1.1. Installing Visual Studio 2019
 If you are developing in Windows, we recommend using Visual Studio Community 2019.
 
-Do refer to Section 1.1 in the [Documentation for Windows Startup SPA Solution](Windows-Startup-SPA-Solution) on how to install Visual Studio 2019.
+Do refer to [Section 1.1 in the Documentation for Windows Startup SPA Solution](Windows-Startup-SPA-Solution#11-installing-visual-studio-2019) on how to install Visual Studio 2019.
 
 CMake is also installed during the installation of Visual Studio 2019.
 
@@ -66,7 +66,7 @@ You will also need to install CMake and configure CLion for using CMake.
 
 Note that GUI is ***not mandatory*** for your final SPA testing. You can modify these GUI according to your needs.
 
-* If you are using QT under Windows (with CMake), check out Section 1.2 in the [Documentation for Windows Startup SPA Solution](Windows-Startup-SPA-Solution).
+* If you are using QT under Windows (with CMake), check out [Section 1.2 in the Documentation for Windows Startup SPA Solution](Windows-Startup-SPA-Solution#12-optional-installing-qt-framework).
 * Depending on which platform you are on, and the default location you installed QT to, CMake might not be able to find QT by itself. You will need to change specify Qt location at src/autotester_gui/CMakeLists.txt and changing CMAKE_PREFIX_PATH.
 
 ***Downloading the packages and installing might take more than one hour!***
