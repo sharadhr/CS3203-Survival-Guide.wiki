@@ -2,7 +2,7 @@
 * 1\. [Getting Started: Installing the Tools](#1-getting-started-installing-the-tools)
     * 1.1. [Installing Visual Studio 2019](#11-installing-visual-studio-2019)
     * 1.2. [\[Optional\] Installing QT Framework](#12-optional-installing-qt-framework)
-* 2\. [Visual Studio 2019 StartupSPASolution](#2-visual-studio-2019-startupspasolution)
+* 2\. [Visual Studio 2019 Startup SPA Solution](#2-visual-studio-2019-startup-spa-solution)
     * 2.1. [Content of StartupSPASolution](#21-content-of-startupspasolution)
     * 2.2. [Running the Projects in StartupSPASolution](#22-running-the-projects-in-startupspasolution)
     * 2.3. [Potential Problems](#23-potential-problems)
@@ -10,12 +10,12 @@
 
 # Introduction
 
-The Windows Startup SPA Solution offers a starting point for your project development and testing. You may use this sample Visual Studio 2019 (VS2019) solution as a starting point for your project that can be modified according to your needs.
+The Windows Startup SPA Solution offers a starting point for your project development and testing.
 
 In CS32303 we offer two alternatives for your project development:
 
 1. The easiest: use Visual Studio 2019 as your IDE to develop in C++ under Windows.
-2. The not-so-easy: use CMake to develop in C++ cross-platform
+2. The not-so-easy: use CMake to develop in C++ cross-platform.
 
 Please note that there is **no difference in grading** when choosing one of the two alternatives, as long as your README states clearly if we are to use a Windows machine or a MacOS/Linux machine for your final testing. The compilation and running process should be flawless no matter which alternative you choose.
 
@@ -23,7 +23,7 @@ Please note that there is **no difference in grading** when choosing one of the 
 
 The files provided contain the AutoTester libraries needed and used for final testing in CS3203. Please make sure that you read the documentation about the AutoTester to be able to integrate your code with the AutoTester.
 
-Download [WIN_StartupSPASolution.zip](../raw/main/WIN_StartupSPASolution/WIN_StartupSPASolution.zip) and unzip it to your local directory. The archive contains:
+Download [WIN_StartupSPASolution.zip](../raw/main/WIN_StartupSPASolution/WIN_StartupSPASolution.zip) and unzip it to your local directory.
 
 
 # 1. Getting Started: Installing the Tools
@@ -69,7 +69,7 @@ You will need to do the following to ensure that the GUI will work:
 
 ***Downloading the packages and installing might take more than one hour!***
 
-# 2. Visual Studio 2019 StartupSPASolution
+# 2. Visual Studio 2019 Startup SPA Solution
 
 This sample solution StartupSPASolution.sln can be used as a start-up framework for your project development and testing. This solution helps you organize code and test-cases, and run AutoTester.
 
@@ -116,7 +116,7 @@ StartupSPASolution.sln solution contains five projects:
     We provide a simple GUI which is able to:
 
     * load SIMPLE source files
-    * specify input query and
+    * specify input query
     * display the result in a textbox
 
 ## 2.2. Running the Projects in StartupSPASolution
