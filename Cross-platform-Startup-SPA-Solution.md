@@ -38,7 +38,7 @@ Before adopting this Cross-platform Startup SPA Solution, please note that:
 
 * In CMake, we use a unit testing framework called [Catch2](https://github.com/catchorg/Catch2). This is because CPPunit for unit testing in Visual Studio is not available in MacOS or Linux.
 
-* ***In terms of IDE, members who are using Windows may still use Visual Studio. However, those who are on MacOS or Linux need to choose a different IDE since Visual Studio for Mac/Linux does not support C++ by default.***
+* ***Team members who are using Windows may still use Visual Studio. However, those who are on MacOS or Linux need to choose a different IDE since Visual Studio for Mac/Linux does not support C++ by default.***
 
 * ***Warning***: We recommend that the entire team uses the same platform and coding environment if possible. While it is possible to develop cross-platform code which works the same on both platform, there are significant differences between the clang/gcc compiler toolchain and MSVC toolchain. If the whole team is not developing on the same platform, you might end up spending large amount of time ensuring your code works the same on both platform.
 
@@ -67,13 +67,13 @@ You will also need to install CMake and configure CLion for using CMake.
 Note that GUI is ***not mandatory*** for your final SPA testing. You can modify these GUI according to your needs.
 
 * If you are using QT under Windows (with CMake), check out [Section 1.2 in the Documentation for Windows Startup SPA Solution](Windows-Startup-SPA-Solution#12-optional-installing-qt-framework).
-* Depending on which platform you are on, and the default location you installed QT to, CMake might not be able to find QT by itself. You will need to change specify Qt location at src/autotester_gui/CMakeLists.txt and changing CMAKE_PREFIX_PATH.
+* Depending on which platform you are on, and the default location you installed QT to, CMake might not be able to find QT by itself. You will need to change specify Qt location at `src/autotester_gui/CMakeLists.txt` and changing `CMAKE_PREFIX_PATH`.
 
 ***Downloading the packages and installing might take more than one hour!***
 
 # 2. Cross-platform Startup SPA Solution
 
-Our solution is organized by into separate project folders and each contains its own CMakeLists.txt file. The root CMakeLists.txt control which one to build by using `add_subdirectory()` commands. Additional CMake scripts and utility functions are to be placed under `cmake` folder.
+Our solution is organized by into separate project folders and each contains its own `CMakeLists.txt` file. The root `CMakeLists.txt` control which one to build by using `add_subdirectory()` commands. Additional CMake scripts and utility functions are to be placed under `cmake` folder.
 
 ## 2.1. Content of Cross-platform StartupSPASolution
 
