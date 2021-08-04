@@ -9,6 +9,8 @@ The process is divided into 2 steps:
 
 - Register your group on LumiNUS under Class & Groups -> Class Group -> Project Team Formation by ***2pm on Mon, 16 Aug in Week 2***.
 
+- If you are unable to access the Class Group, please contact Tzer Bin (dcsnt@nus.edu.sg) as soon as possible.
+
 **Step 2: Randomly get some team members**
 
 - Groups (and anyone without a group) will be randomly paired to form teams of six.
