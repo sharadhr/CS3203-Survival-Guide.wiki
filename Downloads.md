@@ -20,15 +20,15 @@ Related GitHub Wiki page: [Cross-platform Startup SPA Solution](Cross-platform-S
 [tools-lab.pdf](../raw/main/tools-lab-slides/tools-lab.pdf)
 
 # Sample SIMPLE Source Program
-[prototype_sample_SIMPLE_source.txt](../raw/main/sample-simple-source-programs/prototype_sample_SIMPLE_source.txt)
+[prototype_sample_SIMPLE_source.txt](../tree/main/sample-simple-source-programs/prototype_sample_SIMPLE_source.txt)
 
 This SIMPLE source program is included in the startup solution, which allows you to test your source parser in Iteration 1.
 
 Note that you will need to remove "\\x" in the source program as it is only used for your understanding.
 
 # Python Script
-[check-submission-win.py](../raw/main/check-submission-script/check-submission-win.py)
+[check-submission-win.py](../tree/main/check-submission-script/check-submission-win.py)
 
-[check-submission-cp.py](../raw/main/check-submission-script/check-submission-cp.py)
+[check-submission-cp.py](../tree/main/check-submission-script/check-submission-cp.py)
 
 This Python script is included in the startup solution, which allows you to check the format of your submission.
