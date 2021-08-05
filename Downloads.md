@@ -27,11 +27,7 @@ This SIMPLE source program is included in the startup solution, which allows you
 Note that you will need to remove "\\x" in the source program as it is only used for your understanding.
 
 # Python Script
-[check-submission.py](../raw/main/check-submission-script/check-submission.py)
+[check-submission-win.py](../raw/main/check-submission-script/check-submission-win.py)
+[check-submission-cp.py](../raw/main/check-submission-script/check-submission-cp.py)
 
 This Python script is included in the startup solution, which allows you to check the format of your submission.
-
-<!-- TODO: fix the script? -->
-**Note that this is currently outdated for Iteration 1 usage.**
-
-Related GitHub Wiki page: [Project Iteration 1 Appendix B](Project-Iteration-1#appendix-b-running-check-submissionpy)
