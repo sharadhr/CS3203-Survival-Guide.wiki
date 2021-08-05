@@ -28,6 +28,7 @@ Note that you will need to remove "\\x" in the source program as it is only used
 
 # Python Script
 [check-submission-win.py](../raw/main/check-submission-script/check-submission-win.py)
+
 [check-submission-cp.py](../raw/main/check-submission-script/check-submission-cp.py)
 
 This Python script is included in the startup solution, which allows you to check the format of your submission.
