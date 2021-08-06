@@ -47,6 +47,6 @@ Register your intention on LumiNUS under Class & Groups -> Class Group -> Tools 
 
 If you are unable to access the Class Group, please contact Tzer Bin (dcsnt@nus.edu.sg) as soon as possible.
 
-For Zoom meetings, Zoom links will be sent to you on ***Mon, 16 Aug***.
+For Zoom meetings, access the Zoom session on LumiNUS under Conferencing after signing up.
 
-For physical labs, please visit Seminar Room 1 (SR1), COM1-02-06 at the stipulated time.
+For physical labs, please visit Seminar Room 1 (SR1), COM1-02-06 at the stipulated time after signing up.
