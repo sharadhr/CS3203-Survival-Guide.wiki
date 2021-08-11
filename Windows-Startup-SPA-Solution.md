@@ -63,7 +63,7 @@ You will need to do the following to ensure that the GUI will work:
 
 4. Set the QT folder installation `C:\Qt\Qt5.14.2\5.14.2\msvc2017\bin` to `%PATH%` environment variable via `System Properties > Environment Variables`.
 
-5. In the GUI Project settings (`Right-click on Gui project > Qt > Qt Project Settings`), ensure that the version corresponds to what you have named in point 3.
+5. In the GUI Project settings (`Right-click on Gui project > Qt > Qt Project Settings`) after opening the StartupSPASolution.sln, ensure that the version corresponds to what you have named in point 3.
 
 6. Also, in the GUI Project settings (`Right-click on Gui project > Qt > Qt Project Settings > Qt Modules tab`), ensure that the checkbox for `Core`, `GUI` and `Widgets` are checked.
 
