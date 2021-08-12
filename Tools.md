@@ -7,7 +7,7 @@ For CS3203, we recommend the following tools:
 
 * **Unit Testing Framework**: You can use VS Unit Testing, cppUnit, or any other frameworks. You may even write your own framework.  
 
-* **Project Management Tools**: You are encouraged to pick up at least one tool for project management, such as Asana, Trello, Github Issues and NUSCollab.  
+* **Project Management Tools**: You are encouraged to use features in GitHub to do project management.
 
 * **Documentation**: You can use Doxygen or other documentation tools.  
 
