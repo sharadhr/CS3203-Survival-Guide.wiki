@@ -8,7 +8,7 @@
     * 2.2. [Working with CMake in Visual Studio](#22-working-with-cmake-in-visual-studio)
     * 2.3. [Working with CMake in CLion](#23-working-with-cmake-in-clion)
     * 2.4. [Working on macOS using Terminal](#24-working-on-macos-using-terminal)
-    * 2.5. [Working on Fedora 32 (Linux) using Terminal](#25-working-on-fedora-32-linux-using-terminal)
+    * 2.5. [Working on Fedora (Linux) using Terminal](#25-working-on-fedora-linux-using-terminal)
 * [FAQ](#faq)
 
 # Introduction
@@ -147,9 +147,9 @@ If you don't use CLion and you mainly work in terminal, you can follow the instr
 * `cmake ..`
 * `make -j4`
 
-## 2.5. Working on Fedora 32 (Linux) using Terminal
+## 2.5. Working on Fedora (Linux) using Terminal
 
-If you are an open source fanatic and manage to convince your whole team to switch to Fedora, the instructions are pretty simple for Fedora 32 using GCC:
+If you are an open source fanatic and manage to convince your whole team to switch to Fedora, the instructions are pretty simple for Fedora using GCC:
 
 * Install all the dependencies: `dnf install cmake make gcc-c++`
 * Unzip the cmake project into your desired directory.
