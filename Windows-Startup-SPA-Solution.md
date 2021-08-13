@@ -51,7 +51,7 @@ Note that GUI is ***not mandatory*** for your final SPA testing. You can modify 
 
 You will need to do the following to ensure that the GUI will work:
 
-1. During installation of QT 5.14.2, ensure that MSVC 2017 32-bit is checked during installation of QT Framework. Although we are using Visual Studio 2019, binaries built for Visual Studio 2015 are compatible with it.
+1. During installation of QT 5.14.2, ensure that MSVC 2017 32-bit is checked during installation of QT Framework. Although we are using Visual Studio 2019, the binaries are compatible.
 
 2. In Visual Studio, ensure that QT Visual Studio Tools is installed via `Extensions > Manage Extensions > Online` and searching for Qt Visual Studio Tools. As of time of writing, the version used is `2.7.1.18`. You may need to restart Visual Studio.
 
