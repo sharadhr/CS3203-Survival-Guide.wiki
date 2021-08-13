@@ -8,7 +8,7 @@ The information collected is as follows:
     * For Cross-platform, please also state the target environment which we will use to test your teams' correctness.  
     We only accept the following platforms for testing:  
         * Windows Visual Studio (CMake Project)
-        * Linux, Fedora 33 - cmake, GNU Make, GCC
+        * Linux, Fedora 34 - cmake, GNU Make, GCC
         * Mac, macOS - cmake, GNU Make, AppleClang
 
 <!-- TODO: Footnote for speed rankings in a specific platform -->
