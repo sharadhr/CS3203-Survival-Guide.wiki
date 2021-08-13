@@ -389,7 +389,7 @@ You may wish (optional, not mandatory) to run a python script to check if your s
 
 **Installing and setup:**
 
-* Download the script check-submission.py from the [Downloads](Downloads)  page.
+* The script `check-submission.py` is included inside your repository.
 
 * Download the latest version of Python from https://www.python.org/downloads/. You may download any version of Python, the script is written to work with both Python 2 and 3.
 
