@@ -137,26 +137,28 @@ To open a project:
 
 ## 2.4. Working on macOS using Terminal
 
-If you don't use CLion and you mainly work in terminal, you can follow the instructions below to build the project. We assume `$ROOTPATH` refers to the rootpath of the project we have distributed which contains `CMakeLists.txt`.
+If you don't use CLion and you mainly work in terminal, you can follow the instructions below to build the project.
 
-* Install Homebrew: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
-* `brew install cmake llvm`
-* `cd $ROOTPATH`
-* `mkdir build`
-* `cd build`
-* `cmake ..`
-* `make -j4`
+* Install Homebrew: `$ /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+* Install all the dependencies: `$ brew install cmake llvm`
+* Unzip the cmake project into your desired directory and change directory into that.
+* Create a new folder called build: `$ mkdir build`
+* Navigate into build: `$ cd build`
+* Execute cmake: `$ cmake ..`
+* Run make: `$ make -j4`
+* Navigate to the tests folder: `$ cd ../tests/`
+* Run the autotester in directory `test`, to check if you have everything setup correctly: `$ ../build/src/autotester/autotester Sample_source.txt Sample_queries.txt out.xml`
 
 ## 2.5. Working on Fedora (Linux) using Terminal
 
 If you are an open source fanatic and manage to convince your whole team to switch to Fedora, the instructions are pretty simple for Fedora using GCC:
 
-* Install all the dependencies: `dnf install cmake make gcc-c++`
-* Unzip the cmake project into your desired directory.
+* Install all the dependencies: `# dnf install cmake make gcc-c++`
+* Unzip the cmake project into your desired directory and change directory into that.
 * Create a new folder called build: `$ mkdir build`
 * Navigate into build: `$ cd build`
 * Execute cmake: `$ cmake ..`
-* Run make: `$ make`
+* Run make: `$ make -j4`
 * Navigate to the tests folder: `$ cd ../tests/`
 * Run the autotester in directory `test`, to check if you have everything setup correctly: `$ ../build/src/autotester/autotester Sample_source.txt Sample_queries.txt out.xml`
 
