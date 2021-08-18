@@ -13,8 +13,12 @@ For platform-specific build-and-install instructions, please refer to [Windows V
 
 # 1. AutoTester
 
-Your SPA implementation will be tested using an automated tester called AutoTester. The AutoTester is implemented in C++11, and it is integrated in your SPA Solution Project.
+Your SPA implementation will be tested using an automated tester called AutoTester. The AutoTester is implemented in C++17, and it is integrated in your SPA Solution Project.
 The system testing during project evaluation is done using the AutoTester. Hence, integrate and use AutoTester as early as possible!
+
+> Note that there are some features from previous versions of C++ that are removed and/or deprecated.
+> Please avoid using these removed/deprecated features.
+> However, if your team wishes to use a previous version of C++, be sure to ensure that you configure the previous version explictly in the compilation.
 
 > **Q: Where is the Autotester main function?**
 >
