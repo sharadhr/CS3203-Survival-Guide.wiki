@@ -249,7 +249,7 @@ You can make use of [sample weekly sprints](../raw/main/sample-weekly-sprints/sa
 
 # 5. Testing your prototype
 
-We will test your SPA at the end of the project using **AutoTester**. Plan for testing (and other quality controls such as reviews), and let quality control be an integral part of your implementation approach. The documentation and AutoTester files that need to be integrated with your submission can be found in LumiNUS -> CS3203 -> Files -> Tools. Alternatively, you may start your implementation from the sample Visual Studio 2019 solution that can be found in LumiNUS -> CS3203 -> Files -> Tools.
+We will test your SPA at the end of the project using **AutoTester**. Plan for testing (and other quality controls such as reviews), and let quality control be an integral part of your implementation approach.
 
 * Plan to spend 1/3 of your effort on testing.
 * Store your test cases so that you can replay them as needed. Use **AutoTester** for regression testing (automatically replaying system tests).
