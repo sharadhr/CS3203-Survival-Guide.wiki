@@ -273,7 +273,7 @@ const\_value: INTEGER
 **Notes:**
 
 1. SIMPLE is case-sensitive. The grammar shows the accepted casing for the keywords of the language. Due to case-sensitivity, variables “abc” and “Abc” are two different variables. 
-2. Spaces (including multiple spaces, tabs, or no spaces) can be used freely in SIMPLE. For example, tokenizer should recognize three tokens ‘x’, ‘+’ and ‘y” in any of the following four character streams:
+2. Spaces (including multiple spaces, tabs, or no spaces) can be used freely in SIMPLE. For example, tokenizer should recognize three tokens ‘x’, ‘+’ and ‘y” in any of the following three character streams:
     * x+y,      x + y,   x +y
 3. The statements are indexed starting from 1, according to 2.2, but the statement numbers are not part of the SIMPLE syntax.
 4. Procedure names can be the same as variable names. 
