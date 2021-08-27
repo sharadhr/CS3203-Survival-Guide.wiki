@@ -1,4 +1,4 @@
-<!-- # Page is under construction. Information may not be accurate. -->
+[//]: # Page is under construction. Information may not be accurate.
 
 ![under_construction](images/under_construction.png)
 
