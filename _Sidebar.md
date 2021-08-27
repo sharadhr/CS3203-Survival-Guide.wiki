@@ -14,7 +14,7 @@
 [**SPA requirements**](SPA-Requirements)
 * [Basic SPA Requirements](Basic-SPA-Requirements)
 * [Basic SPA Requirements FAQ](Basic-SPA-Requirements-FAQ)
-<!--* [Full (Basic + Advanced) SPA requirements](Full-(Basic-and-Advanced)-SPA-requirements)-->
+* [Full (Basic + Advanced) SPA requirements](Full-(Basic-and-Advanced)-SPA-requirements)
 
 [**Project Requirements**](Project-Requirements)
 * [Project Iteration 1](Project-Iteration-1)
