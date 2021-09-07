@@ -3,9 +3,6 @@ Q: When do we need a whitespace between tokens, and when do we not need a whites
 A: Between two alphanumeric tokens, there must be at least one whitespace in between the tokens. E.g. `read x1` is valid as two tokens (perhaps part of a read statement with a keyword `read` and a variable name), while `readx1` should be treated as one token (such as a variable name).
 
 Between one alphanumeric token and one non-alphanumeric token, or between two non-alphanumeric tokens, there need not be a whitespace in between the tokens. E.g. Both `x1;` and `x1 ;` can be read as two tokens `x1` and `;`. Both `;}` and `;     }` can be read as two tokens `;` and `}`.
-
-
-
 <br><br><br>
 
 Q: Does every semicolon needs to be followed by a newline in SIMPLE? For example, is this valid?
