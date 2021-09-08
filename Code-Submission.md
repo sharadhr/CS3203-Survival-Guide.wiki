@@ -21,7 +21,7 @@ Submit the <commit hash> via the submission link provided.
 
 > **Note**
 > 
-> Use the full commit hash instead of the short-form. i.e. `b113cabb940f6ae9dd967e832e2628d353c5ddd3`, and not `b113cab`
+> Submit the full commit hash instead of the short-form. i.e. `b113cabb940f6ae9dd967e832e2628d353c5ddd3`, and not `b113cab`
 
 ## What to submit
 
