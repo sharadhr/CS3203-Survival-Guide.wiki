@@ -17,7 +17,10 @@ You are to submit the commit hash for the particular commit that you wish to sub
         3. Identify the commit with the <commit hash> that you want to use for submission, you can click on the copy icon to copy the <commit hash>
 1. Verify your source version using the browser using the link: `https://github.com/nus-cs3203/<repository name>/tree/<commit hash>` to view the repository for that particular version. 
 
-Submit the archive via the submission link provided.
+Submit the <commit hash> via the submission link provided.
+
+> *Note*
+> Use the full commit hash instead of the short-form. i.e. `b113cabb940f6ae9dd967e832e2628d353c5ddd3`, and not `b113cab`
 
 ## What to submit
 
