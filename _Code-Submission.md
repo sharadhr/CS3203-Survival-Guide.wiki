@@ -9,10 +9,12 @@ For your convenience (optional, not mandatory), we have provided a python script
 > * Iteration 1: `iter1`
 > * Iteration 2: `iter2`
 > * Iteration 3: `iter3`
+> 
+> *The commit that is tagged must be committed to the remote repository before the deadline.*
 
 In order to tag your commits, you need to identify the commit hash for the particular commit that you wish to submit. The particular version of your code will be used for grading. Firstly, your team will have to identify the commit hash to submit.
 
-1. Add, commit and push all of your changes to your team's Github repository.
+1. Add, commit and push all of your changes to your team's Github repository. Make sure the commit that you want to submit is committed to Github *before* the deadline.
 1. Select the version of code you wish to submit, using either of the following methods:
     1. Navigate using Github
         1. Go to your Github repository using your browser.
