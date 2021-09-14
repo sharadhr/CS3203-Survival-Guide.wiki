@@ -55,7 +55,7 @@ Select w such that Parent*(w, 7)  → PQL query
 ```
 
 The Query ID should be unique, although the AutoTester will run though if there are non-unique Query IDs.
-The expected result of the query in the queries file must not have duplicates, e.g. AutoTester will not run correctly if instead of `1,4`, `4,1,4`.
+The expected result of the query in the queries file must not have duplicates, e.g. AutoTester will not run correctly if in the above query, `4,1,4` is used instead of `1,4`.
 
 <!-- TODO: This seems to be specific for Advanced SPA requirements. Migrate it to another GitHub page?-->
 <!--
@@ -82,7 +82,7 @@ For tuple results, each result is stored as a string in the results list. Howeve
 The format of the results is similar to the previous two cases. For example, if the results to "Select s.stmt#..." are 1 and 6, the results list will contain 2 elements: "1" and "6".
 -->
 
-The order of the results returned by your SPA is not important. The AutoTester will do the sorting of the results for you. The AutoTester will also remove any duplicates it finds in the answers returned by your SPA. For example, if you return the answers "1", "3", "3", "2", "3", the AutoTester will consider your answers to be just "1", "2" and "3".
+The order of the results returned by your SPA is not important. The AutoTester will do the sorting of the results for you. The AutoTester will also remove any duplicates it finds in the answers returned by your SPA. For example, if you return the answers `["1", "3", "3", "2", "3"]`, the AutoTester will consider your answers to be just `["1", "2" and "3"]`.
 
 Note that the results for procedure names and variable names are case-sensitive.
 
