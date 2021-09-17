@@ -284,7 +284,7 @@ Integrate the new parts organically into the report and condense the existing pa
 
 Iteration 2 accounts for **10%** of the final grade. 
 
-The maximum mark for Iteration 2 is **50** marks: **20** from the write-up on the main system **5** from the write-up on the extensions, and **25** from oral presentation.
+The maximum mark for Iteration 2 is **50** marks: **20** from the write-up on the main system, **5** from the write-up on the extensions, and **25** from oral presentation.
 
 However, issues identified through the demo may lead to a deduction of up to **5** marks. 
 
