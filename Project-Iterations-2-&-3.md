@@ -401,7 +401,7 @@ You can only implement the extension based on [Appendix B: Extension Definition]
 
 # Appendix A: Guidelines for Code Submission and Presentation for Iteration 3
 
-For your convenience (optional, not mandatory), we have provided a python script that will perform some (not all) of the submission requirements. The python script and its accompanying instructions are as described in the [project requirements for Iteration 1](../wiki/Project-Iteration-1). Nonetheless, you are responsible for ensuring that your submission adheres to the guidelines.
+For your convenience (optional, not mandatory), we have provided a python script that will perform some (not all) of the submission requirements. The python script and its accompanying instructions are as described in the Appendix B of [the project requirements for Iteration 1](../wiki/Project-Iteration-1). Nonetheless, you are responsible for ensuring that your submission adheres to the guidelines.
 
 ## How to submit
 
