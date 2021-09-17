@@ -18,4 +18,4 @@
 
 [**Project Requirements**](Project-Requirements)
 * [Project Iteration 1](Project-Iteration-1)
-<!--* [Project Iteration 2 and 3](Project-Iterations-2-and-3)-->
+* [Project Iteration 2 and 3](Project-Iterations-2-and-3)
