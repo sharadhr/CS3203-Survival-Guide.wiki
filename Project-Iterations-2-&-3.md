@@ -284,7 +284,7 @@ Integrate the new parts organically into the report and condense the existing pa
 
 Iteration 2 accounts for **10%** of the final grade. 
 
-The maximum mark for Iteration 2 is **25** marks: **20** from the write-up on the main system and **5** from the write-up on the extensions. 
+The maximum mark for Iteration 2 is **50** marks: **20** from the write-up on the main system **5** from the write-up on the extensions, and **25** from oral presentation.
 
 However, issues identified through the demo may lead to a deduction of up to **5** marks. 
 
@@ -300,7 +300,13 @@ During the demo, your team is evaluated based on whether there is sufficient evi
 
 Teams that are not ready to do the demo may request to postpone it to the subsequent week. In this case, an additional deduction of 2 marks will be applied regardless of the outcome of the demo.
 
-## 3.3 Additional Notes
+## 3.3 Oral Presentation 
+
+During the oral presentation, the student should present design of the SPA (own) component developed, including details such as data structure and/or algorithm, testing, and component’s interactions with other SPA components. 
+
+Note: Each student is graded individually for this component.
+
+## 3.4 Additional Notes
 
 * Once again, the marking process is not mark-for-mark but ranking-based.
 * There will be no individual penalty / bonus for this Iteration. Nevertheless, please report to the teaching team as soon as possible if someone in the team is making very little contributions. Do take note it is important to work things out with these members so that they could catch up on contributions. Otherwise, the whole team might suffer (e.g., internal conflicts, lack of manpower).
