@@ -282,7 +282,7 @@ Integrate the new parts organically into the report and condense the existing pa
 
 # 3. Rough marking scheme
 
-Iteration 2 accounts for **5%** of the final grade. 
+Iteration 2 accounts for **10%** of the final grade. 
 
 The maximum mark for Iteration 2 is **25** marks: **20** from the write-up on the main system and **5** from the write-up on the extensions. 
 
