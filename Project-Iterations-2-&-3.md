@@ -480,37 +480,6 @@ Please exclude any unnecessary files such as temporary files or binaries inside 
 > * Please use the **sample SIMPLE code** from the [Downloads](Downloads) page to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
 > * If the SPA does not return an answer for a PQL query after **5,000ms**, we assume an 'infinite loop' situation and the test case is considered failed.
 
-# Appendix B: Running check-submission.py
-
-You may wish (optional, not mandatory) to run a python script to check if your submission adhered to the basic requirements of our guidelines. It will check for existence of certain required items and check of non-existence of certain excluded items according to out guidelines.  This is a tool to help you check your submission and you are still responsible for your submission.  
-
-**Installing and setup:**
-
-* The script `check-submission.py` is included inside your repository.
-
-* Download the latest version of Python from https://www.python.org/downloads/. You may download any version of Python, the script is written to work with both Python 2 and 3.
-
-* Install Python by double clicking on the executable that you have downloaded. You can install with default options, and you would not need to disable path length limits. Once complete you will reach this screen:
-
-![figure-5](images/fig5.png)
-
-* Copy **check-submission.py** to the folder containing **Team\<XX\>**.
-
-![figure-6](images/fig6.png)
-
-**How to use the tool:**
-* Right click on **check-submission.py** and select Edit with IDLE 3.7 (32-bit). Your options may defer by the python version.
-
-![figure-7](images/fig7.png)
-
-* In IDLE, select Run > Run Module. You will see a similar output to the screenshot provided below:
-
-![figure-8](images/fig8.png)
-
-* Follow the recommendations to fix your submission, and rerun again (step 2). If successful, the output of the last line will be *Project conforms to basic submission requirements*.
-
-![figure-9](images/fig9.png)
-
 ## Presentation
 
 Each team will be allocated to a 45-minute time slot. All team members must be present for the presentation at the allocated time slot. All presentations are private (i.e., you are not allowed to attend the presentation of another team).
