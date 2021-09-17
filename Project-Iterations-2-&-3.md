@@ -302,7 +302,9 @@ Teams that are not ready to do the demo may request to postpone it to the subseq
 
 ## 3.3 Oral Presentation 
 
-During the oral presentation, the student should present design of the SPA (own) component developed, including details such as data structure and/or algorithm, testing, and component’s interactions with other SPA components. 
+During the oral presentation, the student should present design of the SPA (own) component developed, including details such as data structure and/or algorithm, testing, and component’s interactions with other SPA components.
+
+If the main contribution of the student is on system testing and / or report writing, the student can present details on those tasks instead.
 
 Note: Each student is graded **individually** for this component.
 
