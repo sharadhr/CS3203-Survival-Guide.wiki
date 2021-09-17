@@ -82,7 +82,7 @@ _Deadline_: **Mon, 18 Oct, 2 pm.**
 4. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
 5. Demonstrate your solution during the next consultation (e.g. on **Tue, 24 Mar**). You should use your own test cases during the demonstration. The test cases should illustrate the features you have added to the prototype, such as the ones related to procedures and with clauses.
 6. Your code found in the repository for Iteration 2 will be reviewed and the comments will be sent to you.
-7. This iteration accounts for **5%** of the final grade. See [Section 3](#3-rough-marking-scheme) for the rough marking scheme.
+7. This iteration accounts for **10%** of the final grade. See [Section 3](#3-rough-marking-scheme) for the rough marking scheme.
 
 **Late Submission Policy:**
 
