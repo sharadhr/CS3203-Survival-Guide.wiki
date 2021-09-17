@@ -15,9 +15,9 @@
   * 4.2 [Extensions](#42-extensions)
 * 5\. [Report](#5-report)
 * 6\. [Rough marking scheme](#6-rough-marking-scheme)
-* [Appendix A: Guidelines for Code Submission and Presentation for Iteration 3](#appendix-a-guidelines-for-code-submission-and-presentation-for-iteration-3)
+* [Appendix A: Guidelines for Code Submission and Presentation for Iteration 3](#appendix-a-guidelines-for-code-submission-and-final-presentation)
   * [Code Submission](#code-submission)
-  * [Presentation](#presentation)
+  * [Final Presentation](#final-presentation)
 * [Appendix B: Extension Definition](#appendix-b-extension-definition)
 
 # Introduction
@@ -320,7 +320,7 @@ _Report Submission Deadline_: **Mon, 8 Nov, 9am.**
 5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Report)**.
 6. Each team should submit only one copy of the report and code. For multiple submissions received from the same team, we will mark the most recent one.
 7. Your code submitted on LumiNUS will be reviewed and graded. The grade for this code review counts towards the final grade.
-8. You are required to give a project presentation after the Iteration-3 submission. See [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-presentation-for-iteration-3) for guidelines. A schedule will be posted in LumiNUS one week before.
+8. You are required to give a final presentation after the Iteration-3 submission. See [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-final-presentation) for guidelines. A schedule will be posted in LumiNUS one week before.
 9. This iteration accounts for 45% of the final grade. See [**Section 6**](#6-rough-marking-scheme) below for details.
 
 **Late Submission Policy:**
@@ -399,7 +399,7 @@ You can only implement the extension based on [Appendix B: Extension Definition]
 * The marking process is not mark-for-mark but ranking-based.
 * Individual penalty/bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss such matters.
 
-# Appendix A: Guidelines for Code Submission and Presentation for Iteration 3
+# Appendix A: Guidelines for Code Submission and Final Presentation
 
 ## Code Submission
 For your convenience (optional, not mandatory), we have provided a python script that will perform some (not all) of the submission requirements. The python script and its accompanying instructions are as described in the Appendix B of [the project requirements for Iteration 1](../wiki/Project-Iteration-1). Nonetheless, you are responsible for ensuring that your submission adheres to the guidelines.
@@ -481,7 +481,7 @@ Please exclude any unnecessary files such as temporary files or binaries inside 
 > * Please use the **sample SIMPLE code** from the [Downloads](Downloads) page to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
 > * If the SPA does not return an answer for a PQL query after **5,000ms**, we assume an 'infinite loop' situation and the test case is considered failed.
 
-## Presentation
+## Final Presentation
 
 Each team will be allocated to a 45-minute time slot. All team members must be present for the presentation at the allocated time slot. All presentations are private (i.e., you are not allowed to attend the presentation of another team).
 
