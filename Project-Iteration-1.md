@@ -356,7 +356,9 @@ Please include the following inside the folder **Team\<XX\>**:
 
     1. **source**: Folder containing the source code of SPA.
 
-    2. **sln**: Visual Studio 2019 Solution file (and its additional project files and directories). The solution (and all project included) should build without errors in "Release" configuration.
+    2a. (For Windows Startup SPA Solution) **StartupSPASolution.sln**: Visual Studio 2019 Solution file (and its additional project files and directories). The solution (and all project included) should build without errors in "Release" configuration on Windows.
+
+    2b. (For Cross-platform Startup SPA Solution) **CMakeLists.tx**: CMake Script file (and its additional project files and directories). The solution (and all project included) should build without errors in "Release" configuration in the chosen target environment for test.
 
     3. **txt**: Readme with basic instructions on how to compile and run the AutoTester on your SPA, the name of your solution that has to be built, the path to the executable produced. Mention also which Visual Studio version to use and which configuration to use (Release/Debug). In case no VS version and configuration are mentioned, we will build and run using VS2019 in Release configuration. Do ensure that the solution files from your submission build and produce the correct executable.
 
