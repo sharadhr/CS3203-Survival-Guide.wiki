@@ -454,22 +454,22 @@ You *must* minimally include the following inside your repository:
 
 1. **Team\<XX\>**:
 
-    1. **Tests\<XX\>**: Folder containing at least THREE test cases (please put the test cases directly inside this folder, ie. flat folder structure only), written in AutoTester format. Each test case should be a pair of files: SIMPLE program and its corresponding query file, as described below. You should be able to run Autotester using these files as argument, ie: exe Sample\_source.txt Sample\_queries.txt out.xml
+    1. **Tests\<XX\>**: Folder containing at least THREE test cases (please put the test cases directly inside this folder, ie. flat folder structure only), written in AutoTester format. Each test case should be a pair of files: SIMPLE program and its corresponding query file, as described below. You should be able to run Autotester using these files as arguments, ie: Executing with the following parameters `<TEST-DESCRIPTION>_source.txt <TEST-DESCRIPTION>_queries.txt out.xml` for all `<TEST-DESCRIPTION>`.
 
         1. **\<TEST-DESCRIPTION\>\_queries.txt**: Queries file that is written in the AutoTester format, each queries.txt includes comprehensive testing for each type of query condition (at least 3 for Follows, at least 3 for Modifies, etc…) and 10 queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
 
         2. **\<TEST-DESCRIPTION\>\_source.txt**: Source file for SIMPLE program, corresponding to the queries file.
     
-    2. **Code\<XX\>: solution folder** containing (at least):
+    2. **Code\<XX\>**: solution folder containing (at least), please note structure will vary depending on the solution (spa-win or spa-cp) chosen:
 
         1. Source code of SPA.
 
-        2. Required configuration files (and its additional project files and directories). The solution (and all project included) should build without errors in "Release" configuration.
+        2. Required configuration files (and its additional project files and directories). The solution (and all projects included) should build without errors in the "Release" configuration.
 
     3. **bonus**: Folder to contain the code and tests for extra features implemented:
-        * **source**: Folder to contain the source code for the SPA with bonus features, if it is different from the basic SPA.
-        * **txt**: Readme with instructions on how to compile and run your SPA, and any other information we may need in order to test your SPA, with test cases provided by you and our own test cases.
-        * **Tests**: Folder to contain test cases in Autotester format (See point B).
+        1. **source**: Folder to contain the source code for the SPA with bonus features if it is different from the basic SPA.
+        2. **README.md**: Readme with instructions on how to patch, compile and run your bonus SPA, and any other information we may need in order to test your bonus SPA, with test cases provided by you and our own test cases.
+        3. **Tests**: Folder to contain test cases in Autotester format (See point B).
 
 ## What not to submit
 
