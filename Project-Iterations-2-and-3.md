@@ -7,6 +7,7 @@
   * 1.3 [Query Processor](#13-query-processor)
   * 1.4 [Query Evaluator](#14-query-evaluator)
   * 1.5 [Extensions](#15-extensions)
+  * 1.6 [Constraints](#16-constraints)
 * 2\. [Report](#2-report)
 * 3\. [Rough marking scheme](#3-rough-marking-scheme)
 * [Iteration 3 Submission Instructions](#iteration-3-submission-instructions)
@@ -269,6 +270,9 @@ Students have to propose and formally define extensions of SPA. You are free to 
 The proposal for such an extension should be discussed with the consultation tutor before the submission. The proposed extension should be defined and explained in **Iteration 2**. It does not require implementation by the team.
 
 Note that the complexity of the proposed extension might vary from team to team. Your consultation tutor will advise you regarding the complexity of your extension. Different complexities will translate into a different number of marks awarded to the team (in Iteration 2).
+
+## 1.6 Constraints
+Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation.
 
 # 2. Report
 
