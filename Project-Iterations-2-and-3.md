@@ -14,7 +14,7 @@
 * 4\. [Scope of implementation in Iteration 3](#4-scope-of-implementation-in-iteration-3)
   * 4.1 [Challenges in Iteration 3](#41-challenges-in-iteration-3)
   * 4.2 [Extensions](#42-extensions)
-  * 4.3 [Constraints] (#43-constraints)
+  * 4.3 [Constraints](#43-constraints)
 * 5\. [Report](#5-report)
 * 6\. [Rough marking scheme](#6-rough-marking-scheme)
 * [Appendix A: Guidelines for Code Submission and Presentation for Iteration 3](#appendix-a-guidelines-for-code-submission-and-final-presentation)
