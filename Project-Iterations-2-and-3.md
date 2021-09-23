@@ -14,6 +14,7 @@
 * 4\. [Scope of implementation in Iteration 3](#4-scope-of-implementation-in-iteration-3)
   * 4.1 [Challenges in Iteration 3](#41-challenges-in-iteration-3)
   * 4.2 [Extensions](#42-extensions)
+  * 4.3 [Constraints] (#43-constraints)
 * 5\. [Report](#5-report)
 * 6\. [Rough marking scheme](#6-rough-marking-scheme)
 * [Appendix A: Guidelines for Code Submission and Presentation for Iteration 3](#appendix-a-guidelines-for-code-submission-and-final-presentation)
@@ -274,6 +275,8 @@ Note that the complexity of the proposed extension might vary from team to team.
 ## 1.6 Constraints
 Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation.
 
+The on-demand computation can be cached within the evaluation of a single query. Caching across queries is NOT allowed.
+
 # 2. Report
 
 Structure your report as described in [Project Report Template](../raw/main/report-template/report-template.docx).
@@ -358,6 +361,11 @@ Full SPA requirements as described in the [Full SPA requirement](../wiki/Full-(B
 Students should implement and test in Iteration 3 the extensions of the SPA proposed in [Appendix B](#appendix-b-extension-definition), and **not the extension that the team proposed** in Iteration 2 report. Present the details in the report, and submit your code and test cases together with Iteration 3 of the SPA.
 
 Once the extension is implemented, your system should still follow (and work accordingly) to the main specification of the SPA. **Extensions should only add functionalities, not change functionalities.**
+
+## 4.3 Constraints
+Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation. 
+
+The on-demand computation can be cached within the evaluation of a single query. Caching across queries is NOT allowed.
 
 # 5. Report
 
