@@ -275,7 +275,7 @@ Note that the complexity of the proposed extension might vary from team to team.
 ## 1.6 Constraints
 Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation.
 
-The on-demand computation can be cached within the evaluation of a single query. Caching across queries is NOT allowed.
+The on-demand computation can be cached during the evaluation of a single query. However, caching across queries is NOT allowed.
 
 # 2. Report
 
@@ -365,7 +365,7 @@ Once the extension is implemented, your system should still follow (and work acc
 ## 4.3 Constraints
 Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation. 
 
-The on-demand computation can be cached within the evaluation of a single query. Caching across queries is NOT allowed.
+The on-demand computation can be cached during the evaluation of a single query. However, caching across queries is NOT allowed.
 
 # 5. Report
 
