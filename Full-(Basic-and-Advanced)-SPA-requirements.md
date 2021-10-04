@@ -1479,7 +1479,7 @@ Select s with s.stmt# = c.value
 
 **Q28. Find procedures whose name is the same as the name of some variable.**
 
-stmt s; procedure p; var v;
+stmt s; procedure p; variable v;
 
 Select p with p.procName = v.varName
 
