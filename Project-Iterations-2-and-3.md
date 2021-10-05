@@ -439,7 +439,7 @@ In order to tag your commits, you need to identify the commit hash for the parti
     1. Navigate using Github
         1. Go to your Github repository using your browser.
         2. Click on the `commits` on the bottom of the green `Code` button.
-        3. Identify the commit with the <commit hash> that you want to use for submission, you can click on the copy icon to copy the <commit hash>
+        3. Identify the commit with the <commit hash> that you want to use for submission, you can click on the copy icon to copy the `<commit hash>`
     1. Navigate using command line
         1. Navigate your git history using `git log` and identify the commit with the <commit hash> that you want to use for submission. 
         2. Change to the commit using `git checkout <commit hash>`
