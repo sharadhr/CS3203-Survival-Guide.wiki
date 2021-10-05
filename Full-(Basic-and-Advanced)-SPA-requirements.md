@@ -1225,9 +1225,7 @@ elem : synonym | attrRef
 
 attrName : ‘procName’| ‘varName’ | ‘value’ | ‘stmt#’
 
-design-entity : ‘stmt’ | ‘read’ | ‘print’ | ‘call’ | ‘while’ | ‘if’ | ‘assign’ | ‘variable’ | ‘constant’ |     
-
-‘prog\_line’ | ‘procedure’ 
+design-entity : ‘stmt’ | ‘read’ | ‘print’ | ‘call’ | ‘while’ | ‘if’ | ‘assign’ | ‘variable’ | ‘constant’ | ‘prog\_line’ | ‘procedure’ 
 
 <br></br>
 
