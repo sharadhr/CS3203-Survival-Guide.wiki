@@ -387,6 +387,13 @@ Iteration 3 accounts for **45%** of the final grade.
 
 The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation (correctness & performance), **5** from Report, **2** from Code Review, **5** from Presentation and **5** from Extensions. 
 
+**(Updated on 22 Oct 2021)**
+Through the evaluation process for Iteration 2, we noticed that certain teams have blatant violations of SE principles in their code.
+
+One example of such is that some teams have written their PKB tables by duplicating the same code many times instead of using inheritance properly.
+
+Given the fact that CS3203 is an SE module, any teams found to have such violations in the code will be subjected to a penalty of up to 15 marks out (of 45 marks) in Iteration 3.
+
 (Weightage is subject to change without prior notice.)
 
 ## 6.1 AutoTester Evaluation
