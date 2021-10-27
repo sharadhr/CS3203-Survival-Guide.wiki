@@ -321,7 +321,7 @@ Note: Each student is graded **individually** for this component.
 
 # Iteration 3 Submission Instructions
 
-_Code Submission Deadline_: **Fri, 5 Nov, 11:59pm.**  <br/>
+_Code Submission Deadline_: ~~Fri, 5 Nov, 11:59pm.~~ **Mon, 8 Nov, 9am.** <br/>
 _Report Submission Deadline_: **Mon, 8 Nov, 9am.**
 
 **Submission**:
@@ -331,7 +331,7 @@ _Report Submission Deadline_: **Mon, 8 Nov, 9am.**
 3. Both the Code and Test Cases folders should be in another folder named **Team\<XX\>**. 
 4. Tag the commit with the folder mentioned above in your repo as `iter3` before the deadline. Detailed guidelines for Code Submission to LumiNUS are given in [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-final-presentation).
 5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Report)**.
-6. Each team should make only one code submission and one report submisson. For multiple submissions received from the same team, we will mark the most recent one.
+6. Each team should make only one code submission and one report submission. For multiple submissions received from the same team, we will mark the most recent one.
 7. Your code submission will be reviewed and graded. The grade for this code review counts towards the final grade.
 8. You are required to give a final presentation after the Iteration 3 submission. See [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-final-presentation) for guidelines. A schedule will be posted in LumiNUS one week before.
 9. This iteration accounts for 45% of the final grade. See [**Section 6**](#6-rough-marking-scheme) below for details.
@@ -339,7 +339,7 @@ _Report Submission Deadline_: **Mon, 8 Nov, 9am.**
 **Late Submission Policy:**
 
 * Penalty for **code** submission within 24 hours after the deadline: up to 6 points (~13% out of 45 points)
-* We will **not** accept your code after **Sat, 6 Nov, 11:59pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
+* We will **not** accept your code after **Tue, 9 Nov, 9pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
 * Penalty for **report** submission within 24 hours after the deadline: up to 3 points (~7% out of 45 points)
 * We will **not** accept your report after **Tue, 9 Nov, 9am**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
 
