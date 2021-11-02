@@ -17,7 +17,7 @@ You can use the zip files here to check that your local enviroment is setup corr
 
 Related GitHub Wiki page: [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
 
-# Cross-platform
+## Cross-platform
 
 [spa-cp-2021-Aug-13.zip](../raw/main/archive/spa-cp-2021-Aug-13.zip)
 
