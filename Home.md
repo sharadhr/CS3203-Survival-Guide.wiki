@@ -1,4 +1,4 @@
-Welcome to the Wiki for CS3203 (AY21/22 Semester 1).
+Welcome to the Wiki for CS3203 (AY21/22 Semester 2).
 
 In this Wiki, you will be able to find all the information / resources related to the CS3203 project. 
 
