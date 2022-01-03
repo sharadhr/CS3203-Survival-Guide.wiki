@@ -1,4 +1,4 @@
-For Iteration 1, the teams are to implement a system based on the **Iteration 1 Requirements**, which include almost everything from the **Basic SPA requirements**.
+For Iteration 1, the teams are to implement a system based on the **Iteration 1 Requirements**, which is a subset of **Basic SPA requirements**.
 
 Subsequently, the teams are to follow the **Iterations 2-3 Requirements**, which include everything from the **Full SPA Requirements** and the **Extensions**.
 

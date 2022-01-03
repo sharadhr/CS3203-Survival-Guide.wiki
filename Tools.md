@@ -5,13 +5,13 @@ For CS3203, we recommend the following tools:
 
 * **Version Control System (VCS)**: You are required to use Git with the GitHub repository provided.  
 
-* **Unit Testing Framework**: You can use VS Unit Testing, cppUnit, or any other frameworks. You may even write your own framework.  
+* **Unit Testing Framework**: You can use VS Unit Testing, cppUnit, or any other frameworks.
 
-* **Project Management Tools**: You are encouraged to use features in GitHub to do project management.
+* **Project Management Tools**: You are required to use features in GitHub to do project management.
 
-* **Documentation**: You can use Doxygen or other documentation tools.  
+* **Documentation**: You can use Doxygen or other documentation tools.
 
-* **Design Tools**: You can use AgroUML, Visio and other tools for creating and maintaining the UML models of your project.  
+* **Design Tools**: You can use AgroUML, Visio and other tools for creating and maintaining the UML models of your project.
 
 <!-- TODO: Confusing. Need to revamp.
 
@@ -34,18 +34,16 @@ Sign up and attend only if you require assistance ***after*** trying to install 
 You can choose to join via Zoom meetings, or physical labs.
 
 **Tuesday slots:**
-* [Zoom] Tuesday 17 Aug, 11am-12pm
-* [F2F @ COM1-02-06] Tuesday 17 Aug, 2-3pm
-* [Zoom] Tuesday 17 Aug, 3-4pm
+* [Zoom] 18 Jan (Week 2 Tue), 11am-12nn
+* [Zoom] 18 Jan (Week 2 Tue), 3pm-4pm
 
 **Friday slots:**
-* [Zoom] Friday 20 Aug, 11am-12pm
-* [F2F @ COM1-02-06] Fri 20 Aug, 12-1pm
+* [F2F @ COM1-02-06] 21 Jan (Week 2 Fri), 12-2pm
 
 
 Register your intention on LumiNUS under Class & Groups -> Class Group -> Tools Lab Signup by ***2pm on Mon, 16 Aug in Week 2***.
 
-If you are unable to access the Class Group, please contact Tzer Bin (dcsnt@nus.edu.sg) as soon as possible.
+If you are unable to access the Class Group, please contact Tzer Bin (dcsnt@nus.edu.sg) via MSTeams as soon as possible.
 
 For Zoom meetings, access the Zoom session on LumiNUS under Conferencing after signing up.
 
