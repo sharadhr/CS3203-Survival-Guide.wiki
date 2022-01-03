@@ -36,9 +36,9 @@ The scope provided in this document for each iteration can be adjusted. Please u
 
 **Teamwork**
 
-CS3203 is a team project and is evaluated as such. Different students may contribute in different ways, according to their skills, abilities, and project plans set by the whole team.  But all the students are expected to put similar effort into the project. 
+CS3203 is a team project and is evaluated as such. Different students may contribute in different ways, according to their skills, abilities, and project plans set by the whole team.  But all the students are expected to put similar effort into the project.
 
-All the students in the team share equal responsibility for creating team spirit and making the teamwork as a whole. Should a problem arise, each student must be willing to work towards resolving the problem. Do not hesitate to ask your consultation tutor for mediation - in the past, almost all problems could be helped if addressed early. Each student should deliver work products according to the project plans set by the whole team. 
+All the students in the team share equal responsibility for creating team spirit and making the teamwork as a whole. Should a problem arise, each student must be willing to work towards resolving the problem. Do not hesitate to ask your consultation tutor for mediation - in the past, almost all problems could be helped if addressed early. Each student should deliver work products according to the project plans set by the whole team.
 
 _Reminder: Read this document ahead of approaching deadlines. Ask your lecturer or consultation tutor, should you have any queries._
 
@@ -289,11 +289,11 @@ Integrate the new parts organically into the report and condense the existing pa
 
 # 3. Rough marking scheme
 
-Iteration 2 accounts for **10%** of the final grade. 
+Iteration 2 accounts for **10%** of the final grade.
 
 The maximum mark for Iteration 2 is **50** marks: **20** from the write-up on the main system, **5** from the write-up on the extensions, and **25** from oral presentation.
 
-However, issues identified through the demo may lead to a deduction of up to **5** marks. 
+However, issues identified through the demo may lead to a deduction of up to **5** marks.
 
 (Weightage is subject to change without prior notice.)
 
@@ -307,7 +307,7 @@ During the demo, your team is evaluated based on whether there is sufficient evi
 
 Teams that are not ready to do the demo may request to postpone it to the subsequent week. In this case, an additional deduction of 2 marks will be applied regardless of the outcome of the demo.
 
-## 3.3 Oral Presentation 
+## 3.3 Oral Presentation
 
 During the oral presentation, the student should present design of the SPA (own) component developed, including details such as data structure and/or algorithm, testing, and component’s interactions with other SPA components. (If the main contribution of the student is on system testing and / or report writing, the student can present details on those tasks instead.)
 
@@ -326,10 +326,10 @@ _Report Submission Deadline_: **Mon, 8 Nov, 9am.**
 
 **Submission**:
 
-1. **Code**: There should be a folder named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file which should include **the team number**, as well as **the full names, email addresses of the team members.** (We may need to contact you during testing.) It should also contain a Visual Studio 2019 Solution with all your code (integrated with AutoTester) that we will build, run and test. Include here the code for the extensions. 
+1. **Code**: There should be a folder named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file which should include **the team number**, as well as **the full names, email addresses of the team members.** (We may need to contact you during testing.) It should also contain a Visual Studio 2019 Solution with all your code (integrated with AutoTester) that we will build, run and test. Include here the code for the extensions.
 2. **Test Cases**: There should be a folder named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should cover full (basic + advanced) SPA requirements.
-3. Both the Code and Test Cases folders should be in another folder named **Team\<XX\>**. 
-4. Tag the commit with the folder mentioned above in your repo as `iter3` before the deadline. Detailed guidelines for Code Submission to LumiNUS are given in [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-final-presentation).
+3. Both the Code and Test Cases folders should be in another folder named **Team\<XX\>**.
+4. Tag the commit with the folder mentioned above in your repo as `iter3` before the deadline. Detailed guidelines for Code Submission are given in [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-final-presentation).
 5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Report)**.
 6. Each team should make only one code submission and one report submission. For multiple submissions received from the same team, we will mark the most recent one.
 7. Your code submission will be reviewed and graded. The grade for this code review counts towards the final grade.
@@ -339,9 +339,9 @@ _Report Submission Deadline_: **Mon, 8 Nov, 9am.**
 **Late Submission Policy:**
 
 * Penalty for **code** submission within 24 hours after the deadline: up to 6 points (~13% out of 45 points)
-* We will **not** accept your code after **Tue, 9 Nov, 9pm**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
+* We will **not** accept your code after **Tue, 9 Nov, 9pm**. If you do not submit by then, **your score for Iteration 3 will be 0**.
 * Penalty for **report** submission within 24 hours after the deadline: up to 3 points (~7% out of 45 points)
-* We will **not** accept your report after **Tue, 9 Nov, 9am**. If you do not submit by then, **your score for Iteration 3 will be 0**. 
+* We will **not** accept your report after **Tue, 9 Nov, 9am**. If you do not submit by then, **your score for Iteration 3 will be 0**.
 
 # 4. Scope of implementation in Iteration 3
 
@@ -363,7 +363,7 @@ Students should implement and test in Iteration 3 the extensions of the SPA prop
 Once the extension is implemented, your system should still follow (and work accordingly) to the main specification of the SPA. **Extensions should only add functionalities, not change functionalities.**
 
 ## 4.3 Constraints
-Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation. 
+Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation.
 
 The on-demand computation can be cached during the evaluation of a single query. However, caching across queries is NOT allowed.
 
@@ -383,9 +383,9 @@ Do not forget to update the write-up on the extensions and the documentation for
 
 # 6. Rough marking scheme
 
-Iteration 3 accounts for **45%** of the final grade. 
+Iteration 3 accounts for **45%** of the final grade.
 
-The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation (correctness & performance), **5** from Report, **2** from Code Review, **5** from Presentation and **5** from Extensions. 
+The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation (correctness & performance), **5** from Report, **2** from Code Review, **5** from Presentation and **5** from Extensions.
 
 **(Updated on 22 Oct 2021)**
 Through the evaluation process for Iteration 2, we noticed that certain teams have blatant violations of SE principles in their code.
@@ -400,7 +400,7 @@ Given the fact that CS3203 is an SE module, any teams found to have such violati
 
 All submissions are evaluated by AutoTester with a long (~500 lines) and complicated source program with ~500 (mostly valid) queries.
 
-The failed test cases are analyzed in the same way as Iteration 1. 
+The failed test cases are analyzed in the same way as Iteration 1.
 
 ## 6.2 Report
 
@@ -432,11 +432,11 @@ For your convenience (optional, not mandatory), we have provided a python script
 ## How to submit
 
 > TLDR; You are to tag the commits that you wish to submit with the following (case sensitive tags):
-> 
+>
 > * Iteration 1: `iter1`
 > * Iteration 2: `iter2`
 > * Iteration 3: `iter3`
-> 
+>
 > *The commit that is tagged must be committed to the remote repository before the deadline.*
 
 In order to tag your commits, you need to identify the commit hash for the particular commit that you wish to submit. The particular version of your code will be used for grading. Firstly, your team will have to identify the commit hash to submit.
@@ -448,11 +448,11 @@ In order to tag your commits, you need to identify the commit hash for the parti
         2. Click on the `commits` on the bottom of the green `Code` button.
         3. Identify the commit with the <commit hash> that you want to use for submission, you can click on the copy icon to copy the `<commit hash>`
     1. Navigate using command line
-        1. Navigate your git history using `git log` and identify the commit with the <commit hash> that you want to use for submission. 
+        1. Navigate your git history using `git log` and identify the commit with the <commit hash> that you want to use for submission.
         2. Change to the commit using `git checkout <commit hash>`
-1. Verify your source version using the browser using the link: `https://github.com/nus-cs3203/<repository name>/tree/<commit hash>` to view the repository for that particular version. 
+1. Verify your source version using the browser using the link: `https://github.com/nus-cs3203/<repository name>/tree/<commit hash>` to view the repository for that particular version.
 1. Tag your commit `iter1` for Iteration 1, `iter2` for Iteration 2 and so on, by using either of the approaches:
-    1. Github, Right navigation bar, Create a new release and use the <commit hash> instead of a branch to select the particular commit, and fill in all of the required information. You are not required to include your binary. You may go to `https://github.com/nus-cs3203/<repository name>/releases/new` directly. 
+    1. Github, Right navigation bar, Create a new release and use the <commit hash> instead of a branch to select the particular commit, and fill in all of the required information. You are not required to include your binary. You may go to `https://github.com/nus-cs3203/<repository name>/releases/new` directly.
     2. Tag using command line, see [https://git-scm.com/book/en/v2/Git-Basics-Tagging](https://git-scm.com/book/en/v2/Git-Basics-Tagging).
         1. Make sure you are on the correct version using `git checkout <commit hash>`
         1. Tag the commit `git tag <iter tag>`, e.g. for iteration 2, `git tag iter2`
@@ -467,7 +467,7 @@ git clone --depth 1 --branch <iter tag> git@github.com:nus-cs3203/<repository na
 
 ## What to submit
 
-You *must* minimally include the following inside your repository: 
+You *must* minimally include the following inside your repository:
 
 1. **README.md**: Please include all of the necessary information: target environment, team members contact details and additional build instructions.
 
@@ -478,7 +478,7 @@ You *must* minimally include the following inside your repository:
         1. **\<TEST-DESCRIPTION\>\_queries.txt**: Queries file that is written in the AutoTester format, each queries.txt includes comprehensive testing for each type of query condition (at least 3 for Follows, at least 3 for Modifies, etc…) and 10 queries for various combinations of query conditions (e.g., two for Follows + pattern, three for Modifies + pattern, etc.).
 
         2. **\<TEST-DESCRIPTION\>\_source.txt**: Source file for SIMPLE program, corresponding to the queries file.
-    
+
     2. **Code\<XX\>**: solution folder containing (at least), please note structure will vary depending on the solution (spa-win or spa-cp) chosen:
 
         1. Source code of SPA.
@@ -500,7 +500,7 @@ Please exclude any unnecessary files such as temporary files or binaries inside 
 4. **Release**: Release binaries generated by building and linking the project.
 
 > **Important notes:**
-> 
+>
 > * We use **AutoTester** to test your submission. Ensure that your code is integrated and works correctly with AutoTester.
 > * We will test your implementation with a set of SIMPLE source codes and PQL queries. Failed test cases will be discussed at your first consultation after the submission.
 > * Please use the **sample SIMPLE code** from the [Downloads](Downloads) page to verify that your parser will be able to parse our test cases. Also, note that the source code and queries are **case-sensitive**, so check that your SPA accepts and computes results according to correct casing (see AutoTester examples). In case we cannot compile your code or run SPA at all, we will contact you so that you can fix the problem. For that, please do not forget to include your contact information (see above) and be available after submission.
@@ -531,7 +531,7 @@ What to cover during the presentation:
 
 **Inter-procedural Affects and Affects\***
 
-Inter-procedural AffectsBip (a1, a2) is defined between assignments in the same or in different procedures (Bip stands for branch into procedures). 
+Inter-procedural AffectsBip (a1, a2) is defined between assignments in the same or in different procedures (Bip stands for branch into procedures).
 
 For two assignment statements a1 and a2 in the same procedure, if there are no procedure calls on any control path between a1 and a2, AffectsBip (a1, a2) = Affects (a1, a2)
 
