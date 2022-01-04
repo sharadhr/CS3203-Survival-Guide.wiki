@@ -11,15 +11,17 @@ You can use the zip files here to check that your local enviroment is setup corr
 
 > Last updated on `2021-Aug-13`.
 
-## Windows 
+## Windows
 
-[spa-win-2021-Aug-13.zip](../raw/main/archive/spa-win-2021-Aug-13.zip)
+To be updated by 7 Jan (Week 0 Fri).
+<!--[spa-win-2021-Aug-13.zip](../raw/main/archive/spa-win-2021-Aug-13.zip)-->
 
 Related GitHub Wiki page: [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
 
 ## Cross-platform
 
-[spa-cp-2021-Aug-13.zip](../raw/main/archive/spa-cp-2021-Aug-13.zip)
+To be updated by 7 Jan (Week 0 Fri).
+<!--[spa-cp-2021-Aug-13.zip](../raw/main/archive/spa-cp-2021-Aug-13.zip)-->
 
 Related GitHub Wiki page: [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-Solution)
 

@@ -1,5 +1,5 @@
 All teams are required to use Git with the GitHub repository provided.
-The team leader of each team should fill up the [Google Forms](https://forms.gle/hTzX3jVNTaFUvoDx9) by **Mon, 23 Aug**.
+The team leader of each team should fill up the [Google Forms](https://forms.gle/hTzX3jVNTaFUvoDx9) by **21 Jan (Week 2 Fri) 2pm**.
 <!-- Note: This links to a Google Forms that is managed by Tzerbin (dcsnt@nus.edu.sg). Please contact him if you require the raw Forms for setting up in the future. -->
 
 The information collected is as follows:
