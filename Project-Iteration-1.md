@@ -26,7 +26,7 @@
 
 **Submission**:
 
-1. **Code**: There should be a folder named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file which should include **the team number**, as well as **the full names, email addresses of the team members.** (We may need to contact you during testing.) It should also contain a Visual Studio 2019 Solution with all your code (integrated with AutoTester) that we will build, run and test. Include here the code for the extensions.
+1. **Code**: There should be a folder named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file which should include **the team number**, as well as **the full names, email addresses of the team members.** (We may need to contact you during testing.) It should also contain a Visual Studio 2019 Solution / Cross-platform solution with all your code (integrated with AutoTester) that we will build, run and test. Include here the code for the extensions.
 
 2. **Test Cases**: There should be a folder named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should cover features implemented in Iteration 1.
 
@@ -36,7 +36,7 @@
 
 5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 1 (Report)**.
 
-6. Each team should submit only **one** copy of the code and the report. For multiple submissions received from the same team, we will mark the most recent one.
+6. Each team should submit only **one** copy of the report. For multiple submissions received from the same team, we will mark the most recent one.
 
 7. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
 
@@ -318,10 +318,10 @@ The report will be reviewed by your tutor so you can perfect your report in subs
 # 9. Rough marking scheme
 
 Iteration 1 accounts for **15%** of the final grade.
+* **10%**: Correctness based on AutoTester evaluation
+* **5%**: SWE practices used by team
 
-<!--The maximum mark for Iteration 1 is **100** marks from AutoTester Evaluation.-->
-
-However, submitting a report with insufficient quality will result in a deduction in Iteration 1 (on top of the late submission penalty if any). A quality report should have all the report sections being filled up as required with a decent amount of effort.
+Submitting a report with insufficient quality will result in a penalty in Iteration 1. A quality report should have all the report sections being filled up as required with a decent amount of effort.
 
 (Weightage is subjected to change without prior notice.)
 
