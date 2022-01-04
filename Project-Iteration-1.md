@@ -335,7 +335,6 @@ The failed test cases will be analyzed to identify the number of unique errors a
 
 * The marking process is not mark-for-mark but ranking-based. In other words, having 1 unique minor error from AutoTester Evaluation or 1 piece of information missing from the report does not directly cause a certain number of marks to be deducted. Instead, the issues identified will be used to rank the submissions and the marks will be derived from the ranking. The teaching team will make sure that all submissions are evaluated in a consistent and fair manner.
 * Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss about such matters.
-* Code Review will be conducted on your system and the comments will be sent to you. It will be counted towards your marks for Iteration 3 so please remember to address the comments by then.
 
 # Appendix A: Guidelines for Code Submission
 
