@@ -41,7 +41,7 @@ You can choose to join via Zoom meetings, or physical labs.
 * [F2F @ COM1-02-06] 21 Jan (Week 2 Fri), 12-2pm
 
 
-Register your intention on LumiNUS under Class & Groups -> Class Group -> Tools Lab Signup by ***2pm on Mon, 16 Aug in Week 2***.
+Register your intention on LumiNUS under Class & Groups -> Class Group -> Tools Lab Signup from ***13 Jan (Week 1 Thu)***.
 
 If you are unable to access the Class Group, please contact Tzer Bin (dcsnt@nus.edu.sg) via MSTeams as soon as possible.
 
