@@ -270,10 +270,7 @@ We will test your SPA at the end of the project using **AutoTester**. Plan for t
 
 # 6. Bonus points
 
-Be sure that you implement well-tested basic functionality of the prototype before you attempt any extension for bonus points.
-If you wish to earn bonus points, you are encouraged to implement the [full BasicSPA requirements](Basic-SPA-Requirements).
-
-Discuss your ideas for bonus points with your consultation tutor before starting to work on them.
+For this semester (AY21/22 Semester 2), there is no bonus requirement for the project. We have re-balance the criteria to reward your effort in applying good Software Engineering Practices. Since good SE practices do take additional effort and time, we have removed the bonus requirement, effectively reducing the project scope.
 
 # 7. A checklist of implementation issues
 
