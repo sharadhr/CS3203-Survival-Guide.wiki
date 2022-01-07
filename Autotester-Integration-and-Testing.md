@@ -115,9 +115,25 @@ The AutoTester will compare the results returned by your SPA with the expected r
 
 The XML would need the XML style file `analysis.xsl` to be in the same folder to be displayed correctly using the browser. You may find `analysis.xsl` in the `tests` folder of the startup solution.
 
+To open the XML file, you would need to:
+1. In the file directory containing `.xsl` and `.xml` file, set up your own python local server in your command line. E.g.
+
+   `python -m http.server 8000`
+
+2. In your preferred browser (e.g. Chrome, Firefox, Edge etc.), type in `localhost: 8000` to access the file directory.
+
+3. Open the `.xml` file through the browser.
+
+Remember to close your server in your command line.
+Alternatively, you do not need to set up your own python local server if you have Internet Explorer / Safari.
+
+<!--
+NOTE: Firefox does not work anymore :(
+
 > **Recommended browser - Firefox**
 >
 > Remember to visit `about:config` in the location (address) bar and change the preference `privacy.file_unique_origin` to false. Note that you only need to do this once.
+-->
 
 ## 1.5. Integration between SPA and AutoTester
 
