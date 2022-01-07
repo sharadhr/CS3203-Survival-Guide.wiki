@@ -2,7 +2,7 @@
 * 1\. [Getting Started: Installing the Tools](#1-getting-started-installing-the-tools)
     * 1.1. [Installing Visual Studio 2019](#11-installing-visual-studio-2019)
     * 1.2. [Installing CLion](#12-installing-clion)
-    * 1.3. [\[Optional\] Installing QT Framework](#13-optional-installing-qt-framework)
+    <!--* 1.3. [\[Optional\] Installing QT Framework](#13-optional-installing-qt-framework)-->
 * 2\. [Cross-platform Startup SPA Solution](#2-cross-platform-startup-spa-solution)
     * 2.1. [Content of Cross-platform StartupSPASolution](#21-content-of-cross-platform-startupspasolution)
     * 2.2. [Working with CMake in Visual Studio](#22-working-with-cmake-in-visual-studio)
@@ -17,7 +17,7 @@ The Cross-platform Startup SPA Solution with CMake offers a starting point for y
 
 In CS3203 we offer two alternatives for your project development:
 
-1. The easiest: use Visual Studio 2019 as your IDE to develop in C++ under Windows.
+1. The easiest: use Visual Studio 2022/2019 as your IDE to develop in C++ under Windows.
 2. The not-so-easy: use CMake to develop in C++ cross-platform.
 
 Please note that there is **no difference in grading** when choosing one of the two alternatives, as long as your README states clearly if we are to use a Windows machine or a MacOS/Linux machine for your final testing. The compilation and running process should be flawless no matter which alternative you choose.
@@ -43,12 +43,12 @@ Before adopting this Cross-platform Startup SPA Solution, please note that:
 * ***Warning***: We recommend that the entire team uses the same platform and coding environment if possible. While it is possible to develop cross-platform code which works the same on both platform, there are significant differences between the clang/gcc compiler toolchain and MSVC toolchain. If the whole team is not developing on the same platform, you might end up spending large amount of time ensuring your code works the same on both platform.
 
 
-# 1.1. Installing Visual Studio 2019
-If you are developing in Windows, we recommend using Visual Studio Community 2019.
+# 1.1. Installing Visual Studio 2022/2019
+If you are developing in Windows, we recommend using Visual Studio Community 2022/2019.
 
-Do refer to [Section 1.1 in the Documentation for Windows Startup SPA Solution](Windows-Startup-SPA-Solution#11-installing-visual-studio-2019) on how to install Visual Studio 2019.
+Do refer to [Section 1.1 in the Documentation for Windows Startup SPA Solution](Windows-Startup-SPA-Solution#11-installing-visual-studio-2022-2019) on how to install Visual Studio 2022/2019.
 
-CMake is also installed during the installation of Visual Studio 2019.
+CMake is also installed during the installation of Visual Studio 2022/2019.
 
 # 1.2 Installing CLion
 If you are developing in MacOS, we recommend using [CLion](https://www.jetbrains.com/clion/).
@@ -60,6 +60,7 @@ On macOS, CLion will require Xcode. Please proceed with the installation.
 
 You will also need to install CMake and configure CLion for using CMake.
 
+<!--
 ## 1.3. \[Optional\] Installing QT Framework
 
 ***Before*** attending the Tools Lab, you should download and install QT Framework if you intend to use the simple GUI we provide to help you test your SPA. We will use [QT 5.14.2](https://download.qt.io/archive/qt/5.14/5.14.2/).
@@ -70,6 +71,7 @@ Note that GUI is ***not mandatory*** for your final SPA testing. You can modify 
 * Depending on which platform you are on, and the default location you installed QT to, CMake might not be able to find QT by itself. You will need to change specify Qt location at `src/autotester_gui/CMakeLists.txt` and changing `CMAKE_PREFIX_PATH`.
 
 ***Downloading the packages and installing might take more than one hour!***
+-->
 
 # 2. Cross-platform Startup SPA Solution
 
@@ -99,7 +101,7 @@ Cross-platform Startup SPA Solution contains five folders (under src):
 
 4. ***integration_testing***: This folder will contain integration tests created for your SPA (using same unit testing framework as unit_testing).
 
-
+<!--
 5. ***autotester_gui***: This folder contains files related to a simple GUI in SPA.
 
     Note that project subdirectory is initially commented out. To work on it you need to uncomment the line `add_subdirectory(src/autotester_gui)` in the root `CMakeLists.txt`.
@@ -110,6 +112,7 @@ Cross-platform Startup SPA Solution contains five folders (under src):
     * load SIMPLE source files
     * specify input query
     * display the result in a textbox
+-->
 
 ## 2.2. Working with CMake in Visual Studio
 

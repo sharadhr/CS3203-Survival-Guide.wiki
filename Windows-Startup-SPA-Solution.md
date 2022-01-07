@@ -1,8 +1,8 @@
 * [Introduction](#introduction)
 * 1\. [Getting Started: Installing the Tools](#1-getting-started-installing-the-tools)
-    * 1.1. [Installing Visual Studio 2019](#11-installing-visual-studio-2019)
-    * 1.2. [\[Optional\] Installing QT Framework](#12-optional-installing-qt-framework)
-* 2\. [Visual Studio 2019 Startup SPA Solution](#2-visual-studio-2019-startup-spa-solution)
+    * 1.1. [Installing Visual Studio 2022/2019](#11-installing-visual-studio-2022-2019)
+    <!--* 1.2. [\[Optional\] Installing QT Framework](#12-optional-installing-qt-framework)-->
+* 2\. [Visual Studio 2022/2019 Startup SPA Solution](#2-visual-studio-2022-2019-startup-spa-solution)
     * 2.1. [Content of StartupSPASolution](#21-content-of-startupspasolution)
     * 2.2. [Running the Projects in StartupSPASolution](#22-running-the-projects-in-startupspasolution)
     * 2.3. [Potential Problems](#23-potential-problems)
@@ -12,14 +12,14 @@
 
 The Windows Startup SPA Solution offers a starting point for your project development and testing.
 
-In CS32303 we offer two alternatives for your project development:
+In CS3203 we offer two alternatives for your project development:
 
-1. The easiest: use Visual Studio 2019 as your IDE to develop in C++ under Windows.
+1. The easiest: use Visual Studio 2022/2019 as your IDE to develop in C++ under Windows.
 2. The not-so-easy: use CMake to develop in C++ cross-platform.
 
 Please note that there is **no difference in grading** when choosing one of the two alternatives, as long as your README states clearly if we are to use a Windows machine or a MacOS/Linux machine for your final testing. The compilation and running process should be flawless no matter which alternative you choose.
 
-**This documentation is applicable to development in VS2019 on Windows!**
+**This documentation is applicable to development in VS2022/2019 on Windows!**
 
 The files provided contain the AutoTester libraries needed and used for final testing in CS3203. Please make sure that you read the documentation about the AutoTester to be able to integrate your code with the AutoTester.
 
@@ -28,9 +28,9 @@ The files provided contain the AutoTester libraries needed and used for final te
 
 # 1. Getting Started: Installing the Tools
 
-## 1.1. Installing Visual Studio 2019
+## 1.1. Installing Visual Studio 2022/2019
 
-***Before*** attending the Tools Lab, you should download and install Visual Studio Community 2019 via the [Microsoft Azure Education portal](https://portal.azure.com/#blade/Microsoft_Azure_Education/EducationMenuBlade/software).
+***Before*** attending the Tools Lab, you should download and install Visual Studio Community 2022/2019 via the [Microsoft Azure Education portal](https://portal.azure.com/#blade/Microsoft_Azure_Education/EducationMenuBlade/software).
 
 When you start your installation you will be asked to choose what to install. You should choose at least the following packages:
 
@@ -41,8 +41,9 @@ When you start your installation you will be asked to choose what to install. Yo
 
 ***The installation might take more than one hour!***
 
-If you have other versions of Visual Studio 2019, such as Visual Studio Enterprise 2019, it should work as well.
+If you have other versions of Visual Studio 2019, such as Visual Studio Enterprise 2022/2019, it should work as well.
 
+<!--
 ## 1.2. \[Optional\] Installing QT Framework
 
 ***Before*** attending the Tools Lab, you should download and install QT Framework if you intend to use the simple GUI we provide to help you test your SPA. We will use [QT 5.14.2](https://download.qt.io/archive/qt/5.14/5.14.2/).
@@ -68,8 +69,9 @@ You will need to do the following to ensure that the GUI will work:
 6. Also, in the GUI Project settings (`Right-click on Gui project > Qt > Qt Project Settings > Qt Modules tab`), ensure that the checkbox for `Core`, `GUI` and `Widgets` are checked.
 
 ***Downloading the packages and installing might take more than one hour!***
+-->
 
-# 2. Visual Studio 2019 Startup SPA Solution
+# 2. Visual Studio 2022/2019 Startup SPA Solution
 
 This sample solution StartupSPASolution.sln can be used as a start-up framework for your project development and testing. This solution helps you organize code and test-cases, and run AutoTester.
 
@@ -79,7 +81,7 @@ There are two configurations: Debug & Release. We present the solution file in t
 
 * ***Release configuration*** does not allow debug functionalities, and generates an optimized output (executable/ library) that runs faster than the Debug version. It is used only in the final stages of the development and testing (submission). You should ensure that your team's implementation work as intended in Release configuration.
 
-Please choose Win32 as the platform for Visual Studio development, due to compatibility issues between AutoTester and QT.
+Please choose Win32 as the platform for Visual Studio development, due to compatibility issues between AutoTester<!-- and QT-->.
 
 ## 2.1 Content of StartupSPASolution
 
@@ -105,6 +107,7 @@ StartupSPASolution.sln solution contains five projects:
 
     This project depends on SPA project (`SPA.lib`) and on Integration Tests headers. The output after successfully building this project is a dynamic library, `IntegrationTesting.dll`, located under `StartupSPASolution\Debug`. To run the tests, you need to navigate to `Tests → Run`.
 
+<!--
 5. ***Gui***: This is a Visual C++ Qt Console Application project. This project contains a simple GUI for your SPA. The files belonging to project are located under folder `StartupSPASolution\Gui`.
 
     If you do not need GUI, you can unload this project by `Right-click on Gui project > Unload Project`.
@@ -118,20 +121,23 @@ StartupSPASolution.sln solution contains five projects:
     * load SIMPLE source files
     * specify input query
     * display the result in a textbox
+-->
 
 ## 2.2. Running the Projects in StartupSPASolution
 
-To run your projects from Visual Studio, first set your start-up project to either AutoTester or Gui (`Right-click on Autotester or Gui Project > Set as Startup Project`).
+To run your projects from Visual Studio, first set your start-up project to either AutoTester<!-- or Gui--> (`Right-click on Autotester Project > Set as Startup Project`).
 
-Note that only AutoTester and Gui project can be executed using the Run option from VS (green Run button). UnitTesting and IntegrationTesting have to be run from Tests menu, while SPA is a library without a main function (cannot run).
+Note that only AutoTester <!-- and Gui -->project can be executed using the Run option from VS (green Run button). UnitTesting and IntegrationTesting have to be run from Tests menu, while SPA is a library without a main function (cannot run).
 
 1. Running the AutoTester from VS requires you to correctly set your command line arguments from AutoTester Project Properties -> Debugging -> Command Arguments.
 
-2. Running the AutoTester executable from command line is possible by opening a command prompt and typing AutoTest.exe from the Debug folder (where AutoTester.exe is located).
+2. Running the AutoTester executable from command line is possible by opening a command prompt and typing AutoTester.exe from the Debug folder (where AutoTester.exe is located).
 
+<!--
 3. Running the GUI from VS should be done by setting the GUI as startup and Run from the menu.
 
 4. Running the GUI executable is possible by double-clicking Gui.exe from the Debug folder.
+-->
 
 ## 2.3. Potential Problems
 
@@ -148,10 +154,11 @@ While the StartupSPASolution solution builds and links successfully, you may hav
 
     4. ***Linker/Input***: ensure that the “Additional Dependencies” contain the correct path and name to your libraries that you use in the project. Be sure to use the appropriate version of AutoTester for the correct build configuration (AutoTester_debug.lib, AutoTester_release.lib appropriately). A linking error (LNK2038) appears if the dependencies are not set correctly. Also, a linking warning regarding debug information might appear when the libraries are not built using Debug information (/MD instead of /MDd see point 2.). You may ignore this warning.
 
-    5. ***Linking warning and errors*** regarding “machine type 'x64' conflicts with target machine type 'x86'”. This can be caused if you downloaded 64 bit version of QT. The whole solution should use 32-bit target platform settings. In general, you cannot mix 32-bit and 64-bit projects.
+    5. ***Linking warning and errors*** regarding “machine type 'x64' conflicts with target machine type 'x86'”. <!--This can be caused if you downloaded 64 bit version of QT. -->The whole solution should use 32-bit target platform settings. In general, you cannot mix 32-bit and 64-bit projects.
 
+<!--
 * If you run into GUI error message “Qt5Core.dll was not found....” when you double-click on Gui.exe in Windows Explorer, this is because Windows is unable to the required .dll files for QT. To fix this, add `C:\Qt\Qt5.11.1\5.11.1\msvc2015\bin` to ``%PATH%`` environment variable via `System Properties->Environment Variables`.
-
+-->
 
 # FAQ
 
