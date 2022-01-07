@@ -9,7 +9,7 @@ The file packages for each start up solution are mainly for you to try out and d
 As a reminder, we will create the Github repository for you, which will have the respective SPA Solutions pre-loaded.
 You can use the zip files here to check that your local enviroment is setup correctly.
 
-> Last updated on `2021-Aug-13`.
+> Startup solutions last updated on 7 Jan (Week 0 Fri).
 
 ## Windows
 
