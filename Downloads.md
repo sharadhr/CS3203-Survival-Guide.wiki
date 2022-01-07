@@ -13,15 +13,13 @@ You can use the zip files here to check that your local enviroment is setup corr
 
 ## Windows
 
-To be updated by 7 Jan (Week 0 Fri).
-<!--[spa-win-2021-Aug-13.zip](../raw/main/archive/spa-win-2021-Aug-13.zip)-->
+[spa-win.zip](../raw/main/archive/spa-win-2022-Jan-07.zip)
 
 Related GitHub Wiki page: [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
 
 ## Cross-platform
 
-To be updated by 7 Jan (Week 0 Fri).
-<!--[spa-cp-2021-Aug-13.zip](../raw/main/archive/spa-cp-2021-Aug-13.zip)-->
+[spa-cp.zip](../raw/main/archive/spa-cp-2022-Jan-07.zip)
 
 Related GitHub Wiki page: [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-Solution)
 

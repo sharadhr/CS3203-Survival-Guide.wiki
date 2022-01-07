@@ -26,7 +26,7 @@ Please note that there is **no difference in grading** when choosing one of the 
 
 The files provided contain the AutoTester libraries needed and used for final testing in CS3203. Please make sure that you read the documentation about the AutoTester to be able to integrate your code with the AutoTester.
 
-<!--Download [spa-cp-2021-Aug-13.zip](../raw/main/archive/spa-cp-2021-Aug-13.zip) and unzip it to your local directory.-->
+Download [spa-cp.zip](../raw/main/archive/spa-cp-2022-Jan-07.zip) and unzip it to your local directory.
 
 # 1. Getting Started: Installing the Tools
 
