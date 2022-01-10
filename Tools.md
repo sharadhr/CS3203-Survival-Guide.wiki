@@ -38,7 +38,7 @@ You can choose to join via Zoom meetings, or physical labs.
 * [Zoom] 18 Jan (Week 2 Tue), 3pm-4pm
 
 **Friday slots:**
-* [F2F @ COM1-02-06] 21 Jan (Week 2 Fri), 12-2pm
+* [F2F @ LT15] 21 Jan (Week 2 Fri), 12-2pm
 
 
 Register your intention on LumiNUS under Class & Groups -> Class Group -> Tools Lab Signup from ***13 Jan (Week 1 Thu)***.
@@ -47,4 +47,4 @@ If you are unable to access the Class Group, please contact Tzer Bin (dcsnt@nus.
 
 For Zoom meetings, access the Zoom session on LumiNUS under Conferencing after signing up.
 
-For physical labs, please visit Seminar Room 1 (SR1), COM1-02-06 at the stipulated time after signing up.
+For physical labs, please visit LT15 at the stipulated time after signing up.
