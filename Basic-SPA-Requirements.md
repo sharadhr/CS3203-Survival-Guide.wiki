@@ -1,31 +1,32 @@
-* 1\. [Motivation](#1-motivation)
-    * 1.1\. [What is a SPA and how is it used?](#11-what-is-a-SPA-and-how-is-it-used)
-    * 1.2\. [How does a SPA work?](#12-how-does-a-spa-work)
-* 2\. [Source Language SIMPLE](#2-source-language-simple)
-    * 2.1\. [SIMPLE Language Rules](#21-simple-language-rules)
-    * 2.2\. [Statement Numbers](#22-statement-numbers)
-    * 2.3\. [Syntax Grammar of SIMPLE](#23-syntax-grammar-of-simple)
-        * 2.3.1\. [Concrete Syntax Grammar (CSG) for SIMPLE](#231-concrete-syntax-grammar-csg-for-simple)
-        * 2.3.2\. [Abstract Syntax Grammar (ASG) for SIMPLE](#232-abstract-syntax-grammar-asg-for-simple)
-* 3\. [Types of Information Stored in PKB](#3-types-of-information-stored-in-pkb)
-    * 3.1\. [Abstract Syntax Tree (AST) for SIMPLE programs](#31-abstract-syntax-tree-ast-for-simple-programs)
-    * 3.2\. [Control Flow Graph](#32-control-flow-graph)
-    * 3.3\. [Program Design Entities](#33-program-design-entities)
-    * 3.4\. [Program Design Abstractions](#34-program-design-abstractions)
-        * 3.4.1\. [Basic Relationships](#341-basic-relationships)
-            * a\. [Follows/Follows*](#a-followsfollows)
-            * b\. [Parent/Parent*](#b-parentparent)
-            * c\. [Uses](#c-uses)
-            * d\. [Modifies](#d-modifies)
-        * 3.4.2\. [Advanced Relationships](#342-advanced-relationships)
-* 4\. [Query Language (PQL)](#4-query-language-pql)
-    * 4.1\. [Basic Query Language](41-basic-query-language)
+* 1. [Motivation](#1-motivation)
+    * 1.1. [What is a SPA and how is it used?](#11-what-is-a-SPA-and-how-is-it-used)
+    * 1.2. [How does a SPA work?](#12-how-does-a-spa-work)
+* 2. [Source Language SIMPLE](#2-source-language-simple)
+    * 2.1. [SIMPLE Language Rules](#21-simple-language-rules)
+    * 2.2. [Statement Numbers](#22-statement-numbers)
+    * 2.3. [Syntax Grammar of SIMPLE](#23-syntax-grammar-of-simple)
+        * 2.3.1. [Concrete Syntax Grammar (CSG) for SIMPLE](#231-concrete-syntax-grammar-csg-for-simple)
+        * 2.3.2. [Abstract Syntax Grammar (ASG) for SIMPLE](#232-abstract-syntax-grammar-asg-for-simple)
+* 3. [Types of Information Stored in PKB](#3-types-of-information-stored-in-pkb)
+    * 3.1. [Abstract Syntax Tree (AST) for SIMPLE programs](#31-abstract-syntax-tree-ast-for-simple-programs)
+    * 3.2. [Control Flow Graph](#32-control-flow-graph)
+    * 3.3. [Program Design Entities](#33-program-design-entities)
+    * 3.4. [Program Design Abstractions](#34-program-design-abstractions)
+        * 3.4.1. [Basic Relationships](#341-basic-relationships)
+            * [Follows/Follows*](#followsfollows)
+            * [Parent/Parent*](#parentparent)
+            * [Uses](#uses)
+            * [Modifies](#modifies)
+        * 3.4.2. [Advanced Relationships](#342-advanced-relationships)
+* 4. [Query Language (PQL)](#4-query-language-pql)
+    * 4.1. [Basic Query Language](41-basic-query-language)
         * [Grammar of basic PQL:](#grammar-of-basic-pql)
         * [Queries with no such that and pattern clause](#queries-with-no-such-that-and-pattern-clause)
         * [Queries with one such that clause](#queries-with-one-such-that-clause)
         * [Queries with one pattern clause](#queries-with-one-pattern-clause)
         * [Queries with one pattern clause and one such that clause](#queries-with-one-pattern-and-such-that-clause)
-    * 4.2\. [Advanced Query Language](#42-advanced-query-language)
+    * 4.2. [Format of results](#42-format-of-results)
+    * 4.3. [Advanced Query Language](#43-advanced-query-language)
 
 # 1. Motivation
 
@@ -476,7 +477,7 @@ A list of basic relationships:
 |[Uses](#c-uses)                         |Statement/Procedure and Variable |
 |[Modifies](#d-modifies)                 |Statement/Procedure and Variable |
 
-#### a. Follows/Follows*
+#### Follows/Follows*
 
 **Definition:**
 ```
@@ -508,7 +509,7 @@ In contrast, the following relationships are false:
 
 (Hint: It is useful to check which statement list directly contains the statement mentioned in a relationship.)
 
-#### b. Parent/Parent*
+#### Parent/Parent*
 
 **Definition:**
 ```
@@ -539,7 +540,7 @@ The following relationships are false:
 
 (Hint: The first statement should be a container statement, while the second statement should be nested inside the first statement.)
 
-#### c. Uses
+#### Uses
 
 |For Design Entities                                 | Definition                                                                                                                             |
 |----------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
@@ -568,7 +569,7 @@ For example, statement 10 contains statement 12 that uses "cenX"; hence 10 uses 
 * Uses (10, "flag")
 * Uses (9, "y")
 
-#### d. Modifies
+#### Modifies
 
 |For Design Entities                                 | Definition                                                                                                                                      |
 |----------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -826,7 +827,7 @@ Select newa pattern newa ( "normSq" , _"cenX * cenX"_)
 ```
 Answer: `14`
 
-### Queries with one pattern clause and one such that
+### Queries with one pattern clause and one such that clause
 
 **Q11: Find while loops with assignment to variable "count"**
 ```
@@ -869,7 +870,7 @@ _Select a pattern a ("count", _) such that Parent* (w, a)
 ```
 Answer: `6`
 
-# 4.2 PQL Results Format
+# 4.2 Format of Results
 The format of the result returned by PQL queries is summarized below:
 
 | Select | Should return |
