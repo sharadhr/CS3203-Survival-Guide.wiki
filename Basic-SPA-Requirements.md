@@ -20,7 +20,7 @@
         * 3.4.2\. [Advanced Relationships](#342-advanced-relationships)
 * 4\. [Query Language (PQL)](#4-query-language-pql)
     * 4.1\. [Basic Query Language](41-basic-query-language)
-        * [Grammar of basic PQL:](#grammar-of-basic-pql)
+        * [Grammar of basic PQL](#grammar-of-basic-pql)
         * [Queries with no such that and pattern clause](#queries-with-no-such-that-and-pattern-clause)
         * [Queries with one such that clause](#queries-with-one-such-that-clause)
         * [Queries with one pattern clause](#queries-with-one-pattern-clause)
@@ -283,9 +283,9 @@ const_value: INTEGER
 9. There are no Boolean values (true / false) since it is not meaningful. Example: while (true) {…} is always an infinite loop since there is no break or return. To get the same behaviour, flag variables can be set as 1 or 0 with comparison.
 10. Expressions are left-associative due to the following grammar rules:
 ```
-    expr: expr '+' term | expr '-' term | term
-    term: term '*' factor | term '/' factor | term '%' factor | factor
-    factor: var_name | const_value | '(' expr ')'
+expr: expr '+' term | expr '-' term | term
+term: term '*' factor | term '/' factor | term '%' factor | factor
+factor: var_name | const_value | '(' expr ')'
 ```
 
 A concrete syntax grammar defines the language and its vocabulary. However, sometimes you might need to use abstractions to define a language. In that case, the abstract syntax grammar defines the relationships among different abstractions in a language, without defining the exact vocabulary. For example, an expression (non-terminal expr) in the ASG of SIMPLE may be a plus, minus, times, div, or mod expression or a reference (non-terminal ref). There might be multiple concrete syntax grammars for the same abstract syntax grammar.
@@ -385,7 +385,7 @@ while (i > 0) {
 
     z  = 2;
 
-    if (x > 0) then {…} else {…}
+    if (x > 0) then {...} else {...}
 
 }
 ```
@@ -480,63 +480,71 @@ A list of basic relationships:
 #### Follows/Follows*
 
 **Definition:**
-```
-For any statements s1 and s2:
 
-Follows (s1, s2) holds if they are at the same nesting level, in the same statement list (stmtLst), and s2 appears in the program text immediately after s1
-Follows* (s1, s2) holds if
-    - Follows (s1, s2) or
-    - Follows (s1, s) and Follows* (s, s2) for some statement s
-```
-Follows\* is the transitive closure of Follows.
+For any statements `s1` and `s2`:
 
-With reference to [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), e.g, Follows (4, 5). Statement number '5' refers to the whole while statement, including lines 5-9, rather than to the program line "while ((x != 0) && (y != 0)) {" only. Similarly, statement number '10' refers to the whole if statement including lines 10-13.
+`Follows (s1, s2)` holds if they are at the same nesting level, in the same statement list (stmtLst), and `s2` appears in the program text immediately after `s1`.
+
+`Follows* (s1, s2)` holds if
+- `Follows (s1, s2)` or
+- `Follows (s1, s)` and `Follows* (s, s2)` for some statement `s`
+
+<br>
+
+Follow\* is the transitive closure of Follows.
+
+With reference to [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers).
+
+>E.g. `Follows (4, 5)`: Statement number `5` refers to the whole while statement, including lines 5-9, rather than to the program line `while ((x != 0) && (y != 0)) {` only. Similarly, statement number `10` refers to the whole if statement including lines 10-13.
 
 For example, in procedure computeCentroid ([Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true):
 
-* Follows (1, 2)
-* Follows (4, 5)
-* Follows (5, 10)
-* Follows\* (3,10)
-* Follows\* (1, 14)
+* `Follows (1, 2)`
+* `Follows (4, 5)`
+* `Follows (5, 10)`
+* `Follows* (3,10)`
+* `Follows* (1, 14)`
 
 In contrast, the following relationships are false:
 
-* Follows (5, 6)
-* Follows (9, 10)
-* Follows (11, 12)
-* Follows\* (12, 14)
+* `Follows (5, 6)`
+* `Follows (9, 10)`
+* `Follows (11, 12)`
+* `Follows* (12, 14)`
 
 (Hint: It is useful to check which statement list directly contains the statement mentioned in a relationship.)
 
 #### Parent/Parent*
 
 **Definition:**
-```
-For any statements s1 and s2:
 
-* Parent (s1, s2) holds if s2 is directly nested in s1
-* Parent* (s1, s2) holds if
-    * Parent (s1, s2) or
-    * Parent (s1, s) and Parent* (s, s2) for some statement s
-```
+For any statements `s1` and `s2`:
+
+`Parent (s1, s2)` holds if `s2` is directly nested in `s1`.
+
+`Parent* (s1, s2)` holds if
+    * Parent (`s1`, `s2`) or
+    * Parent (`s1`, `s`) and Parent* (`s`, `s2`) for some statement `s`
+
+<br>
+
 Parent\* is the transitive closure of Parent.
 
 As in the case of Follows,  number '5' refers to the whole while statement and number '10' refers to the whole if statement for [Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries).
 
 For example, in procedure computeCentroid ([Code 5](#code-5-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold:
-* Parent (5, 7)
-* Parent (5, 8)
-* Parent (10, 11)
-* Parent (10, 13)
-* Parent\* (5, 7)
-* Parent\* (10, 13)
+* `Parent (5, 7)`
+* `Parent (5, 8)`
+* `Parent (10, 11)`
+* `Parent (10, 13)`
+* `Parent* (5, 7)`
+* `Parent* (10, 13)`
 
 The following relationships are false:
-* Parent (2, 3)
-* Parent (4, 7)
-* Parent (9, 5)
-* Parent\* (10, 14)
+* `Parent (2, 3)`
+* `Parent (4, 7)`
+* `Parent (9, 5)`
+* `Parent* (10, 14)`
 
 (Hint: The first statement should be a container statement, while the second statement should be nested inside the first statement.)
 
@@ -622,15 +630,15 @@ Basic queries in PQL contain:
 
 **Meta symbols:**
 ```
-a*     - repetition 0 or more times of a
+a*        - repetition 0 or more times of a
 a+        - repetition 1 or more times of a
-[ a ]      - repetition 0 or one occurrence of 'a'
+[ a ]     - repetition 0 or one occurrence of 'a'
 a | b     - a or b
 ```
 
 **Lexical tokens:**
 ```
-LETTER: A-Z | a-z -- capital or small letter
+LETTER: A-Z | a-z       -- capital or small letter
 DIGIT: 0-9
 IDENT : LETTER ( LETTER | DIGIT )*
 NAME : LETTER ( LETTER | DIGIT )*
@@ -648,7 +656,8 @@ select-cl : declaration* 'Select' synonym [ suchthat-cl ] [ pattern-cl ]
 
 declaration : design-entity synonym (',' synonym)* ';'
 
-design-entity : 'stmt' | 'read' | 'print' | 'call' | 'while' | 'if' | 'assign' | 'variable' | 'constant' | 'procedure'
+design-entity : 'stmt' | 'read' | 'print' | 'call' | 'while' |
+                'if' | 'assign' | 'variable' | 'constant' | 'procedure'
 
 suchthat-cl : 'such that' relRef
 
@@ -800,7 +809,7 @@ As such, all subexpressions for stmt# 1 are:
 
 Another way to identify a sub-expression is to use brackets, and every bracket is a sub-expression:
 
-`1. x = (((v) + ((x) \* (y))) + ((z) \* (t)))`
+`1. x = (((v) + ((x) * (y))) + ((z) * (t)))`
 
 Do not forget that expression in SIMPLE are left-associative (by [CSG](#23-syntax-grammar-of-simple)).
 
@@ -809,7 +818,7 @@ With reference to [Code 5](#code-5-simple-program-used-to-explain-basic-relation
 **Q9. Find assignments that contain expression count + 1 on the right hand side**
 ```
 assign a;
-Select a pattern a ( \_ , "count + 1")
+Select a pattern a ( _ , "count + 1")
 ```
 Answer: `6`
 
