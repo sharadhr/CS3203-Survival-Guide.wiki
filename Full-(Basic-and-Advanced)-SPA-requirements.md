@@ -1,5 +1,5 @@
-<!--- 
-# Page is under construction. Information may not be accurate. 
+<!---
+# Page is under construction. Information may not be accurate.
 ![under_construction](images/under_construction.png)
 -->
 
@@ -73,7 +73,7 @@ To answer program queries, the SPA must first analyze a source program and extra
 ###### Figure 1: Components of a Static Program Analyzer
 ![figure-1](images/fig1.png)
 
-# 2 Source Language SIMPLE 
+# 2 Source Language SIMPLE
 
 The static analysis is done on a simplified programming language called SIMPLE.  SIMPLE is designed for the purpose of experimenting with SPA techniques, not as a language for solving real programming problems. It is designed for the purpose of this project to allow students to complete the project in one semester. However, SIMPLE contains all the basic constructs of a programming language for writing meaningful programs. The name of a SIMPLE program is given by the name of the first procedure in the program text.
 
@@ -120,7 +120,7 @@ procedure printAscending {
 procedure sumDigits {
     read number;
     sum = 0;
-   
+
     while (number > 0) {
         digit = number % 10;
         sum = sum + digit;
@@ -187,14 +187,14 @@ Program statements are of the following types:
 * Procedure call, e.g., `call readPoint;`
     * Call procedure by name
 * Assignment, e.g., `x = 2;  x = a + 2 * b`;
-    * Left hand side of the assignment is assigned with the expression on the right hand side. 
+    * Left hand side of the assignment is assigned with the expression on the right hand side.
 * While statement, e.g., `while  (i > 0) { … }`
     * Execute statements in the while body until the condition becomes false
 * If statement, e.g.,  `if (i > 0) then { … }  else { … }`
     * If condition is true, execute “then” branch; otherwise execute “else” branch. The else-branch is mandatory.
 * Read input, e.g., `read x;`
     * Note that this is NOT to read the value from the variable.
-    * Read the value for a variable from standard input (console). It is similar to scanf and cin in C/C++. 
+    * Read the value for a variable from standard input (console). It is similar to scanf and cin in C/C++.
 * Print output, e.g., `print x;`
     * Print statement outputs the value of a variable to standard output.
 
@@ -274,17 +274,17 @@ const\_value: INTEGER
 **Additional rules that cannot be captured by the concrete syntax grammar follow:**
 1. Two procedures with the same name is considered an error.
 2. Call to a non-existing procedure produces an error
-3. Recursive and cyclic calls are not allowed. For example, procedure A calls procedure B, procedure B calls C, and C calls A should not be accepted in a correct SIMPLE code. 
+3. Recursive and cyclic calls are not allowed. For example, procedure A calls procedure B, procedure B calls C, and C calls A should not be accepted in a correct SIMPLE code.
 
 **Notes:**
 
-1. SIMPLE is case-sensitive. The grammar shows the accepted casing for the keywords of the language. Due to case-sensitivity, variables “abc” and “Abc” are two different variables. 
+1. SIMPLE is case-sensitive. The grammar shows the accepted casing for the keywords of the language. Due to case-sensitivity, variables “abc” and “Abc” are two different variables.
 2. Spaces (including multiple spaces and tabs, or no spaces) can be used freely in SIMPLE. For example, tokenizer should recognize three tokens ‘x’, ‘+’ and ‘y” in any of the following three character streams:
     * x+y,      x + y,   x +y
 
 
-1. The statements are indexed. To make things simple, the program line number is the same as the statement number. 
-2. Procedure names can be the same as variable names. 
+1. The statements are indexed.
+2. Procedure names can be the same as variable names.
 3. Logical expressions may only appear as the conditions for while/if statements and they are fully bracketed.
 4. Constants are sequences of digits. If more than one digit, the first digit cannot be 0
 5. Print statements only print a single variable (followed by a new line).
@@ -298,13 +298,13 @@ term: term ‘\*’ factor | term ‘/’ factor | term ‘%’ factor | factor
 
 factor: var\_name | const\_value | ‘(’ expr ‘)’
 
-A concrete syntax grammar defines the language and its vocabulary. However, sometimes you might need to use abstractions to define a language. In that case, the abstract syntax grammar defines the relationships among different abstractions in a language, without defining the exact vocabulary. For example, an expression (non-terminal expr) in the ASG of SIMPLE may be a plus, minus, times, div, or mod expression or a reference (non-terminal ref). There might be multiple concrete syntax grammars for the same abstract syntax grammar. 
+A concrete syntax grammar defines the language and its vocabulary. However, sometimes you might need to use abstractions to define a language. In that case, the abstract syntax grammar defines the relationships among different abstractions in a language, without defining the exact vocabulary. For example, an expression (non-terminal expr) in the ASG of SIMPLE may be a plus, minus, times, div, or mod expression or a reference (non-terminal ref). There might be multiple concrete syntax grammars for the same abstract syntax grammar.
 
 ### 2.3.2 Abstract Syntax Grammar (ASG) for SIMPLE
 
 **Meta symbols:**
 
-a+ means a list of 1 or more a’s; 
+a+ means a list of 1 or more a’s;
 
 ‘|’ means or
 
@@ -314,9 +314,9 @@ LETTER: A-Z | a-z -- capital or small letter
 
 DIGIT: 0-9
 
-NAME: LETTER (LETTER | DIGIT)\* 
+NAME: LETTER (LETTER | DIGIT)\*
 
-INTEGER: DIGIT+ 
+INTEGER: DIGIT+
 
 **Grammar rules:**
 
@@ -352,7 +352,7 @@ expr: plus | minus | times | div | mod | ref
 
 plus, minus, times, div, mod: expr  expr
 
-ref: variable | constant 
+ref: variable | constant
 
 **Attributes and attribute value types:**
 
@@ -376,7 +376,7 @@ Core requirements when representing information is the AST include the following
 * Left and right components of binary operations must be stored and correctly identified.
 * Identifiers and their assigned values must be stored for assignment statements.
 
-AST is a schematic representation in the format of a tree of the SIMPLE program. The nodes typically correspond with the non-terminals of the [syntax grammar](#23-syntax-grammar-of-simple) (procedure, assign, if, while, plus, etc). The directed edges appear for each grammar rule (production). 
+AST is a schematic representation in the format of a tree of the SIMPLE program. The nodes typically correspond with the non-terminals of the [syntax grammar](#23-syntax-grammar-of-simple) (procedure, assign, if, while, plus, etc). The directed edges appear for each grammar rule (production).
 
 [Figure 2](#figure-2-ast-fragment-of-a-while-loop) shows a simplified representation of an AST for the while statement in the following code fragment:
 
@@ -397,18 +397,18 @@ while (i > 0) {
 
 Formally, AST nodes are labeled with values (procedure/variable names, constants - placed before ‘:’) and syntactic types (placed after ‘:’). For example, node readPoint:call represents a call to the procedure readPoint, and cenX:variable a node representing variable cenX. [Figure 3](#figure-3-full-ast-for-program-main-in-simple-code-4-example) shows a full AST for program Main in [Code 4]((#code-4-program-with-multiple-procedures-in-simple)) example.
 
-###### Figure 3: Full AST for program Main in SIMPLE [Code 4](#code-4-program-with-multiple-procedures-in-simple) example. 
+###### Figure 3: Full AST for program Main in SIMPLE [Code 4](#code-4-program-with-multiple-procedures-in-simple) example.
 ![figure-3](images/fig3.png)
 
 The graphical representation is flexible, as long as nodes of the tree are correct and the links in the tree match the SIMPLE program. For example, you may simplify the representation of a :plus node to a simple “+” sign in AST that correctly connects with the other elements of the assignment. [Figure 4](#figure-4-example-asts-for-expressions) shows a few ASTs for expressions containing plus and times operations in simplified representation. Note again that expressions are left-associative (AST for “x+y+z”)   
 
-###### Figure 4: Example ASTs for expressions 
+###### Figure 4: Example ASTs for expressions
 ![figure-4](images/fig4.png)
 
-Observe that the AST is built strictly according to abstract syntax grammar rules for SIMPLE. Each non-leaf node corresponds to a syntactic type on the left-hand-side of some grammar rule, and its children nodes correspond to the syntactic types on the right-hand-side of that grammar rule. For any unambiguously defined language (such as SIMPLE), each well-formed program corresponds to exactly one AST. A node is a child of another node if it appears directly below it in AST. Child relationship is shown as a solid edge in Figures 2, 3 and 4. 
+Observe that the AST is built strictly according to abstract syntax grammar rules for SIMPLE. Each non-leaf node corresponds to a syntactic type on the left-hand-side of some grammar rule, and its children nodes correspond to the syntactic types on the right-hand-side of that grammar rule. For any unambiguously defined language (such as SIMPLE), each well-formed program corresponds to exactly one AST. A node is a child of another node if it appears directly below it in AST. Child relationship is shown as a solid edge in Figures 2, 3 and 4.
 
 ## 3.2 Control Flow Graph
-A Control Flow Graph (CFG) is a compact and intuitive representation of all control flow paths in a program. Nodes in the CFG are called basic blocks. A basic block contains program line numbers that are known to be executed one by one, in sequence. Basic blocks are formed of maximal program region with a single entry and single exit point or maximal code fragments executed without control transfer.  That is, a decision point in ‘while’ or ’if’ always marks the end of a basic block. We only need to explicitly show control flows among basic blocks using directed edges. Directed edges in CFG show the possibility that program execution proceeds from the end of one region directly to the beginning of another. 
+A Control Flow Graph (CFG) is a compact and intuitive representation of all control flow paths in a program. Nodes in the CFG are called basic blocks. A basic block contains statement numbers that are known to be executed one by one, in sequence. Basic blocks are formed of maximal program region with a single entry and single exit point or maximal code fragments executed without control transfer.  That is, a decision point in ‘while’ or ’if’ always marks the end of a basic block. We only need to explicitly show control flows among basic blocks using directed edges. Directed edges in CFG show the possibility that program execution proceeds from the end of one region directly to the beginning of another.
 
 An example of CFG for [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries) is shown in [Figure 5](#figure-5-cfg-for-procedure-second-in-code-5):
 
@@ -419,7 +419,7 @@ An example of CFG for [Code 5](#code-5-simple-program-used-to-explain-advanced-r
       read x;
       read z;
       call Second; }
-  
+
       procedure Second {
 01        x = 0;
 02        i = 5;
@@ -434,7 +434,7 @@ An example of CFG for [Code 5](#code-5-simple-program-used-to-explain-advanced-r
 10        z = z + x + i;
 11        y = z + 2;
 12        x = x * y + z; }
-  
+
       procedure Third {
           z = 5;
           v = z;
@@ -444,7 +444,7 @@ An example of CFG for [Code 5](#code-5-simple-program-used-to-explain-advanced-r
 ###### Figure 5: CFG for procedure Second in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries)
 ![figure-17](images/fig17.png)
 
-Note that there is one CFG per procedure. Furthermore, the while statement (head) should be in a separate node from other statements in the loop (body). You may use dummy nodes (but not excessively) to ensure that 
+Note that there is one CFG per procedure. Furthermore, the while statement (head) should be in a separate node from other statements in the loop (body). You may use dummy nodes (but not excessively) to ensure that
 
 * if statements in the CFG have a diamond shape
 * While loops have a loop shape
@@ -476,8 +476,8 @@ The information stored in PKB about the SIMPLE program includes program design e
 
 Program design abstractions are relationships among [program design entities]((#33-program-design-entities)). These relationships are divided between [basic](#341-basic-relationships) and [advanced relationships](#342-advanced-relationships).
 
-##### Code 6: SIMPLE program used to explain basic relationships and basic PQL queries. 
-##### For simplicity, procedures main, readPoint and printResults are excluded from statement numbering. 
+##### Code 6: SIMPLE program used to explain basic relationships and basic PQL queries.
+##### For simplicity, procedures main, readPoint and printResults are excluded from statement numbering.
 ```
     procedure main {
       flag = 0;
@@ -537,11 +537,11 @@ For any statements s1 and s2:
     * Follows (s1, s2) or
     * Follows (s1, s) and Follows\* (s, s2) for some statement s
 
-Follows* is the transitive closure of Follows. 
+Follows* is the transitive closure of Follows.
 
 With reference to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), e.g, Follows (4, 5). Statement number ‘5’ refers to the whole while statement, including lines 5-9, rather than to the program line “while ((x != 0) && (y != 0)) {“ only. Similarly, statement number ‘10’ refers to the whole if statement including lines 10-13.
 
-For example, in procedure computeCentroid ([Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true): 
+For example, in procedure computeCentroid ([Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true):
 
 * Follows (1, 2)
 * Follows (4, 5)
@@ -573,7 +573,7 @@ Parent\* is the transitive closure of Parent.
 
 As in the case of Follows,  number ‘5’ refers to the whole while statement and number ‘10’ refers to the whole if statement for [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries).
 
-For example, in procedure computeCentroid ([Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries) the following relationships hold: 
+For example, in procedure computeCentroid ([Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries) the following relationships hold:
 * Parent (5, 7)
 * Parent (5, 8)
 * Parent (10, 11)
@@ -599,7 +599,7 @@ The following relationships are false:
 |Procedure p <br> Variable v                         | Uses (p, v) holds if there is a statement s in p or in a procedure called (directly or indirectly) from p such that Uses (s, v) holds. |
 |Procedure call c (“call p“) <br> Variable v         |Uses (c, v) is defined in the same way as Uses (p, v).                                                                                  |
 
-With reference to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), variables via their variable names, and procedures via their procedure names. 
+With reference to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), variables via their variable names, and procedures via their procedure names.
 
 For example, in program main ([Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true):
 * Uses (7, “x”)
@@ -611,7 +611,7 @@ For example, in program main ([Code 6](#code-6-simple-program-used-to-explain-ba
 
 If a number refers to statement s that is a procedure call, then Uses (s, v) holds for any variable v used in the called procedure (or in any procedure called directly or indirectly from that procedure). For example, “flag” is used in the print statement of procedure printResults; hence the call statement to printResults in procedure main uses flag; therefore, “main” uses “flag”.
 
-Also, if a number refers to a container statement s (while or if statement), then Uses (s, v) holds for any variable used by any statement in the container s (including call statements), or used in the condition of s. 
+Also, if a number refers to a container statement s (while or if statement), then Uses (s, v) holds for any variable used by any statement in the container s (including call statements), or used in the condition of s.
 
 For example, statement 10 contains statement 12 that uses “cenX”; hence 10 uses “cenX”. In contrast, the following relationships are false (do not hold):
 * Uses (3, “count”)
@@ -628,7 +628,7 @@ For example, statement 10 contains statement 12 that uses “cenX”; hence 10 u
 |Procedure p <br> Variable v                         | Modifies (p, v) holds if there is a statement s in p or in a procedure called (directly  or indirectly) from p such that Modifies (s, v) holds. |
 |Procedure call c (“call p“) <br> Variable v         | Modifies (c, v) is defined in the same way as Modifies (p, v).                                                                                  |
 
-With reference to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), variables via their variable names, and procedures via their procedure names. 
+With reference to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), statements are referenced via their [statement numbers](#22-statement-numbers), variables via their variable names, and procedures via their procedure names.
 
 For example, in program main ([Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries)) the following relationships hold (are true):
 
@@ -639,7 +639,7 @@ For example, in program main ([Code 6](#code-6-simple-program-used-to-explain-ba
 * Modifies (5, “x”)
 * Modifies (“main”, “y”)
 
-If a number refers to statement s that is a procedure call, then Modifies (s, v) holds for any variable v modified in the called procedure (or in any procedure called directly or indirectly from that procedure). For example, “y” is modified in the call statement “call computeCentroid” from “main” because procedure “computeCentroid” calls procedure “readPoint” that modifies “y” in a read statement. 
+If a number refers to statement s that is a procedure call, then Modifies (s, v) holds for any variable v modified in the called procedure (or in any procedure called directly or indirectly from that procedure). For example, “y” is modified in the call statement “call computeCentroid” from “main” because procedure “computeCentroid” calls procedure “readPoint” that modifies “y” in a read statement.
 
 Also, if a number refers to a container statement s (while or if statement), then Modifies (s, v) holds for any variable modified by any statement in the container s (including call statements). For example, statement 5 contains statement 9 that modifies “x” (in procedure readPoint read statement); hence 5 modifies “x”.
 
@@ -654,7 +654,7 @@ A list of advanced relationships follows:
 | Design Abstraction                    | Relationship between |
 |---------------------------------------|----------------------|
 | [Calls/Calls*](#e-callscalls)         | Procedures           |
-| [Next/Next*](#f-nextnext)             | Program lines        |
+| [Next/Next*](#f-nextnext)             | Statements           |
 | [Affects/Affects*](#g-affectsaffects) | Assignments          |
 
 #### e Calls/Calls*
@@ -687,14 +687,16 @@ The following relationships are false (do not hold):
 
 Relationship Next defines the control flow:
 
-For two program lines n1 and n2 in the same procedure:
+For two statements n1 and n2 in the same procedure:
 
 * Next (n1, n2) holds if n2 can be executed immediately after n1 in some execution sequence
 * Next\* (n1, n2) holds if n2 can be executed after n1 in some execution sequence
 
-Note that we define control flow (Next) only in the scope of a procedure, not across procedures. Program lines belonging to two different procedures cannot be related by means of relationship Next.
+Note that we define control flow (Next) only in the scope of a procedure, not across procedures. Statements belonging to two different procedures cannot be related by means of relationship Next.
 
-In case of assignments or procedure calls, a line number also corresponds to a statement (see [Statement numbers](#22-statement-numbers)). But for container statements, line numbers refer to the “header” of the container rather than the whole statement as it was the case before. For example in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries), line number 3 refers to “while (i!=0) {“ and line number 7 refers to “if (x==1) then {“. 
+<!--
+In case of assignments or procedure calls, a line number also corresponds to a statement (see [Statement numbers](#22-statement-numbers)). But for container statements, line numbers refer to the “header” of the container rather than the whole statement as it was the case before. For example in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries), line number 3 refers to “while (i!=0) {“ and line number 7 refers to “if (x==1) then {“.
+-->
 
 For example, in [Code 5](#code-5-simple-program-used-to-explain-advanced-relationships-and-advanced-pql-queries) the following relationships hold (are true):
 
@@ -722,7 +724,7 @@ The following relationships are false (do not hold):
 
 #### g Affects/Affects*
 
-**Definition:** 
+**Definition:**
 
 Affects (a1, a2) holds if:
 
@@ -761,7 +763,7 @@ Suppose you have the following codes:
 ##### Code 7: Sample code for Affects with procedure calls
 ```
 procedure p {
-1.    x = a; 
+1.    x = a;
 2.    call q;
 3.    v = x;
 }
@@ -780,7 +782,7 @@ procedure p {
 procedure q {
 
 6.    x = 5;
-7.    t = 4; 
+7.    t = 4;
 8.    if ( z > 0 ) then {
 9.        t = x + 1; }
        else {
@@ -788,9 +790,9 @@ procedure q {
 11.  x = t + 1; }
 ```
 
-In [Code 7](#code-7-sample-code-for-affects-with-procedure-calls), if procedure q modifies variable x, that is Modifies (p, “x”) holds, then assignment Affects (1, 3) DOES NOT HOLD, as procedure call ‘kills’ the value of x as assigned in statement 1. If procedure q does not modify variable x; then Affects (1,3) HOLDS. 
+In [Code 7](#code-7-sample-code-for-affects-with-procedure-calls), if procedure q modifies variable x, that is Modifies (p, “x”) holds, then assignment Affects (1, 3) DOES NOT HOLD, as procedure call ‘kills’ the value of x as assigned in statement 1. If procedure q does not modify variable x; then Affects (1,3) HOLDS.
 
-In [Code 8](#code-8-sample-code-for-affects-with-procedure-call-and-if-statement), Affects (1,5) and Affects (2,5) do not hold as both x and y are modified in procedure q. Even though modification of variable y in procedure q is only conditional, we take it as if variable y was always modified when procedure q is called (which is in sync with our definition of Modifies for procedures). We make this assumption to simplify analysis for SPA. Affects (3,10) do not hold because assignments 3 and 10 are in different procedures. 
+In [Code 8](#code-8-sample-code-for-affects-with-procedure-call-and-if-statement), Affects (1,5) and Affects (2,5) do not hold as both x and y are modified in procedure q. Even though modification of variable y in procedure q is only conditional, we take it as if variable y was always modified when procedure q is called (which is in sync with our definition of Modifies for procedures). We make this assumption to simplify analysis for SPA. Affects (3,10) do not hold because assignments 3 and 10 are in different procedures.
 
 Next, we will explain two examples for Affects with container statement and procedure call:
 
@@ -805,15 +807,15 @@ Suppose you have the following code:
 ##### Code 9: Sample code for Affects with read statement
 ```
 procedure p {
-1.    x = a; 
+1.    x = a;
 2.    read x;
 3.    v = x;
 }
 ```
 
-In [Code 9](#code-9-sample-code-for-affects-with-read-statement), Affects (1, 3) does not hold because 2 modifies x on the paths from 1 to 3. 
+In [Code 9](#code-9-sample-code-for-affects-with-read-statement), Affects (1, 3) does not hold because 2 modifies x on the paths from 1 to 3.
 
-**Definition:** 
+**Definition:**
 
 Affects\* (a1, a2) holds if:
 
@@ -923,11 +925,11 @@ ModifiesS : ‘Modifies’ ‘(’ stmtRef ‘,’ entRef ‘)’
 
 ModifiesP : ‘Modifies’ ‘(’ entRef ‘,’ entRef ‘)’
 
-Note: It is semantically invalid to have ‘\_’ as the first argument for Modifies and Uses because it is unclear whether ‘\_’ stands for a statement or a procedure. 
+Note: It is semantically invalid to have ‘\_’ as the first argument for Modifies and Uses because it is unclear whether ‘\_’ stands for a statement or a procedure.
 
  <br></br>
 
-pattern-cl : ‘pattern’ syn-assign ‘(‘ entRef ‘,’ expression-spec ’)’ 
+pattern-cl : ‘pattern’ syn-assign ‘(‘ entRef ‘,’ expression-spec ’)’
 
 // syn-assign must be declared as synonym of assignment (design entity ‘assign’).
 
@@ -948,8 +950,8 @@ const\_value : INTEGER
 
 **Notes:**
 
-1. PQL is case-sensitive. The grammar shows the accepted casing for the keywords of the language. Due to case-sensitivity, synonyms “abc” and “Abc” are two different synonyms. 
-2. Spaces (including multiple spaces and tabs, or no spaces) can be used freely in PQL. For example, tokenizer should recognize three tokens ‘x’, ‘+’ and ‘y” in any of the following three character streams: 
+1. PQL is case-sensitive. The grammar shows the accepted casing for the keywords of the language. Due to case-sensitivity, synonyms “abc” and “Abc” are two different synonyms.
+2. Spaces (including multiple spaces and tabs, or no spaces) can be used freely in PQL. For example, tokenizer should recognize three tokens ‘x’, ‘+’ and ‘y” in any of the following three character streams:
     * x+y,      x + y,   x +y
 
 With respect to [Code 6](#code-6-simple-program-used-to-explain-basic-relationships-and-basic-pql-queries), a few examples of simple questions that can be translated into PQL queries follow:
@@ -975,7 +977,7 @@ In your SPA implementation, the format of the result should be a list of strings
 
 -- answer:  _main, readPoint, printResults, computeCentroid_
 
-The order of the names of the procedures does not matter. Hence, another correct result is: 
+The order of the names of the procedures does not matter. Hence, another correct result is:
 
 -- answer: _printResults, main, readPoint, computeCentroid_
 
@@ -1049,7 +1051,7 @@ _Select s such that Parent (s, 7)_
 
 ### c Queries with one pattern clause
 
-You may want to find all places in you code that match a code pattern. In such cases you can use pattern clause in a PQL query. The pattern clause for expressions comprises of a synonym name of type variable, the pattern for the left hand side (LHS) of the expression, and the pattern for the right hand side (RHS) of the expression. LHS can be an exact match (a variable name between double quotes), a synonym of type variable, or anything/unrestricted (represented using “\_”).  RHS can be an exact match (expression between double quotes), a partial match (subexpression between double quotes surrounded by “\_”), or anything/unrestricted (represented using “\_”). 
+You may want to find all places in you code that match a code pattern. In such cases you can use pattern clause in a PQL query. The pattern clause for expressions comprises of a synonym name of type variable, the pattern for the left hand side (LHS) of the expression, and the pattern for the right hand side (RHS) of the expression. LHS can be an exact match (a variable name between double quotes), a synonym of type variable, or anything/unrestricted (represented using “\_”).  RHS can be an exact match (expression between double quotes), a partial match (subexpression between double quotes surrounded by “\_”), or anything/unrestricted (represented using “\_”).
 
 Assuming your SIMPLE source code contains only one procedure with only one assignment (stmt# 1):
 
@@ -1136,7 +1138,7 @@ Note that many questions can be correctly translated in multiple ways into PQL. 
 
 _assign a; while w;_
 
-_Select a  pattern a (“x”, \_) such that Uses (a, “x”)_ 
+_Select a  pattern a (“x”, \_) such that Uses (a, “x”)_
 
 or
 
@@ -1225,7 +1227,7 @@ elem : synonym | attrRef
 
 attrName : ‘procName’| ‘varName’ | ‘value’ | ‘stmt#’
 
-design-entity : ‘stmt’ | ‘read’ | ‘print’ | ‘call’ | ‘while’ | ‘if’ | ‘assign’ | ‘variable’ | ‘constant’ | ‘prog\_line’ | ‘procedure’ 
+design-entity : ‘stmt’ | ‘read’ | ‘print’ | ‘call’ | ‘while’ | ‘if’ | ‘assign’ | ‘variable’ | ‘constant’ <!--| ‘prog\_line’--> | ‘procedure’
 
 <br></br>
 
@@ -1253,9 +1255,9 @@ attrCompare : ref ‘=’ ref
 
 // the two refs must be of the same type (i.e., both strings or both integers)
 
-ref : ‘”’ IDENT ‘”’ | INTEGER | attrRef | synonym
+ref : ‘”’ IDENT ‘”’ | INTEGER | attrRef <!--| synonym
 
-// synonym must be of type ‘prog\_line’
+// synonym must be of type ‘prog\_line’-->
 
 attrRef : synonym ‘.’ attrName
 
@@ -1297,7 +1299,7 @@ patternCond : pattern ( ‘and’ pattern )\*
 
 pattern : assign | while | if
 
-assign : syn-assign ‘(‘ entRef ‘,’ expression-spec ‘)’ 
+assign : syn-assign ‘(‘ entRef ‘,’ expression-spec ‘)’
 
 // syn-assign must be of type ‘assign’.
 
@@ -1337,13 +1339,13 @@ plus, minus, times, div, mod
 
 variable, constant
 
-prog\_line
+<!--prog\_line-->
 
 <br>
 
 **Attributes and attribute value types:**
 
-procedure.procName, call.procName, variable.varName, read.varName, print.varName :  NAME 
+procedure.procName, call.procName, variable.varName, read.varName, print.varName :  NAME
 
 constant.value : INTEGER
 
@@ -1371,7 +1373,7 @@ _procedure p, q;_
 
 _Select p such that Calls (p, q) with  q.procName = “Third” such that Modifies (p, “i”)_
 
-Note: The with clause constrains that the procedure name of q is “Third”. 
+Note: The with clause constrains that the procedure name of q is “Third”.
 
 Short form to avoid with clause:
 
@@ -1483,13 +1485,9 @@ Select p with p.procName = v.varName
 
 **Q29. Find statements that follow 10.**
 
-prog\_line n; stmt s;
+stmt s, s1;
 
-Select s.stmt# such that Follows\* (s, n) with n=10
-
-or
-
-Select s.stmt# such that Follows\* (s, s1) with s1.stmt#=n and n=10
+Select s.stmt# such that Follows\* (s, s1) with s1.stmt#=10
 
 **Q30. Find three while loops nested one in another.**
 
@@ -1499,11 +1497,11 @@ Select <w1, w2, w3> such that Parent\* (w1, w2) and Parent\* (w2, w3)
 
 Explanation: notice that the query returns all the instances of three nested while loops in a program, not just the first one that is found.
 
-**Q31. Find all assignments with variable “x” at the left-hand side located in some while loop, and that can be reached (in terms of control flow) from program line 60**
+**Q31. Find all assignments with variable “x” at the left-hand side located in some while loop, and that can be reached (in terms of control flow) from statement 60**
 
-assign a; while w; prog\_line n;
+assign a; while w; stmt n;
 
-Select a such that Parent\* (w, a) and Next\* (60, n) pattern a(“x”, \_) with a.stmt# = n
+Select a such that Parent\* (w, a) and Next\* (60, n) pattern a(“x”, \_) with a.stmt# = n.stmt#
 
 Explanation: in a(“x”, \_), we refer to variable in the left hand side of the assignment via its name. Patterns are specified using relational notation so they look the same as conditions in such that clause. Think about a node in the AST as a relationship among its children. So assignment is written as assign (variable, expr) and while loop is written as while(variable, \_). Patterns are specified in pattern clause. Conditions that follow pattern specification can further constrain patterns to be matched.
 
@@ -1557,11 +1555,11 @@ Relationship arguments are program design entities such as procedure, statement 
 
 1. A synonym of a valid design entity. Validation is done according to the definition of a given relationship. For example, Calls (p,q) requires p and q to be synonyms of type ‘procedure’
 2. A placeholder ‘\_’ (that is free, unconstraint argument) provided it does not lead to ambiguity. Therefore, Modifies (\_, “x”’) and Uses  (\_, “x”) are not allowed, as here it is not clear if the ‘\_’ refers to a statement or procedure.
-3. A character string in quotes, e.g., “xyz” can be used as an argument whenever an instance of the design entity  can be identified by that string. When relationship argument is procedure or variable then string is interpreted as its name (should be NAME in quotes). 
-4. An integer can be used as an argument whenever an instance of the design entity can be identified by integer. In relationship Next and Next\*, integer arguments mean program line numbers, and in Modifies, Uses, Parent, Parent\*, Follows, Follows\*, Affects, Affects\* an integer argument means statement number.
-5. Synonym of prog\_line can be used for arguments of type stmt (and vice-versa). Then the prog\_line is interpreted as a statement number.
-6. Synonyms of stmt, assign, call, read, print, while and if can appear in place of program lines (and vice-versa). Statement numbers are then interpreted as program lines.
-7. Synonym of type assign, call, read, print, while and if can appear in place of type stmt (and vice-versa). 
+3. A character string in quotes, e.g., “xyz” can be used as an argument whenever an instance of the design entity  can be identified by that string. When relationship argument is procedure or variable then string is interpreted as its name (should be NAME in quotes).
+4. An integer can be used as an argument whenever an instance of the design entity can be identified by integer. In relationship Modifies, Uses, Parent, Parent\*, Follows, Follows\*, Next, Next\*, Affects, Affects\* an integer argument means statement number.
+<!--5. Synonym of prog\_line can be used for arguments of type stmt (and vice-versa). Then the prog\_line is interpreted as a statement number.
+6. Synonyms of stmt, assign, call, read, print, while and if can appear in place of program lines (and vice-versa). Statement numbers are then interpreted as program lines.-->
+7. Synonym of type assign, call, read, print, while and if can appear in place of type stmt (and vice-versa).
 
 ### 4.2.5 Pattern clauses
 
@@ -1609,7 +1607,7 @@ The format of the result returned by PQL queries is summarized below:
 | Select | Should return |
 |--------|---------------|
 | BOOLEAN | TRUE/FALSE |
-| Statement (stmt / read / print / call / while / if / assign) <br> Program line (prog\_line) | Statement number |
+| Statement (stmt / read / print / call / while / if / assign) | Statement number |
 | Variable | Name (no need to use “”) |
 | Procedure | Name (no need to use “”) |
 | Constant | Constant value |
@@ -1636,7 +1634,7 @@ If there are no results for a query at all, the returning of results for this qu
 
 ### 4.2.7 Invalid Queries
 
-Query Parser must be able determine whether a given query is valid or invalid. 
+Query Parser must be able determine whether a given query is valid or invalid.
 
 A query can be invalid syntactically (if it does not follow PQL syntax) and / or semantically (e.g., if the argument of a relationship is not one of the allowable types).
 
@@ -1659,29 +1657,29 @@ For the system testing in the project evaluation, you may assume that the test c
 
 ### 4.2.8 “Meaningless” Queries
 
-Query Processor must be prepared to evaluate any query that is valid (both syntactically and semantically), even if some of these queries may have little use and make little sense. 
+Query Processor must be prepared to evaluate any query that is valid (both syntactically and semantically), even if some of these queries may have little use and make little sense.
 
 Here are some example of such queries:
 
-procedure p, q; assign a, a1; while w; variable v; prog\_line n1, n2;
+procedure p, q; assign a, a1; while w; variable v; stmt n1, n2;
 
 (the above declarations apply to all the queries below)
 
 * Select BOOLEAN with 12 = 12
 
-Answer: The result is TRUE since 12 is equal to 12. 
+Answer: The result is TRUE since 12 is equal to 12.
 
 * Select BOOLEAN with a.stmt# = 12
 
-Answer: if statement at program line number 12 happens to be an assignment statement, then this the result is TRUE; otherwise, the result is FALSE. 
+Answer: if statement at statement number 12 happens to be an assignment statement, then this the result is TRUE; otherwise, the result is FALSE.
 
 * Select a1 with a.stmt# = 12
 
-Answer: if statement at program line number 12 happens to be an assignment statement, then all the assignment statements in the program are selected; otherwise, the result is nil.
+Answer: if statement at statement number 12 happens to be an assignment statement, then all the assignment statements in the program are selected; otherwise, the result is nil.
 
 Please note that the same query can be also written in the following way:
 
-Select a1 with 12 = a.stmt# 
+Select a1 with 12 = a.stmt#
 
 * Select <a, w> such that Calls (“Second”, “Third”)    
 
@@ -1719,4 +1717,3 @@ However, the following queries are syntactically incorrect. Syntactically, **and
 * Select a such that Parent\* (w, a) and Modifies (a, “x”) **and such that** Next\* (1, a)
 * Select a such that Parent\* (w, a) **and pattern** a (“x”, \_) such that Next\* (1, a)
 * Select a such that Parent\* (w, a) pattern a (“x”, \_) **and** Next\* (1, a)
-
