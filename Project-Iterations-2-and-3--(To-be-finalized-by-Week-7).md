@@ -13,8 +13,8 @@
 * [Iteration 3 Submission Instructions](#iteration-3-submission-instructions)
 * 4\. [Scope of implementation in Iteration 3](#4-scope-of-implementation-in-iteration-3)
   * 4.1 [Challenges in Iteration 3](#41-challenges-in-iteration-3)
-  * 4.2 [Extensions](#42-extensions)
-  * 4.3 [Constraints](#43-constraints)
+  <!--* 4.2 [Extensions](#42-extensions)-->
+  * 4.2 [Constraints](#42-constraints)
 * 5\. [Report](#5-report)
 * 6\. [Rough marking scheme](#6-rough-marking-scheme)
 * [Appendix A: Guidelines for Code Submission and Presentation for Iteration 3](#appendix-a-guidelines-for-code-submission-and-final-presentation)
@@ -74,7 +74,7 @@ Here is a list of suggested activities for this revision stage:
 
 # Iteration 2 Submission Instructions
 
-_Deadline_: **Mon, 18 Oct, 2 pm.**                      
+_Deadline_: **21 Mar (Week 10 Mon), 2pm**                      
 
 **Submission:**
 
@@ -82,14 +82,15 @@ _Deadline_: **Mon, 18 Oct, 2 pm.**
 2. Submit Report to LumiNUS -> Files -> Student Submission -> Iteration 2.
 3. Each team should submit only **one** copy of the report. For multiple submissions received from the same team, we will mark the most recent one.
 4. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
-5. Demonstrate your solution during the consultation in Week 10 (e.g. on **Tue, 19 Oct**). You should use your own test cases during the demonstration. The test cases should illustrate the features you have added to the prototype, such as the ones related to procedures and with clauses.
-6. The latest commit tagged as `iter2` before the deadline in your repository will be reviewed and the comments will be sent to you.
-7. This iteration accounts for **10%** of the final grade. See [Section 3](#3-rough-marking-scheme) for the rough marking scheme.
+5. Demonstrate your solution during the consultation in Week 10. You should use your own test cases during the demonstration. The test cases should illustrate the features you have added to the prototype, such as the ones related to procedures and with clauses.
+6. You are to give an oral presentation in Week 10. This presentation will be SE-focused.
+7. The latest commit tagged as `iter2` before the deadline in your repository will be reviewed and the comments will be sent to you.
+8. This iteration accounts for **10%** of the final grade. See [Section 3](#3-rough-marking-scheme) for the rough marking scheme.
 
 **Late Submission Policy:**
 
 * Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 25)
-* We will **not** accept your report after **Tue, 19 Oct, 2pm**.
+* We will **not** accept your report after **22 Mar (Week 10 Tue), 2pm**.
 
 # 1. Suggested scope of the implementation in Iteration 2
 
@@ -184,9 +185,7 @@ attrCond : attrCompare ( ‘and’ attrCompare )\*
 
 attrCompare : ref ‘=’ ref
 
-ref : ‘”’ IDENT ‘”’ | INTEGER | attrRef | synonym
-
-//synonym must be of type ‘prog\_line’
+ref : ‘”’ IDENT ‘”’ | INTEGER | attrRef
 
 attrRef : synonym ‘.’ attrName
 
@@ -321,8 +320,7 @@ Note: Each student is graded **individually** for this component.
 
 # Iteration 3 Submission Instructions
 
-_Code Submission Deadline_: ~~Fri, 5 Nov, 11:59pm.~~ **Mon, 8 Nov, 9am.** <br/>
-_Report Submission Deadline_: **Mon, 8 Nov, 9am.**
+Submission Deadline_: **11 Apr (Week 13 Mon), 2pm**
 
 **Submission**:
 
@@ -339,9 +337,9 @@ _Report Submission Deadline_: **Mon, 8 Nov, 9am.**
 **Late Submission Policy:**
 
 * Penalty for **code** submission within 24 hours after the deadline: up to 6 points (~13% out of 45 points)
-* We will **not** accept your code after **Tue, 9 Nov, 9pm**. If you do not submit by then, **your score for Iteration 3 will be 0**.
+* We will **not** accept your code after **12 Apr (Week 13 Tue), 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**.
 * Penalty for **report** submission within 24 hours after the deadline: up to 3 points (~7% out of 45 points)
-* We will **not** accept your report after **Tue, 9 Nov, 9am**. If you do not submit by then, **your score for Iteration 3 will be 0**.
+* We will **not** accept your report after **12 Apr (Week 13 Tue), 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**.
 
 # 4. Scope of implementation in Iteration 3
 
@@ -356,14 +354,15 @@ Full SPA requirements as described in the [Full SPA requirement](../wiki/Full-(B
 * System testing for your full SPA
 * Extensions
 
+<!--
 ## 4.2 Extensions
 
 Students should implement and test in Iteration 3 the extensions of the SPA proposed in [Appendix B](#appendix-b-extension-definition), and **not the extension that the team proposed** in Iteration 2 report. Present the details in the report, and submit your code and test cases together with Iteration 3 of the SPA.
 
 Once the extension is implemented, your system should still follow (and work accordingly) to the main specification of the SPA. **Extensions should only add functionalities, not change functionalities.**
-
-## 4.3 Constraints
-Your solution must be scalable, therefore pre-computing Next*, Affects and Affects* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next*, Affects and Affects* on demand, during query evaluation.
+-->
+## 4.2 Constraints
+Your solution must be scalable, therefore pre-computing Next\*, Affects and Affects\* for all program statements and storing it is not acceptable. Design efficient algorithms to compute Next\*, Affects and Affects\* on demand, during query evaluation.
 
 The on-demand computation can be cached during the evaluation of a single query. However, caching across queries is NOT allowed.
 
@@ -385,14 +384,16 @@ Do not forget to update the write-up on the extensions and the documentation for
 
 Iteration 3 accounts for **45%** of the final grade.
 
-The maximum mark for Iteration 3 is **45** marks: **28** from AutoTester Evaluation (correctness & performance), **5** from Report, **2** from Code Review, **5** from Presentation and **5** from Extensions.
+The maximum mark for Iteration 3 is **45** marks: **20** from AutoTester Evaluation (correctness & performance), **10** from Report & Presentation, **15** from software engineering practices.
 
+<!--
 **(Updated on 22 Oct 2021)**
 Through the evaluation process for Iteration 2, we noticed that certain teams have blatant violations of SE principles in their code.
 
 One example of such is that some teams have written their PKB tables by duplicating the same code many times instead of using inheritance properly.
 
 Given the fact that CS3203 is an SE module, any teams found to have such violations in the code will be subjected to a penalty of up to 15 marks out (of 45 marks) in Iteration 3.
+-->
 
 (Weightage is subject to change without prior notice.)
 
@@ -414,12 +415,12 @@ The evaluation is based on whether there are unresolved issues from the previous
 
 The presentations are evaluated based on content (e.g., introduction, component-specific design and design decisions, testing) and style (e.g., presence, eye contact, look & feel of the slides, teamwork).
 
-## 6.5 Extensions
+<!--## 6.5 Extensions
 
 The extensions are evaluated based on the correctness of the implementation, testing, and the quality of the write-up in the report.
-You can only implement the extension based on [Appendix B: Extension Definition](#appendix-b-extension-definition).
+You can only implement the extension based on [Appendix B: Extension Definition](#appendix-b-extension-definition).-->
 
-## 6.6 Additional Notes
+## 6.5 Additional Notes
 
 * The marking process is not mark-for-mark but ranking-based.
 * Individual penalty/bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss such matters.
@@ -527,6 +528,7 @@ What to cover during the presentation:
 * Do NOT present things we already know from the Wiki page (e.g., what is SPA). You do not need to explain the design of every single component unless there is something special you want to tell us.
 * Basically, you should make use of the presentation to sell your SPA and convince us that your hard work this semester deserves a good grade. Therefore, concentrate mainly on your achievements and those special features of your SPA.
 
+<!--
 # Appendix B: Extension Definition
 
 **Inter-procedural Affects and Affects\***
@@ -740,3 +742,4 @@ procedure P {
 ```
 
 2. When traversing CFGBip up and down to answer queries with AffectsBip, be sure that you consider only valid control flow paths.
+-->
