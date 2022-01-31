@@ -18,7 +18,7 @@
 * [Design Abstractions](Basic-SPA-Design-Abstractions)
 * [Program Query Language (PQL)](Basic-SPA-Program-Query-Language)
     * [Example Queries](Basic-SPA-Example-Queries)
-* [Intended Behaviour & Format of Results](Basic-SPA-Intended-Behavior-and-Format-of-Results)
+* [Intended Behaviour & Format of Results](Basic-SPA-Intended-Behaviour-and-Format-of-Results)
 * [FAQ](Basic-SPA-Requirements-FAQ)
 
 **SPA Requirements - Advanced SPA**
