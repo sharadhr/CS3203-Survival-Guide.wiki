@@ -1,4 +1,8 @@
-# Using check-submission.py
+[Available Script](#available-script)
+[Installation & Setup](#installation--setup)
+[Using the Script](#using-the-script)
+
+# Available Script
 
 You may wish (optional, not mandatory) to run a `check-submission.py` to check if your submission adhered to the basic requirements of our guidelines.
 

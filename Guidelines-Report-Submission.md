@@ -1,3 +1,6 @@
+[Report Submission Guidelines](#report-submission-guidelines)
+[Report Format](#report-format)
+
 # Report Submission Guidelines
 
 Create a `.pdf` file named `TeamXX.pdf`, where `XX`is your team number.

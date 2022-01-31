@@ -37,7 +37,7 @@
 
 **Project Requirements - Guidelines**
 * [Code Submission Guidelines](Guidelines-Code-Submission)
-* [Report Submission Guidelines](Guidelines-Report-Submission-Guidelines)
+* [Report Submission Guidelines](Guidelines-Report-Submission)
 * [Submission Format Checker](Guidelines-Submission-Format-Checker)
 
 <!--

@@ -1,3 +1,7 @@
+* [Code Submission Guidelines](#code-submission-guidelines)
+* [Tagging Commits](#tagging-commits)
+* [Verifying Submission](#verifying-submission)
+
 # Code Submission Guidelines
 
 In your repository, ensure that you have the following folders / files:
