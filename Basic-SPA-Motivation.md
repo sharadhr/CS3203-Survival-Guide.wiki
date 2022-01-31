@@ -32,17 +32,16 @@ From the users' point of view, static analysis requires three actions:
 2. Enter queries
 3. View query results
 
-<!--TODO: Add links for design entities, design abstractions, AST, CFG, PQL, grammar-->
 # How It Works
 
 SPA works by:
-1. Analyzing a source program and extract relevant program design entities, program design abstractions, Abstract Syntax Tree (AST), and program Control Flow Graph (CFG)
+1. Analyzing a [source program](Basic-SPA-SIMPLE-Programming-Language) and extract relevant [program design entities](Basic-SPA-Design-Entities), [program design abstractions](Basic-SPA-Design-Abstractions), [Abstract Syntax Tree (AST)](Basic-SPA-Abstract-Syntax-Tree), and program Control Flow Graph (CFG)
 2. Storing the information in a PKB
-3. Providing the user with the means to ask queries written in a formal Program Query Language (PQL)
+3. Providing the user with the means to ask queries written in a formal [Program Query Language (PQL)](Basic-SPA-Program-Query-Language)
 4. Processing the PQL queries based on the information found in the PKB
 5. Returning the results to the user
 
-[Figure 1](#figure-1-spa-main-components) shows the SPA's main components:
+[Figure 1](#figure-1-spas-main-components) shows the SPA's main components:
 * The User Interface (UI) allows users to enter a source program written in SIMPLE.
 * The **Source Processor** parses the source program. It extracts information and stores the information in the **PKB**.
 * The UI also allows users to input PQL queries.

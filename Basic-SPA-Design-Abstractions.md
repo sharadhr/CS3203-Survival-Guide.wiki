@@ -7,7 +7,7 @@
 
 # Design Abstractions
 <!-- TODO: Fix links -->
-Program design abstractions are relationships among [program design entities](#33-program-design-entities).
+Program design abstractions are relationships among [program design entities](Basic-SPA-Design-Entities).
 
 In this section, we will use [Code 5](#code-5) to explain the design abstractions.
 For simplicity, procedures `main`, `readPoint` and `printResults` are excluded from statement numbering.
@@ -56,10 +56,10 @@ The table shows a summary of the design abstractions discussed in this section.
 
 | Design Abstraction                     | Relationship between            |
 |----------------------------------------|---------------------------------|
-|[Follows / Follows*](#a-followsfollows) |Statements                       |
-|[Parent / Parent*](#b-parentparent)     |Statements                       |
-|[Uses](#c-uses)                         |Statement/Procedure and Variable |
-|[Modifies](#d-modifies)                 |Statement/Procedure and Variable |
+|[Follows / Follows*](#follows--follows) |Statements                       |
+|[Parent / Parent*](#parent--parent)     |Statements                       |
+|[Uses](#uses)                           |Statement/Procedure and Variable |
+|[Modifies](#modifies)                   |Statement/Procedure and Variable |
 
 # Follows / Follows*
 

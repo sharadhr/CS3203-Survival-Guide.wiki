@@ -1,5 +1,5 @@
-[Report Submission Guidelines](#report-submission-guidelines)
-[Report Format](#report-format)
+* [Report Submission Guidelines](#report-submission-guidelines)
+* [Report Format](#report-format)
 
 # Report Submission Guidelines
 

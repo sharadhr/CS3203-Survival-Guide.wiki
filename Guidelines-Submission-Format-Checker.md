@@ -1,6 +1,6 @@
-[Available Script](#available-script)
-[Installation & Setup](#installation--setup)
-[Using the Script](#using-the-script)
+* [Available Script](#available-script)
+* [Installation & Setup](#installation--setup)
+* [Using the Script](#using-the-script)
 
 # Available Script
 
