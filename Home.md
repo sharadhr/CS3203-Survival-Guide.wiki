@@ -3,3 +3,5 @@ Welcome to the Wiki for CS3203 (AY21/22 Semester 2).
 In this Wiki, you will be able to find all the information / resources related to the CS3203 project.
 
 You are encouraged to post your comments on MSTeams if you have any questions / suggestions / issues with the Wiki (e.g. broken links) on any page.
+
+**Update on 1 Feb 2022**: In an effort to reduce redundancy and improved readability (i.e. adhering to DRY, SRC principles in the context of wiki :P), content related to Basic SPA requirements and Iteration 1 requirements have been reorganized. There is no change in scope of your project.
