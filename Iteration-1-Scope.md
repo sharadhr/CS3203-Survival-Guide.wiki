@@ -1,3 +1,8 @@
+* [General Requirements](#general-requirements)
+* [Source Processor](#source-processor)
+* [PKB](#pkb)
+* [Query Processing Subsystem](#query-processing-subsystem)
+
 # General Requirements
 You are to develop an SPA prototype which should allow you to enter a SIMPLE source program and PQL queries. The idea of the prototype is to let you see the main SPA components in simplified form.
 

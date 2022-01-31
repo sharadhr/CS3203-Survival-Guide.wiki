@@ -36,9 +36,9 @@
 * To be released in Week 7.
 
 **Project Requirements - Guidelines**
-* [Code Submission Guidelines](Code-Submission-Guidelines)
-* [Report Submission Guidelines](Report-Submission-Guidelines)
-* [Submission Format Checker](Submission-Format-Checker)
+* [Code Submission Guidelines](Guidelines-Code-Submission)
+* [Report Submission Guidelines](Guidelines-Report-Submission-Guidelines)
+* [Submission Format Checker](Guidelines-Submission-Format-Checker)
 
 <!--
 [**SPA requirements**](SPA-Requirements)

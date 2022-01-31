@@ -1,3 +1,8 @@
+* [Program Query Language (PQL)](#program-query-language-pql)
+* [Basic PQL](#basic-pql)
+* [Basic PQL Grammar](#basic-pql-grammar)
+* [Other Rules](#other-rules)
+
 # Program Query Language (PQL)
 
 PQL queries are expressed in terms of program design models (entities and abstractions).
@@ -96,8 +101,9 @@ const_value : INTEGER
 
 A syntactically valid query is semantically invalid if it violates rules that cannot be captured by the language rules.
 
-**The following are rules that cannot be captured by the grammar (non-exhaustive):**
+**The following are rules that cannot be captured by the grammar:**
 1. The first argument for Modifies and Uses cannot be `_`, as it is unclear whether `_` refers to a statement or procedure.
 2. `syn-assign` must be declared as a synonym of an assignment (design entity `assign`).
 3. A synonym name can only be declared once.
 4. All the synonyms used in clauses must be declared exactly once.
+5. The definition of the design abstractions used should be preserved in the query.

@@ -1,3 +1,9 @@
+* [Example Queries](#example-queries)
+* [Queries with no such-that and pattern clause](#queries-with-no-such-that-and-pattern-clause)
+* [Queries with one such-that clause](#queries-with-one-such-that-clause)
+* [Queries with one pattern clause](#queries-with-one-pattern-clause)
+* [Queries with one pattern clause and one such-that clause](#queries-with-one-pattern-clause-and-one-such-that-clause)
+
 # Example Queries
 In this section, we will use [Code 5](#code-5) to explain the design abstractions.
 For simplicity, procedures `main`, `readPoint` and `printResults` are excluded from statement numbering.

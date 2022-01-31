@@ -1,3 +1,7 @@
+* [Motivation](#motivation)
+* [Static Program Analyzer (SPA)](#static-program-analyzer-spa)
+* [How It Works](#how-it-works)
+
 # Motivation
 
 Some companies spend ~80% of software budgets on software maintenance. During software maintenance, programmers spend ~50% of the time understanding a program. Therefore, methods and tools that can ease program understanding can cut development costs substantially.

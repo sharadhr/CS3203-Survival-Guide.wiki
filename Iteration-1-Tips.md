@@ -1,3 +1,9 @@
+* [Discover Abstract APIs](#discover-abstract-apis)
+* [Suggested Iteration Phases](#suggested-iteration-phases)
+* [Testing](#testing)
+* [Checklist - Source Processor / PKB](#checklist---source-processor--pkb)
+* [Checklist - Query Processing Subsystem](#checklist---query-processing-subsystem)
+
 # Discover Abstract APIs
 
 Refer to [project report template appendix](../raw/main/report-template/report-template.docx).

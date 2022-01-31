@@ -1,3 +1,7 @@
+* [Deadlines](#deadlines)
+* [Marking Scheme](#marking-scheme)
+* [Bonus Credit](#bonus-credit)
+
 # Deadlines
 
 Code Submission Deadline: **21 Feb (Recess Mon), 2pm**

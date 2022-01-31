@@ -1,3 +1,10 @@
+* [SIMPLE Programming Language](#simple-programming-language)
+* [General Information](#general-information)
+* [Concrete Syntax Grammar (CSG)](#concrete-syntax-grammar-csg)
+* [Other Rules](#other-rules)
+* [Statement Numbers](#statement-numbers)
+* [Abstract Syntax Grammar (ASG)](#abstract-syntax-grammar-asg)
+
 # SIMPLE Programming Language
 
 The static analysis is done on a programming language called SIMPLE. It is designed for the purpose of experimenting with SPA techniques and allows students to complete the project in one semester. It is not a language for solving real programming problems. However, it contains all the basic constructs of a programming language for writing meaningful programs.

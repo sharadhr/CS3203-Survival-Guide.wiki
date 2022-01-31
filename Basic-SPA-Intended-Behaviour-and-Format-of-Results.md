@@ -1,3 +1,6 @@
+* [SPA Behaviour](#spa-behaviour)
+* [Format of Results](#format-of-results)
+
 # SPA Behaviour
 
 It is crucial to take note that SPA should not answer any queries if SPA detects an invalid source program (both syntactically and semantically).

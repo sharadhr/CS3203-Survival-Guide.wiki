@@ -1,3 +1,10 @@
+* [Design Abstractions](#design-abstractions)
+* [Basic Design Abstractions](#basic-design-abstractions)
+* [Follows / Follows*](#follows--follows)
+* [Parent / Parent*](#parent--parent)
+* [Uses](#uses)
+* [Modifies](#modifies)
+
 # Design Abstractions
 <!-- TODO: Fix links -->
 Program design abstractions are relationships among [program design entities](#33-program-design-entities).
