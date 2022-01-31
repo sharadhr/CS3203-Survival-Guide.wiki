@@ -1,4 +1,8 @@
-
+* SPA Correctness Grading](#spa-correctness-grading)
+* [SPA Efficiency Grading](#spa-efficiency-grading)
+<!-- report -->
+* [Other Notes](#other-notes)
+* [Individual Penalty / Bonus](#individual-penalty--bonus)
 
 # SPA Correctness Grading
 We will use AutoTester to test your submission. Ensure that your code is integrated correctly.
@@ -53,4 +57,6 @@ The grading process is not mark-for-mark but ranking-based.
 
 # Individual Penalty / Bonus
 
-Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss about such matters.
+Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions.
+
+Please let the teaching team know about such cases through the **peer review** which will be open right after each deadline. We will arrange a meeting with your team to discuss about such matters.

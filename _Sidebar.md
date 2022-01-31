@@ -39,6 +39,7 @@
 * [Code Submission Guidelines](Guidelines-Code-Submission)
 * [Report Submission Guidelines](Guidelines-Report-Submission)
 * [Submission Format Checker](Guidelines-Submission-Format-Checker)
+* [Grading Guidelines](Guidelines-Grading)
 
 <!--
 [**SPA requirements**](SPA-Requirements)
