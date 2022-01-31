@@ -1,4 +1,4 @@
-* SPA Correctness Grading](#spa-correctness-grading)
+* [SPA Correctness Grading](#spa-correctness-grading)
 * [SPA Efficiency Grading](#spa-efficiency-grading)
 <!-- report -->
 * [Other Notes](#other-notes)
