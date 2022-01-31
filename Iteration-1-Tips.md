@@ -56,6 +56,8 @@ For the source parser:
     * Query evaluation should not be allowed.
     * Production parsers perform error recovery which allows them to continue parsing after finding an error. Your parser does not have to do error recovery.
 
+3. Use the sample SIMPLE source code from [Downloads](Downloads) to verify that your parser is able to parse a relatively simple source code. Note that a successful parse does not guarantee its correctness.
+
 For generating VarTable:
 1. Write concrete VarTable APIs (a public interface for a class implementing VarTable), based on the abstract VarTable APIs.
 
