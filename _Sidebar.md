@@ -1,21 +1,52 @@
-<!-- TODO: change links with repository change -->
 [**Home**](.)
 
 [**Team Formation**](Team-Formation)
 
 [**Tools**](Tools)
-* [Downloads](Downloads)
-* [Windows Startup SPA Solution](Windows-Startup-SPA-Solution)
-* [Cross-platform Startup SPA Solution](Cross-platform-Startup-SPA-Solution)
-* [Autotester Integration and Testing](Autotester-Integration-and-Testing)
-* [Version Control System and Code Repository](Version-Control-System-and-Code-Repository)
-* [Guidelines on Continuous Integration](Guidelines-on-Continuous-Integration)
+* [Downloads](Tools-Downloads)
+* [Windows Startup SPA Solution](Tools-Windows-Startup-SPA-Solution)
+* [Cross-platform Startup SPA Solution](Tools-Cross-platform-Startup-SPA-Solution)
+* [Autotester Integration and Testing](Tools-Autotester-Integration-and-Testing)
+* [Version Control System and Code Repository](Tools-Version-Control-System-and-Code-Repository)
+* [Guidelines on Continuous Integration](Tools-Guidelines-on-Continuous-Integration)
 
+**SPA Requirements - Basic SPA**
+* [Motivation](Basic-SPA-Motivation)
+* [SIMPLE Programming Language](Basic-SPA-SIMPLE-Programming-Language)
+* [Abstract Syntax Tree](Basic-SPA-Abstract-Syntax-Tree)
+* [Design Entities](Basic-SPA-Design-Entities)
+* [Design Abstractions](Basic-SPA-Design-Abstractions)
+* [Program Query Language (PQL)](Basic-SPA-Program-Query-Language)
+    * [Example Queries](Basic-SPA-Example-Queries)
+* [Intended Behaviour & Format of Results](Basic-SPA-Intended-Behavior-and-Format-of-Results)
+* [FAQ](Basic-SPA-Requirements-FAQ)
+
+**SPA Requirements - Advanced SPA**
+* To be released in Week 6.
+
+**Project Requirements - Iteration 1**
+* [Scope](Iteration-1-Scope)
+* [Administrative Matters](Iteration-1-Administrative-Matters)
+* [Tips](Iteration-1-Tips)
+
+**Project Requirements - Iteration 2**
+* To be released in Week 7.
+
+**Project Requirements - Iteration 3**
+* To be released in Week 7.
+
+**Project Requirements - Guidelines**
+* [Code Submission Guidelines](Code-Submission-Guidelines)
+* [Report Submission Guidelines](Report-Submission-Guidelines)
+* [Submission Format Checker](Submission-Format-Checker)
+
+<!--
 [**SPA requirements**](SPA-Requirements)
 * [Basic SPA Requirements](Basic-SPA-Requirements)
 * [Basic SPA Requirements FAQ](Basic-SPA-Requirements-FAQ)
 <!--* [Full (Basic + Advanced) SPA requirements](Full-(Basic-and-Advanced)-SPA-requirements)-->
 
+<!--
 [**Project Requirements**](Project-Requirements)
 * [Project Iteration 1](Project-Iteration-1)
 <!--* [Project Iteration 2 and 3](Project-Iterations-2-and-3)-->
