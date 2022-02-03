@@ -60,8 +60,6 @@ With respect to [Code 5](#code-5), the results of evaluating the query are: `mai
 
 The order of the names of the procedures does not matter. Hence, another correct result is: `printResults, main, readPoint, computeCentroid`
 
-<br>
-
 **Q2. What are the variables in the program?**
 
 ```
