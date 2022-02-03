@@ -6,7 +6,7 @@
 
 # Example Queries
 
-In this section, we will use [Code 5](#code-5) to explain the design abstractions.
+In this section, we will use [Code 5](#code-5) to answer some queries.
 
 For simplicity, procedures `main`, `readPoint` and `printResults` are excluded from statement numbering.
 
