@@ -22,4 +22,4 @@ stmt s;
 Select BOOLEAN with "First" = s.stmt#
 ```
 
-Format of results previously discussed in [Basic SPA requirements](Basic-SPA-Intended-Behaviour-and-Format-of-Results#format-of-results) still holds.
+Otherwise, format of results previously discussed in [Basic SPA requirements](Basic-SPA-Intended-Behaviour-and-Format-of-Results#format-of-results) still holds.
