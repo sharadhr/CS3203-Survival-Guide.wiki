@@ -1,3 +1,9 @@
+* [Select Clause](#select-clause)
+* [Such-that Clauses](#such-that-clauses)
+* [Pattern Clauses](#pattern-clauses)
+* [With Clauses](#with-clauses)
+* [Multi-clause Queries](#multi-clause-queries)
+
 # Select Clause
 
 The Select clause can now specify the following results to be returned:
@@ -13,11 +19,11 @@ For BOOLEAN, the query reports `TRUE` if:
 
 `FALSE` otherwise.
 
-Queries should adhere to format of results introduced in [Basic SPA requirements](.) and [Advanced SPA requirements](.).
+Queries should adhere to format of results introduced in [Basic SPA requirements](Basic-SPA-Intended-Behaviour-and-Format-of-Results#format-of-results) and [Advanced SPA requirements](Advanced-SPA-Format-of-Results).
 
 # Such-that Clauses
 
-There are [new design abstractions](x) to be considered as discussed in previous sections.
+There are [new design abstractions](Advanced-SPA-More-Design-Abstractions) to be considered as discussed in previous sections.
 
 # Pattern Clauses
 

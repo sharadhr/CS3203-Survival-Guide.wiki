@@ -1,3 +1,8 @@
+* [Example Queries](#example-queries)
+* [Meaningful Queries](#meaningful-queries)
+* [Query Formation](#query-formation)
+* [Meaningless Queries](#meaningless-queries)
+
 # Example Queries
 
 In this section, we will use [Code 6](#code-6) to answer some queries.

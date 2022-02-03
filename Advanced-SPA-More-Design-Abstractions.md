@@ -1,3 +1,10 @@
+* [Design Abstractions](#design-abstractions)
+* [Advanced Design Abstractions](#advanced-design-abstractions)
+* [Calls / Calls*](#calls--calls)
+* [Next / Next*](#next--next)
+* [Affects](#affects)
+* [Affects*](#affects-1)
+
 # Design Abstractions
 
 In this section, we will use [Code 6](#code-6) to explain more design abstractions.
@@ -36,11 +43,11 @@ For simplicity, procedures `First` and `Third` are excluded from statement numbe
 
 The table shows a summary of the design abstractions discussed in this section.
 
-| Design Abstraction                      | Relationship between |
-|-----------------------------------------|----------------------|
-| [Calls / Calls*](#calls--calls)         | Procedures           |
-| [Next / Next*](#next--next)             | Statements           |
-| [Affects / Affects*](#affects--affects) | Assignments          |
+| Design Abstraction                           | Relationship between |
+|----------------------------------------------|----------------------|
+| [Calls / Calls*](#calls--calls)              | Procedures           |
+| [Next / Next*](#next--next)                  | Statements           |
+| [Affects](#affects) / [Affects*](#affects-1) | Assignments          |
 
 # Calls / Calls*
 
@@ -105,7 +112,7 @@ The following relationships are false (do not hold):
 * `Next* (5, 2)`
 
 **Notes:**
-* The `Next/*` relationship is determined by the [control flow](x), while `Follows/*` is determined by the structural location of a statement.
+* The `Next/*` relationship is determined by the [control flow](Advanced-SPA-Control-Flow-Graph), while `Follows/*` is determined by the [structural location](Basic-SPA-Abstract-Syntax-Tree) of a statement.
 
 * When discussing `Next/*` for container statements, the statement number refers to the evaluation of the conditional expression, rather than the whole body when discussing `Follows/*`.
 

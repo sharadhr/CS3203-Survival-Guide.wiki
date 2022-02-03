@@ -7,7 +7,8 @@ Basic blocks are formed of maximal program region with a single entry and single
 
 We only need to explicitly show control flows among basic blocks using directed edges. Directed edges in CFG show the possibility that program execution proceeds from the end of one region directly to the beginning of another.
 
-An example of CFG for [Code 6](#code-6) is shown in [Figure 5](#figure-5-cfg-for-procedure-second-in-code-6):
+An example of CFG for [Code 6](#code-6) is shown in [Figure 5](#figure-5-cfg-for-procedure-second-in-code-6).
+
 For simplicity, procedures `First` and `Third` are excluded from statement numbering.
 
 ##### Code 6

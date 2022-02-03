@@ -1,3 +1,7 @@
+* [Advanced PQL](#advanced-pql)
+* [Advanced PQL Grammar](#advanced-pql-grammar)
+* [Other Rules](#other-rules)
+
 # Advanced PQL
 
 Queries now contain:
@@ -13,7 +17,7 @@ Queries now contain:
 
 There is an implicit `and` operator between clauses. Query results must make sure that they satisfy all clauses.
 
-# Basic PQL Grammar
+# Advanced PQL Grammar
 
 A query written in PQL is syntactically valid if it follows all the defined language rules.
 
