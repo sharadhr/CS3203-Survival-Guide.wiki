@@ -134,5 +134,5 @@ In particular, a query will only have at most one such-that clause and one patte
 A query will not have:
 1. synonyms of procedure calls
 2. `Modifies` and `Uses` for procedures
-3. Expression matching in pattern clause (only constants and variables)
+3. Full expression matching in pattern clause (only constants and variables)
 4. Exact matching in pattern clause (only checking for existence of a particular constant or variable, or wildcard)
