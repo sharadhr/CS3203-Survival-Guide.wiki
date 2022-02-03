@@ -22,7 +22,7 @@ If your implementation does not return answers for a query after **5000ms**, we 
 Failed test cases will be discussed at your first consultation after the submission.
 
 # SPA Efficiency Grading
-We will consider the efficiency of your SPA only when your system is correct.
+In **Iteration 3** We will consider the efficiency of your SPA only when your system is correct.
 
 The following metrics are used to determine the efficiency of your system:
 
