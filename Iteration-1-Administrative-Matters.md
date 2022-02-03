@@ -34,4 +34,4 @@ Individual penalty / bonus is possible if someone in the team is making very lit
 
 For AY21/22 Semester 2, there is no bonus requirement for the project. We have re-balance the criteria to reward your effort in applying good software engineering practices.
 
-Since good SE practices do take additional effort and time, we have removed the bonus requirement, effectively reducing the project scope.
+Since good SE practices do take additional effort and time, we have removed any bonus requirement, effectively reducing the project scope.
