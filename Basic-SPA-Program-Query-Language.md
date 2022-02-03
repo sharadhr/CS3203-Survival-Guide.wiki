@@ -28,7 +28,7 @@ Basic queries contain:
 * At most one **such-that clause** that constrains the results in terms of relationships
 * At most one **pattern clause** that constrains results in terms of syntactic patterns
 
-Query results must make sure that they satisfy all clauses.
+There is an implicit `and` operator between clauses. Query results must make sure that they satisfy all clauses.
 
 # Basic PQL Grammar
 
@@ -101,7 +101,7 @@ const_value : INTEGER
 
 A syntactically valid query is semantically invalid if it violates rules that cannot be captured by the language rules.
 
-**The following are rules that cannot be captured by the grammar:**
+**The following are rules that cannot be captured by the grammar (non-exhaustive):**
 1. The first argument for Modifies and Uses cannot be `_`, as it is unclear whether `_` refers to a statement or procedure.
 2. `syn-assign` must be declared as a synonym of an assignment (design entity `assign`).
 3. A synonym name can only be declared once.
