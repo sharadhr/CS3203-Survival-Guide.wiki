@@ -4,7 +4,7 @@
 
 # Report Submission Guidelines
 
-Create a `.pdf` file named `TeamXX.pdf`, where `XX`is your team number.
+Create a `.pdf` file named `TeamXX.pdf`, where `XX` is your team number.
 
 In your report, ensure that you include your team number, and information (full name, matriculation no.) of your team members.
 
@@ -15,6 +15,25 @@ Each team should submit only **one** copy of the report. For multiple submission
 # Report Format
 
 There is a [Project Report Template](../raw/main/report-template/report-template.docx) that you can follow (subjected to changes).
+
+# Extension Proposal
+
+In **Iteration 2**, you are to propose and formally define an extension for SPA from any part of the specification (SIMPLE source code, design abstractions, PQL specification).
+
+Your extension proposal should cover:
+
+1. Definition of the extension
+
+2. Changes required to your existing system and its components
+    * Are there any new components that needs to be included in your system?
+    * Does any components need to undergo changes?
+
+3. Implementation details
+    * What are the data structures and algorithms necessary to implement the extension?
+
+4. Possible challenges to implementation and testing, and mitigation plans
+
+5. Benefits to SPA
 
 # Tips
 

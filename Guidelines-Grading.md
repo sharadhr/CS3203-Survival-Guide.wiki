@@ -35,7 +35,6 @@ The following metrics are used to determine the efficiency of your system:
 
 More information will be released in subsequent weeks.
 
-<!--
 # Report Grading
 
 The report will be graded in accordance to:
@@ -44,7 +43,8 @@ The report will be graded in accordance to:
 2. Design decisions considered and made
 
 3. Evidence of following good software engineering practices and principles
--->
+
+Specifically, it will be graded according to the [Project Report Template](../raw/main/report-template/report-template.docx).
 
 # Other Notes
 

@@ -1,0 +1,33 @@
+* [Deadlines](#deadlines)
+* [Marking Scheme](#marking-scheme)
+* [Bonus Credit](#bonus-credit)
+
+# Deadlines
+
+Code Submission Deadline: **11 Apr (Week 13 Mon), 2pm**
+* Penalty for late submission within 24 hours: **20% of the maximum score (i.e. 9% of your module grade)**
+* Submission after **12 Apr (Week 13 Tue), 2pm** will not be accepted, and no marks will be awarded.
+
+Report Submission Deadline: **11 Apr (Week 13 Mon), 2pm**
+* Penalty for late submission within 24 hours: **10% of the maximum score (i.e. 4.5% of your module grade)**
+* Submission after **12 Apr (Week 13 Tue), 2pm** will not be accepted, and no marks will be awarded.
+
+Final Presentation: **Week 13**, to be scheduled with your module coordinators.
+
+Do refer to:
+* [Code Submission Guidelines](Guidelines-Code-Submission)
+* [Report Submission Guidelines](Guidelines-Report-Submission)
+* [Final Presentation Guidelines](Guidelines-Final-Presentation)
+
+# Marking Scheme
+
+Iteration 3 accounts for **45%** of the final grade.
+* **20%**: Correctness & Efficiency based on AutoTester evaluation
+* **15%**: SWE practices used by team
+* **10%**: Report & Final Presentation
+
+Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions.
+- Please let the teaching team know about such cases through the peer review which will be open right after the deadline.
+- We will arrange a meeting with your team to discuss about such matters.
+
+**Weightage is subjected to change without prior notice.**

@@ -1,6 +1,6 @@
 # Code Demonstration Guidelines
 
-In Week 5, Week 8, and Week 10 (for Iteration 2), you are expected to give a demonstration of your system.
+In **Week 5, Week 8, and Week 10 (for Iteration 2)**, you are expected to give a demonstration of your system.
 
 For the demonstration, you are to prepare:
 
