@@ -39,6 +39,7 @@
 * [Code Submission Guidelines](Guidelines-Code-Submission)
     * [Submission Format Checker](Guidelines-Submission-Format-Checker)
 * [Report Submission Guidelines](Guidelines-Report-Submission)
+* [Code Demonstration Guidelines](Guidelines-Code-Demonstration)
 * [Grading Guidelines](Guidelines-Grading)
 
 <!--
