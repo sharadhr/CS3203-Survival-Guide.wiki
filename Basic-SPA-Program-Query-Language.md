@@ -105,6 +105,6 @@ A syntactically valid query is semantically invalid if it violates rules that ca
 1. The first argument for `Modifies` and `Uses` cannot be `_`, as it is unclear whether `_` refers to a statement or procedure.
 2. The synonyms used in the such-that clauses for the relationships should match the correct synonym of a design entity defined for the parameters.
     * E.g. For `Modifies(arg1, arg2)`, if `arg2` is a synonym, then `arg2` must be a variable synonym.
-2. `syn-assign` must be declared as a synonym of an assignment (design entity `assign`).
-3. A synonym name can only be declared once.
-4. All the synonyms used in clauses must be declared exactly once.
+3. `syn-assign` must be declared as a synonym of an assignment (design entity `assign`).
+4. A synonym name can only be declared once.
+5. All the synonyms used in clauses must be declared exactly once.
