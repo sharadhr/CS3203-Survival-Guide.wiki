@@ -123,12 +123,7 @@ attrRef : synonym '.' attrName
 A syntactically valid query is semantically invalid if it violates rules that cannot be captured by the language rules.
 
 **The following are rules that cannot be captured by the grammar (non-exhaustive):**
-1. The first argument for Modifies and Uses cannot be `_`, as it is unclear whether `_` refers to a statement or procedure.
-2. The synonyms used in the such-that clauses for the relationships should match the correct synonym of a design entity defined for the parameters.
-    * E.g. For `Modifies(arg1, arg2)`, if `arg2` is a synonym, then `arg2` must be a variable synonym.
-3. `syn-assign` must be declared as a synonym of an assignment (design entity `assign`).
-4. `syn-while` must be declared as a synonym of an while-statement (design entity `while`).
-5. `syn-if` must be declared as a synonym of an if-statement (design entity `if`).
-6. A synonym name can only be declared once.
-7. All the synonyms used in clauses must be declared exactly once.
-8. For `attrCompare`, the two `ref` comparison must be of the same type (both `NAME`, or both `INTEGER`) <!--TODO: This actually can be captured by the grammar.-->
+1. Rules stated in [Basic SPA requirements](Basic-SPA-Program-Query-Language#other-rules) still holds.
+2. `syn-while` must be declared as a synonym of an while-statement (design entity `while`).
+3. `syn-if` must be declared as a synonym of an if-statement (design entity `if`).
+4. For `attrCompare`, the two `ref` comparison must be of the same type (both `NAME`, or both `INTEGER`) <!--TODO: This actually can be captured by the grammar.-->
