@@ -141,6 +141,6 @@ You do not need to implement query evaluation for queries with:
 4. Exact matching in pattern clause
     * You only need to handle partial matching or wildcard
     * E.g. You do not need to handle `pattern a(_, "x")`
-    * E.g. You need to handle `pattern a(_, "x")` and `pattern a(_, _)`
+    * E.g. You need to handle `pattern a(_, _"x"_)` and `pattern a(_, _)`
 5. More than one such-that clauses
 6. More than one pattern clauses
