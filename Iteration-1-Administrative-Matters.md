@@ -14,7 +14,9 @@ Report Submission Deadline: **28 Feb (Week 7 Mon), 2pm**
 * Penalty for late submission within 24 hours: **10% of the maximum score (i.e. 1.5% of your module grade)**
 * Submission after **1 Mar (Week 7 Tue), 2pm** will not be accepted, and no marks will be awarded.
 
-Do refer to [Code Submission Guidelines](Guidelines-Code-Submission) and [Report Submission Guidelines](Guidelines-Report-Submission).
+Do refer to:
+* [Code Submission Guidelines](Guidelines-Code-Submission)
+* [Report Submission Guidelines](Guidelines-Report-Submission)
 
 # Marking Scheme
 

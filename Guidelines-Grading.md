@@ -1,6 +1,5 @@
 * [SPA Correctness Grading](#spa-correctness-grading)
 * [SPA Efficiency Grading](#spa-efficiency-grading)
-<!-- report -->
 * [Other Notes](#other-notes)
 * [Individual Penalty / Bonus](#individual-penalty--bonus)
 
@@ -22,7 +21,7 @@ If your implementation does not return answers for a query after **5000ms**, we 
 Failed test cases will be discussed at your first consultation after the submission.
 
 # SPA Efficiency Grading
-In **Iteration 3** We will consider the efficiency of your SPA only when your system is correct.
+In **Iteration 3**, we will consider the efficiency of your SPA only when your system is correct.
 
 The following metrics are used to determine the efficiency of your system:
 
