@@ -1,6 +1,5 @@
 * [Deadlines](#deadlines)
 * [Marking Scheme](#marking-scheme)
-* [Bonus Credit](#bonus-credit)
 
 # Deadlines
 
