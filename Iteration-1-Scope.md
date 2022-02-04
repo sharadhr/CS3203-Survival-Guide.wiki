@@ -134,6 +134,13 @@ In particular, a query will only have at most one such-that clause and one patte
 You do not need to implement query evaluation for queries with:
 1. synonyms of procedure calls
 2. `Modifies` and `Uses` for procedures
-3. Expression matching in pattern clause (only constants and variables)
-4. Exact matching in pattern clause (only checking for existence of a particular constant or variable, or wildcard)
-5. Multiple such-that and/or pattern clauses
+3. Expression matching with operators in pattern clause
+    * You only need to handle constant matching and variable matching
+    * E.g. You do not need to handle `pattern a(_, _"x + 1"_)`
+    * E.g. You have to handle `pattern a(_, _"x"_)` and `pattern a(_, _"1"_)`
+4. Exact matching in pattern clause
+    * You only need to handle partial matching or wildcard
+    * E.g. You do not need to handle `pattern a(_, "x")`
+    * E.g. You need to handle `pattern a(_, "x")` and `pattern a(_, _)`
+5. More than one such-that clauses
+6. More than one pattern clauses
