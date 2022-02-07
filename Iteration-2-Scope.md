@@ -59,7 +59,7 @@ design-entity : 'stmt' | 'read' | 'print' | 'call' | 'while' | 'if' | 'assign' |
 
 **Grammar rules:**
 ```
-select-cl : declaration* 'Select' result-cl ( suchthat-cl | pattern-cl | with-cl)
+select-cl : declaration* 'Select' result-cl ( suchthat-cl | pattern-cl | with-cl)*
 declaration : design-entity synonym (',' synonym)* ';'
 
 result-cl : tuple | 'BOOLEAN'
