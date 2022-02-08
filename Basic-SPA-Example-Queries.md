@@ -208,7 +208,7 @@ Answer: `none`
 
 **Q14:  Find assignments that are nested directly or indirectly in a while loop and modify the variable "count"**
 ```
-assign a; while w;_
+assign a; while w;
 Select a such that Parent* (w, a) pattern a ("count", _)
 ```
 or
