@@ -22,15 +22,12 @@
 * [FAQ](Basic-SPA-Requirements-FAQ)
 
 **SPA Requirements - Advanced SPA**
-<!--
 * [Control Flow Graph](Advanced-SPA-Control-Flow-Graph)
 * [Design Abstractions](Advanced-SPA-More-Design-Abstractions)
 * [PQL](Advanced-SPA-Program-Query-Language)
     * [Discussion](Advanced-SPA-PQL-Discussion)
     * [Example Queries](Advanced-SPA-Example-Queries)
 * [Format of Results](Advanced-SPA-Format-of-Results)
--->
-* To be released in Week 5.
 
 **Project Requirements - Iteration 1**
 * [Scope](Iteration-1-Scope)
