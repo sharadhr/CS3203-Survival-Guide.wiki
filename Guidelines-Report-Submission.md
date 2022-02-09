@@ -14,7 +14,8 @@ Each team should submit only **one** copy of the report. For multiple submission
 
 # Report Format
 
-There is a [Project Report Template](../raw/main/report-template/report-template.docx) that you can follow (subjected to changes).
+There is a [Project Report Template](../raw/main/report-template/report-template.docx) that you can follow.
+> Last updated: 9 Feb (Week 5 Wed)
 
 # Extension Proposal
 
