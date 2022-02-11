@@ -46,6 +46,10 @@ The report will be graded in accordance to:
 
 Specifically, it will be graded according to the [Project Report Template](../raw/main/report-template/report-template.docx).
 
+# Code Review
+
+Your code implementation will be reviewed according to the [Code Review Rubrics](../raw/main/code-review-rubrics/Code-Review-Rubrics.pdf).
+
 # Other Notes
 
 The grading process is not mark-for-mark but ranking-based.

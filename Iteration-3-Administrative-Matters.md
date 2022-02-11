@@ -23,6 +23,7 @@ Do refer to:
 Iteration 3 accounts for **45%** of the final grade.
 * **20%**: Correctness & Efficiency based on AutoTester evaluation
 * **15%**: SWE practices used by team
+    * Out of which, **10%** will be done via [Code Review](.)
 * **10%**: Report & Final Presentation
 
 Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions.
