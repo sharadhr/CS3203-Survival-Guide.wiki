@@ -21,7 +21,7 @@ Do refer to:
 # Marking Scheme
 
 Iteration 1 accounts for **15%** of the final grade.
-* **10%**: Correctness based on AutoTester evaluation
+* **10%**: [Correctness](Guidelines-Grading#spa-correctness-grading) based on AutoTester evaluation
 * **5%**: SWE practices used by team
     * Out of which, **3%** will be done via [Code Review](Guidelines-Grading#code-review)
 

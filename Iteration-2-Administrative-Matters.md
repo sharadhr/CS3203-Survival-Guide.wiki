@@ -28,7 +28,7 @@ Do refer to:
 # Marking Scheme
 
 Iteration 2 accounts for **10%** of the final grade.
-* **4 + 1%**: Report + Extension Proposal
+* **4 + 1%**: [Report](Guidelines-Grading#report-grading) + [Extension Proposal](Guidelines-Report-Submission#extension-proposal)
 * **5%**: Individually-graded Oral Presentation
 
 Having a code demonstration with insufficient quality will result in a penalty in Iteration 2. A quality code demonstration should demonstrate that the proposed scope is thoroughly implemented and well tested.

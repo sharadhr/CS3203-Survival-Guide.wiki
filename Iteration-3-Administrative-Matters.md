@@ -21,10 +21,10 @@ Do refer to:
 # Marking Scheme
 
 Iteration 3 accounts for **45%** of the final grade.
-* **20%**: Correctness & Efficiency based on AutoTester evaluation
+* **20%**: [Correctness](Guidelines-Grading#spa-correctness-grading) & [Efficiency](Guidelines-Grading#spa-efficiency-grading) based on AutoTester evaluation
 * **15%**: SWE practices used by team
     * Out of which, **10%** will be done via [Code Review](Guidelines-Grading#code-review)
-* **10%**: Report & Final Presentation
+* **10%**: [Report](Guidelines-Grading#report-grading) & Final Presentation
 
 Individual penalty / bonus is possible if someone in the team is making very little / a lot of contributions.
 - Please let the teaching team know about such cases through the peer review which will be open right after the deadline.
