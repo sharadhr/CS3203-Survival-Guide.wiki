@@ -23,7 +23,7 @@ Do refer to:
 Iteration 1 accounts for **15%** of the final grade.
 * **10%**: Correctness based on AutoTester evaluation
 * **5%**: SWE practices used by team
-    * Out of which, **3%** will be done via [Code Review](.)
+    * Out of which, **3%** will be done via [Code Review](Guidelines-Grading#code-review)
 
 Submitting a report with insufficient quality will result in a penalty in Iteration 1. A quality report should have all the report sections being filled up as required with a decent amount of effort, and it will be reviewed by your tutor so you can perfect your report in subsequent iterations.
 
