@@ -66,7 +66,7 @@ result-cl : tuple | 'BOOLEAN'
 tuple : elem | '<' elem ( ',' elem )* '>'
 
 
-suchthat-cl : 'such that' relCond
+suchthat-cl : 'such' 'that' relCond
 pattern-cl : 'pattern' patternCond
 with-cl : 'with' attrCond
 

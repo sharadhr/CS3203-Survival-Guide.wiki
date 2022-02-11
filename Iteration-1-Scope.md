@@ -107,7 +107,7 @@ declaration : design-entity synonym (',' synonym)* ';'
 design-entity : 'stmt' | 'read' | 'print' | 'while' | 'if' | 'assign' |
                 'variable' | 'constant' | 'procedure'
 
-suchthat-cl : 'such that' relRef
+suchthat-cl : 'such' 'that' relRef
 relRef : Follows | FollowsT | Parent | ParentT | UsesS | ModifiesS
 
 Follows : 'Follows' '(' stmtRef ',' stmtRef ')'
