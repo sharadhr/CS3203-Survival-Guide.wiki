@@ -61,7 +61,7 @@ Formally, AST nodes are labeled with values (procedure names, variable names, co
 21          cenX = cenX / count;
 22          cenY = cenY / count;
         }
-23      normSq = cenX \* cenX + cenY \* cenY;
+23      normSq = cenX * cenX + cenY * cenY;
     }
 ```
 

@@ -155,7 +155,7 @@ procedure p; variable v;
 Select p with p.procName = v.varName
 ```
 
-**Q14. Find statements that follow statement 10.**
+**Q14. Find statements that is followed by statement 10.**
 ```
 stmt s, s1;
 Select s.stmt# such that Follows* (s, s1) with s1.stmt#=10
@@ -174,7 +174,7 @@ assign a; while w; stmt s;
 Select a such that Parent* (w, a) and Next* (60, s) pattern a("x", _) with a.stmt# = s.stmt#
 ```
 
-**Q17. Find all while statements with "x" as a control variable**
+**Q17. Find all while statements with "x" as a control variable.**
 ```
 while w;
 Select w pattern w ("x", _)
@@ -206,10 +206,6 @@ Select a2 pattern a1 ("x", _) and a2 ("x", _"x"_)
 
 # Meaningless Queries
 SPA should be able to evaluate any syntactically and semantically valid query, even if some of these queries do not have meaning or make little sense.
-
-procedure p, q; assign a, a1; while w; variable v; stmt n1, n2;
-
-(the above declarations apply to all the queries below)
 
 **Q22. Is the value 12 equals to 12?**
 ```

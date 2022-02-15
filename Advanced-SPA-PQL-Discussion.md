@@ -32,7 +32,8 @@ There is now three types of pattern clauses:
 2. While pattern clauses
 3. If pattern clauses
 
-In while and if patterns, we are looking at matching control variable used in the conditional expression.
+In while and if patterns, we are looking at matching control variables.
+A control variable is a variable that is used in the conditional expression of a container statement.
 
 While pattern and if pattern has 2 arguments and 3 arguments within the parenthesis respectively.
 * Similar to assign pattern, the first argument within the parenthesis can only be:
@@ -60,8 +61,8 @@ The following queries will yield these answers:
 
 `if ifs; while w;`
 
-* `Select ifs pattern ifs(_,_,_)` will return `4`, as only stmt `4` is a if statement uses variable(s) in condition
-* `Select w pattern w(_,_)` will return `5` as only stmt 5 is a while statement uses variable(s) in condition
+* `Select ifs pattern ifs(_,_,_)` will return `4`, as only stmt `4` is a if statement uses variable(s) in conditional expression
+* `Select w pattern w(_,_)` will return `5` as only stmt 5 is a while statement uses variable(s) in conditional expression
 * `Select <ifs, v> pattern ifs(v,_,_)` will return `4 x`
 * `Select <w, v> pattern w(v,_)` will return `5 x, 5 y`
 
@@ -85,9 +86,9 @@ Note that a query can now contain any number of such-that, pattern and with clau
 * `and` can be used to connect clauses of the same type.
 
 The following queries are the same: `assign a; while w;`
-* `Select a such that Modifies (a, "x") and Parent* (w, a) and Next\* (1, a)`
-* `Select a such that Parent* (w, a) and Modifies (a, "x") such that Next\* (1, a)`
-* `Select a such that Next\* (1, a) such that Parent* (w, a) and Modifies (a, "x")`
+* `Select a such that Modifies (a, "x") and Parent* (w, a) and Next* (1, a)`
+* `Select a such that Parent* (w, a) and Modifies (a, "x") such that Next* (1, a)`
+* `Select a such that Next* (1, a) such that Parent* (w, a) and Modifies (a, "x")`
 
 The following queries are the same: `assign a; while w;`
 * `Select a pattern a ("x", _) such that Parent* (w, a) and Next* (1, a)`
