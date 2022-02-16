@@ -12,13 +12,13 @@ Within each relationship used in such-that clauses, there are a few arguments th
 Synonyms of design entities can appear as relationship arguments, and should match the design entity defined for the relationship.
 * E.g. For `Modifies(arg1, arg2)`, if `arg2` is a synonym, then `arg2` must be a variable synonym.
 
-Assign, read, print, if, while, call synonyms can appear in place of statement synonyms, and vice-versa, and the query will still be semantically valid. However, there may not be results for the synonyms that can fit the clause.
-* E.g. For `Parent(arg1, _)`, if `arg1` is a synonym, then `arg1` can be one of the following:
-    * statement synonym (which if & while statements can fit into the synonym)
-    * if or while synonym (which if or while statements can fit into the synonym respectively)
-    * assign, read, print or call synonyms (which no statements can fit into the synonym)
+Assign, read, print, if, while, call synonyms can appear in place of statement synonyms, and vice-versa, and the query will still be semantically valid. However, there may not be results for some relationships.
 
-  The usage of these synonyms is consistent with the definition of `Parent`.
+Using `Parent` as illustration:
+* E.g. For `Parent( w, _)`, where `w` is a while synonym: Semantically valid, and may have answers.
+* E.g. For `Parent( a, _)`, where `a` is a assign synonym: Semantically valid, but will not have any answers (since assignment is not a container statement).
+* E.g. For `Parent( proc, _), where `proc` is a procedure synonym: Semantically invalid because procedure synonym cannot be substituted as statement synonym.
+
 
 In addition, wildcard `_` can appear as relationship arguments.
 * The only exception would be for `Modifies(arg1, arg2)` and `Uses(arg1, arg2)`, where `arg1` cannot be `_`, as it leads to ambiguity whether `_` refers to a statement or procedure.
