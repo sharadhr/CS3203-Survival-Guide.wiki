@@ -13,9 +13,7 @@ Synonyms of design entities can appear as relationship arguments, and should mat
 * E.g. For `Modifies(arg1, arg2)`, if `arg2` is a synonym, then `arg2` must be a variable synonym.
 
 
-Assign, read, print, if, while, call synonyms can appear in place of statement synonyms, and vice-versa, and the query will still be semantically valid. However, there may not be results for some relationships.
-
-Using `Parent` as illustration:
+Assign, read, print, if, while, call synonyms can appear in place of statement synonyms, and vice-versa, and the query will still be semantically valid. However, there may not be results for some relationships. Let us use `Parent` as illustration:
 * E.g. For `Parent( w, _)`, where `w` is a while synonym: Semantically valid, and may have answers.
 * E.g. For `Parent( a, _)`, where `a` is a assign synonym: Semantically valid, but will not have any answers (since assignment is not a container statement).
 * E.g. For `Parent( proc, _)`, where `proc` is a procedure synonym: Semantically invalid because procedure synonym cannot be substituted as statement synonym.
