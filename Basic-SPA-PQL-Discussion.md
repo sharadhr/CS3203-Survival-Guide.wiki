@@ -1,7 +1,7 @@
-* [Relationships in such-that Clauses](#queries-with-one-pattern-clause)
+* [Relationships in Such-that Clauses](#queries-with-one-pattern-clause)
 * [Assign Pattern Clauses](#assign-pattern-clauses)
 
-# Relationships in such-that Clauses
+# Relationships in Such-that Clauses
 There are [relationships (design abstractions)](Basic-SPA-Design-Abstractions) to be considered.
 
 Within each relationship used in such-that clauses, there are a few arguments that are allowed in each relationship.
