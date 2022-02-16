@@ -17,7 +17,7 @@ Assign, read, print, if, while, call synonyms can appear in place of statement s
 Using `Parent` as illustration:
 * E.g. For `Parent( w, _)`, where `w` is a while synonym: Semantically valid, and may have answers.
 * E.g. For `Parent( a, _)`, where `a` is a assign synonym: Semantically valid, but will not have any answers (since assignment is not a container statement).
-* E.g. For `Parent( proc, _), where `proc` is a procedure synonym: Semantically invalid because procedure synonym cannot be substituted as statement synonym.
+* E.g. For `Parent( proc, _)`, where `proc` is a procedure synonym: Semantically invalid because procedure synonym cannot be substituted as statement synonym.
 
 
 In addition, wildcard `_` can appear as relationship arguments.
