@@ -17,6 +17,7 @@
 * [Design Entities](Basic-SPA-Design-Entities)
 * [Design Abstractions](Basic-SPA-Design-Abstractions)
 * [Program Query Language (PQL)](Basic-SPA-Program-Query-Language)
+    * [Discussion](Basic-SPA-PQL-Discussion)
     * [Example Queries](Basic-SPA-Example-Queries)
 * [Intended Behaviour & Format of Results](Basic-SPA-Intended-Behaviour-and-Format-of-Results)
 * [FAQ](Basic-SPA-Requirements-FAQ)
