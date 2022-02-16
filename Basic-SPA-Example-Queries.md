@@ -115,43 +115,6 @@ Answer: `5`
 
 # Queries with one pattern clause
 
-You may want to find all places in you code that match a code pattern. In such cases you can use pattern clause in a PQL query. The pattern clause for expressions comprises of a synonym name of type variable, the pattern for the left hand side (LHS) of the expression, and the pattern for the right hand side (RHS) of the expression. LHS can be an exact match (a variable name between double quotes), a synonym of type variable, or anything/unrestricted (represented using `_`).  RHS can be an exact match (expression between double quotes), a partial match (subexpression between double quotes surrounded by `_`), or anything/unrestricted (represented using `_`).
-
-Assuming your SIMPLE source code contains only one procedure with only one assignment (stmt# 1):
-
-`1. x = v + x * y + z * t`
-
-Which of the following patterns match this assignment statement?
-
-`assign a;`
-
-| PQL query                                          | Returns| Explanation                                                       |
-|----------------------------------------------------|--------|-------------------------------------------------------------------|
-| `Select a pattern a ( _ , "v + x * y + z * t")`    | `1`    | Exact pattern match                                               |
-| `Select a pattern a ( _ , "v")`                    | `none` | stmt #1 contains other expression terms other than `v`            |
-| `Select a pattern a ( _ , _"v"_)`                  | `1`    | stmt #1 contains `v` as part of the expression on the RHS         |
-| `Select a pattern a ( _ , _"x*y"_)`                | `1`    | stmt #1 contains `x*y` as a term on the RHS                       |
-| `Select a pattern a ( _ , _"v+x"_)`                | `none` | stmt #1 does not contain `v+x` as a sub-expression on the RHS     |
-| `Select a pattern a ( _ , _"v+x*y"_)`              | `1`    | stmt #1 contains `v+x*y` as a sub-expression on the RHS           |
-| `Select a pattern a ( _ , _"y+z*t"_)`              | `none` | stmt #1 does not contain `y+z*t` as a sub-expression on the RHS   |
-| `Select a pattern a ( _, _"x * y + z * t"_)`       | `none` | stmt #1 does not contain `x*y+z*t` as a sub-expression on the RHS |
-| `Select a pattern a ( _ , _"v + x * y + z * t"_)`  | `1`    | stmt #1 contains `v+x*y+z*t` as a sub-expression on the RHS       |
-
-All sub-expressions in pattern matching an expression are sub-trees in the AST.
-
-As such, all subexpressions for stmt# 1 are:
-
-* `x`, `y`, `z`, `t`, `v`
-* `v`, `x * y`, `z * t`,
-* `v + x * y`,
-* `v + x * y + z * t`
-
-Another way to identify a sub-expression is to use brackets, and every bracket is a sub-expression:
-
-`1. x = (((v) + ((x) * (y))) + ((z) * (t)))`
-
-Do not forget that expression in SIMPLE are left-associative.
-
 With reference to [Code 5](#code-5), the following questions can be translated into PQL queries:
 
 **Q9. Find assignments that contain expression count + 1 on the right hand side**
