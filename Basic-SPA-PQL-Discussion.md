@@ -12,6 +12,7 @@ Within each relationship used in such-that clauses, there are a few arguments th
 Synonyms of design entities can appear as relationship arguments, and should match the design entity defined for the relationship.
 * E.g. For `Modifies(arg1, arg2)`, if `arg2` is a synonym, then `arg2` must be a variable synonym.
 
+
 Assign, read, print, if, while, call synonyms can appear in place of statement synonyms, and vice-versa, and the query will still be semantically valid. However, there may not be results for some relationships.
 
 Using `Parent` as illustration:
@@ -23,12 +24,15 @@ Using `Parent` as illustration:
 In addition, wildcard `_` can appear as relationship arguments.
 * The only exception would be for `Modifies(arg1, arg2)` and `Uses(arg1, arg2)`, where `arg1` cannot be `_`, as it leads to ambiguity whether `_` refers to a statement or procedure.
 
+
 A character string in quotes (e.g., `"xyz"`) can appear as relationship arguments if an instance of the design entity can be identified by that string.
 * E.g. For `Modifies(arg1, arg2)`, if `arg1` is `"xyz"`, then it will be interpreted as a procedure.
 * E.g. Similarly, for `Modifies(arg1, arg2)`, if `arg2` is `"xyz"`, then it will be interpreted as a variable.
 
+
 An integer (e.g. `23`) can also appear as relationship arguments if an instance of the design entity can be identified by the integer.
 * E.g. For `Modifies(arg1, arg2)`, if `arg1` is `23`, then it will be interpreted as a statement.
+
 
 Do refer to [example queries with one such-that clause](Basic-SPA-Example-Queries#queries-with-one-such-that-clause).
 
