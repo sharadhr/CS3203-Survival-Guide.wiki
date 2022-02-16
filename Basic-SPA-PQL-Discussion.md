@@ -1,3 +1,6 @@
+* [Relationships in such-that Clauses](#queries-with-one-pattern-clause)
+* [Assign Pattern Clauses](#assign-pattern-clauses)
+
 # Relationships in such-that Clauses
 There are [relationships (design abstractions)](Basic-SPA-Design-Abstractions) to be considered.
 
