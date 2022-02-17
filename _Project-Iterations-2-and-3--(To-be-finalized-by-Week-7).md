@@ -78,7 +78,7 @@ _Deadline_: **21 Mar (Week 10 Mon), 2pm**
 
 
 
-# 1. Suggested scope of the implementation in Iteration 2
+# 1. Suggested implementation scope
 
 In this iteration, your team will choose a subset of the [Full SPA requirement](../wiki/Full-(Basic---Advanced)-SPA-requirements) to implement.
 The following subsections are some of the recommendations that your team can take.
