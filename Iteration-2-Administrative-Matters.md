@@ -23,7 +23,7 @@ Do refer to:
 * [Report Submission Guidelines](Guidelines-Report-Submission)
 * [Code Submission Guidelines](Guidelines-Code-Submission)
 * [Code Demonstration Guidelines](Guidelines-Code-Demonstration)
-* [Oral Presentation Guidelines](Guidelines-Oral-Presentation)
+* Oral Presentation Guidelines (to be released by week 7)
 
 # Marking Scheme
 
