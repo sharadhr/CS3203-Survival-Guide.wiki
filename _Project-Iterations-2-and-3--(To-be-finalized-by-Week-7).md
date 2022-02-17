@@ -369,9 +369,9 @@ Do not forget to update the write-up on the extensions and the documentation for
 
 Iteration 3 accounts for **45%** of the final grade.
 
-The maximum mark for Iteration 3 is **45** marks: **20** from AutoTester Evaluation (correctness & performance), **10** from Report & Presentation, **15** from software engineering practices.
+The maximum mark for Iteration 3 is **45** marks: **20** from AutoTester Evaluation (correctness), **10** from Report & Presentation, **10** from software engineering practices and **5** from efficiency.
 
-<!--
+
 **(Updated on 22 Oct 2021)**
 Through the evaluation process for Iteration 2, we noticed that certain teams have blatant violations of SE principles in their code.
 
@@ -384,7 +384,7 @@ Given the fact that CS3203 is an SE module, any teams found to have such violati
 
 ## 6.1 AutoTester Evaluation
 
-All submissions are evaluated by AutoTester with a long (~500 lines) and complicated source program with ~500 (mostly valid) queries.
+All submissions are evaluated by AutoTester with a long (~500 lines) and complicated source program with ~500 (mostly valid) queries. Each query should be completed under *5000ms*.
 
 The failed test cases are analyzed in the same way as Iteration 1.
 
@@ -392,13 +392,23 @@ The failed test cases are analyzed in the same way as Iteration 1.
 
 The reports are marked based on the same criteria as Iteration 2.
 
-## 6.3 Code Review
-
-The evaluation is based on whether there are unresolved issues from the previous iterations and whether there are new issues identified in Iteration 3.
-
-## 6.4 Presentation
+## 6.3 Presentation
 
 The presentations are evaluated based on content (e.g., introduction, component-specific design and design decisions, testing) and style (e.g., presence, eye contact, look & feel of the slides, teamwork).
+
+## 6.4 Code Review
+
+Your code base is evaluated with the same rubric as Iteration 1. Major violation and long running violation (i.e. issue identified in iteration 1 but still persists in iteration 3) will carry heavier penalty.
+
+## 6.5 Efficiency
+
+This is a *new evaluation category* that looks at optimization of your SPA system. The key idea is to award careful implementation of optimization strategy, while balancing the different trade-offs. 
+
+We will capture the 3 efficiency metrics: query evaluation time, pre-computation time and total memory usage of your SPA system. For each metric, the performance of the whole class is ranked and grouped into 4 ratings (Amazing, Good, Decent, Meh) with corresponding marks of (4, 2, 1, 0) respectively. Your efficiency score is then computed as min( sum of performance of 3 metrics, 5). For example, if your team received (Good), (Decent), (Meh) rating for  query evaluation time, pre-computation time and total memory usage respectively, you will get 2 + 1 + 0 = 3 marks out of 5 for efficiency. 
+
+The evaluation is designed to encourage a strong performance in one category and decent performance in others. Note that the *tentative* distribution of the rating is (15%, 40%, 35%, 10%), i.e. top 15% will receive an "Amazing" rating, while the bottom 10% received a "meh". This distribution *will be adjusted based on the actual performance of the class*.
+
+Also, to discourage "premature optimization" at the expense of functionality, your team will only be considered for efficiency *if your SPA get 75% or more of the queries correct*. Again, please note that the threshold of 75% is *tentative* and will be adjusted with the cohort performance.
 
 <!--## 6.5 Extensions
 
