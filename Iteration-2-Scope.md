@@ -8,7 +8,7 @@
 You are to revise your SPA prototype implemented in Iteration 1, and extend some features documented in the SPA requirements.
 
 Your team will **complete the Basic SPA requirements**, and decide on a **subset of the Advanced SPA requirement** to implement.
-* The following sections are just some of the recommendations that your team can take.
+* The sections [Source Processor](#source-processor), [PKB](#pkb), [Query Processing Subsystem](#query-processing-subsystem) are just some of the recommendations that your team can take.
 * The scope for this iteration can be adjusted, so please use the weekly consultations to discuss your plans with your consultation.
 
 General requirements stated in [Iteration 1 Scope](Iteration-1-Scope) still holds.
