@@ -304,7 +304,7 @@ Note: Each student is graded **individually** for this component.
 * There will be no individual penalty / bonus for this Iteration. Nevertheless, please report to the teaching team as soon as possible if someone in the team is making very little contributions. Do take note it is important to work things out with these members so that they could catch up on contributions. Otherwise, the whole team might suffer (e.g., internal conflicts, lack of manpower).
 * If you need another code review similar to Iteration 1, please contact your consultation tutor. It will be counted towards your marks for Iteration 3 so please remember to address the comments by then.
 
-**Submission:**
+# 4. Submission
 
 1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members.**
 2. Submit Report to LumiNUS -> Files -> Student Submission -> Iteration 2.
@@ -324,24 +324,7 @@ Note: Each student is graded **individually** for this component.
 
 Submission Deadline_: **11 Apr (Week 13 Mon), 2pm**
 
-**Submission**:
 
-1. **Code**: There should be a folder named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file which should include **the team number**, as well as **the full names, email addresses of the team members.** (We may need to contact you during testing.) It should also contain a Visual Studio 2019 Solution with all your code (integrated with AutoTester) that we will build, run and test. Include here the code for the extensions.
-2. **Test Cases**: There should be a folder named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should cover full (basic + advanced) SPA requirements.
-3. Both the Code and Test Cases folders should be in another folder named **Team\<XX\>**.
-4. Tag the commit with the folder mentioned above in your repo as `iter3` before the deadline. Detailed guidelines for Code Submission are given in [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-final-presentation).
-5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Report)**.
-6. Each team should make only one code submission and one report submission. For multiple submissions received from the same team, we will mark the most recent one.
-7. Your code submission will be reviewed and graded. The grade for this code review counts towards the final grade.
-8. You are required to give a final presentation after the Iteration 3 submission. See [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-final-presentation) for guidelines. A schedule will be posted in LumiNUS one week before.
-9. This iteration accounts for 45% of the final grade. See [**Section 6**](#6-rough-marking-scheme) below for details.
-
-**Late Submission Policy:**
-
-* Penalty for **code** submission within 24 hours after the deadline: up to 6 points (~13% out of 45 points)
-* We will **not** accept your code after **12 Apr (Week 13 Tue), 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**.
-* Penalty for **report** submission within 24 hours after the deadline: up to 3 points (~7% out of 45 points)
-* We will **not** accept your report after **12 Apr (Week 13 Tue), 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**.
 
 # 4. Scope of implementation in Iteration 3
 
@@ -426,6 +409,25 @@ You can only implement the extension based on [Appendix B: Extension Definition]
 
 * The marking process is not mark-for-mark but ranking-based.
 * Individual penalty/bonus is possible if someone in the team is making very little / a lot of contributions. Please let the teaching team know about such cases through the Peer Review which will be open right after the deadline. We will arrange a meeting with your team to discuss such matters.
+
+# 7. Submission:
+
+1. **Code**: There should be a folder named **Code\<XX\>**, where \<XX\> is your team number. It should contain a README file which should include **the team number**, as well as **the full names, email addresses of the team members.** (We may need to contact you during testing.) It should also contain a Visual Studio 2019 Solution with all your code (integrated with AutoTester) that we will build, run and test. Include here the code for the extensions.
+2. **Test Cases**: There should be a folder named "Tests\<XX\>", where \<XX\> is your team number. It should contain all your system acceptance test cases for at least **THREE** SIMPLE programs. For each SIMPLE program, the test cases should cover full (basic + advanced) SPA requirements.
+3. Both the Code and Test Cases folders should be in another folder named **Team\<XX\>**.
+4. Tag the commit with the folder mentioned above in your repo as `iter3` before the deadline. Detailed guidelines for Code Submission are given in [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-final-presentation).
+5. **Report**: Create a PDF file, named Team\<XX\>.pdf, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members. **Submit the PDF file via LumiNUS: **LumiNUS -> CS3203 -> Files -> Student Submission -> Iteration 3 (Report)**.
+6. Each team should make only one code submission and one report submission. For multiple submissions received from the same team, we will mark the most recent one.
+7. Your code submission will be reviewed and graded. The grade for this code review counts towards the final grade.
+8. You are required to give a final presentation after the Iteration 3 submission. See [**Appendix A**](#appendix-a-guidelines-for-code-submission-and-final-presentation) for guidelines. A schedule will be posted in LumiNUS one week before.
+9. This iteration accounts for 45% of the final grade. See [**Section 6**](#6-rough-marking-scheme) below for details.
+
+**Late Submission Policy:**
+
+* Penalty for **code** submission within 24 hours after the deadline: up to 6 points (~13% out of 45 points)
+* We will **not** accept your code after **12 Apr (Week 13 Tue), 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**.
+* Penalty for **report** submission within 24 hours after the deadline: up to 3 points (~7% out of 45 points)
+* We will **not** accept your report after **12 Apr (Week 13 Tue), 2pm**. If you do not submit by then, **your score for Iteration 3 will be 0**.
 
 # Appendix A: Guidelines for Code Submission and Final Presentation
 
