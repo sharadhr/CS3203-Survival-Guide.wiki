@@ -80,7 +80,7 @@ _Deadline_: **21 Mar (Week 10 Mon), 2pm**
 
 # 1. Suggested implementation scope
 
-In this iteration, your team will choose a subset of the [Full SPA requirement](../wiki/Full-(Basic---Advanced)-SPA-requirements) to implement.
+In this iteration, your team should complete the [Basic SPA](link) and a *subset* of [Advanced SPA] (link) requirements.
 The following subsections are some of the recommendations that your team can take.
 
 ## 1.1 Parsing source language SIMPLE
