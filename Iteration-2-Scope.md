@@ -33,7 +33,7 @@ The PKB should also store information on the following design abstractions:
 * `Modifies` for statements and procedures
 * `Uses` for statements and procedures
 * `Calls/Calls*`
-* `Next/Next*`
+* `Next`
 
 # Query Processing Subsystem
 
