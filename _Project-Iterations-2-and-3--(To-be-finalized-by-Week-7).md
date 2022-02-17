@@ -72,25 +72,11 @@ Here is a list of suggested activities for this revision stage:
 
 * Remark: In BQE you do not consider optimizations by means of changing the evaluation order of query clauses/conditions.
 
-# Iteration 2 Submission Instructions
+# Iteration 2 
 
 _Deadline_: **21 Mar (Week 10 Mon), 2pm**                      
 
-**Submission:**
 
-1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members.**
-2. Submit Report to LumiNUS -> Files -> Student Submission -> Iteration 2.
-3. Each team should submit only **one** copy of the report. For multiple submissions received from the same team, we will mark the most recent one.
-4. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
-5. Demonstrate your solution during the consultation in Week 10. You should use your own test cases during the demonstration. The test cases should illustrate the features you have added to the prototype, such as the ones related to procedures and with clauses.
-6. You are to give an oral presentation in Week 10. This presentation will be SE-focused.
-7. The latest commit tagged as `iter2` before the deadline in your repository will be reviewed and the comments will be sent to you.
-8. This iteration accounts for **10%** of the final grade. See [Section 3](#3-rough-marking-scheme) for the rough marking scheme.
-
-**Late Submission Policy:**
-
-* Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 25)
-* We will **not** accept your report after **22 Mar (Week 10 Tue), 2pm**.
 
 # 1. Suggested scope of the implementation in Iteration 2
 
@@ -317,6 +303,22 @@ Note: Each student is graded **individually** for this component.
 * Once again, the marking process is not mark-for-mark but ranking-based.
 * There will be no individual penalty / bonus for this Iteration. Nevertheless, please report to the teaching team as soon as possible if someone in the team is making very little contributions. Do take note it is important to work things out with these members so that they could catch up on contributions. Otherwise, the whole team might suffer (e.g., internal conflicts, lack of manpower).
 * If you need another code review similar to Iteration 1, please contact your consultation tutor. It will be counted towards your marks for Iteration 3 so please remember to address the comments by then.
+
+**Submission:**
+
+1. **Report**: Create a PDF file, named **Team\<XX\>.pdf**, where \<XX\> is your team number. The PDF file should include **the team number**, as well as **the full names, and student number of the team members.**
+2. Submit Report to LumiNUS -> Files -> Student Submission -> Iteration 2.
+3. Each team should submit only **one** copy of the report. For multiple submissions received from the same team, we will mark the most recent one.
+4. You are strongly advised to **carefully read all sections** of this document to understand the requirements. When in doubt, contact the teaching team as soon as possible for clarifications.
+5. Demonstrate your solution during the consultation in Week 10. You should use your own test cases during the demonstration. The test cases should illustrate the features you have added to the prototype, such as the ones related to procedures and with clauses.
+6. You are to give an oral presentation in Week 10. This presentation will be SE-focused.
+7. The latest commit tagged as `iter2` before the deadline in your repository will be reviewed and the comments will be sent to you.
+8. This iteration accounts for **10%** of the final grade. See [Section 3](#3-rough-marking-scheme) for the rough marking scheme.
+
+**Late Submission Policy:**
+
+* Penalty for **report** submission within 24 hours after the deadline: 5 points (out of 25)
+* We will **not** accept your report after **22 Mar (Week 10 Tue), 2pm**.
 
 # Iteration 3 Submission Instructions
 
