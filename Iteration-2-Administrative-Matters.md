@@ -17,7 +17,7 @@ Code Demonstration: **Week 10 Consultation**
 * Delays to code demonstration will be allowed on case-by-case basis, with or without penalty.
 * Demonstration can be done on a branch/commit separate from the tagged commit.
 
-Oral Presentation: **Week 9 and 10**, to be scheduled with your module coordinators.
+Oral Presentation: **Week 9 to Week 10**, to be scheduled with your module coordinators.
 
 Do refer to:
 * [Report Submission Guidelines](Guidelines-Report-Submission)
