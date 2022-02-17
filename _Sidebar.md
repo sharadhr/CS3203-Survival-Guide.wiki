@@ -36,10 +36,13 @@
 * [Tips](Iteration-1-Tips)
 
 **Project Requirements - Iteration 2**
-* To be released in Week 7.
+* [Scope](Iteration-2-Scope)
+* [Administrative Matters](Iteration-2-Administrative-Matters)
+* [Tips](Iteration-2-Tips)
 
 **Project Requirements - Iteration 3**
-* To be released in Week 7.
+* [Scope](Iteration-3-Scope)
+* [Administrative Matters](Iteration-3-Administrative-Matters)
 
 **Project Requirements - Guidelines**
 * [Code Submission Guidelines](Guidelines-Code-Submission)
