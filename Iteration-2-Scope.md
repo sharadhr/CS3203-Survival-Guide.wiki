@@ -6,7 +6,7 @@
 # General Requirements
 You are to revise your SPA prototype implemented in Iteration 1, and extend some features documented in the SPA requirements.
 
-Your team will **decide on a subset of the Full (Basic + Advanced) SPA requirement** to implement.
+Your team will **complete Basic SPA requirements, and decide on a subset of the Advanced SPA requirement** to implement.
 * The following sections are just some of the recommendations that your team can take.
 * The scope for this iteration can be adjusted, so please use the weekly consultations to discuss your plans with your consultation.
 
