@@ -1,4 +1,5 @@
 * [General Requirements](#general-requirements)
+* [Constraints on Program Design Abstractions](#constraints-on-program-design-abstractions)
 * [Source Processor](#source-processor)
 * [PKB](#pkb)
 * [Query Processing Subsystem](#query-processing-subsystem)
@@ -12,11 +13,10 @@ Your team will **complete the Basic SPA requirements**, and decide on a **subset
 
 General requirements stated in [Iteration 1 Scope](Iteration-1-Scope) still holds.
 
-## Restriction on Program Design Abstraction
+# Constraints on Program Design Abstractions
 
-You are *not allowed* to pre-compute the program design abstractions Next*, Affect and Affect* during parsing time, i.e. these relationship must be calculated *on the fly* during query evaluation. 
-
-Note that you can cache computed results during the evaluation of a *single query*, i.e. calculated result can be used *between clauses* of the same query. The cache(s) should be *cleared after each query*.
+You are **not allowed** to pre-compute the program design abstractions `Next*`, `Affects` and `Affects*` during parsing time, i.e. these relationship must be calculated **on the fly** during query evaluation. 
+* Note that you can cache computed results during the evaluation of a **single query**, i.e. computed result can be used **between clauses** of the same query. The cache(s) should be **cleared after each query**.
 
 
 # Source Processor
