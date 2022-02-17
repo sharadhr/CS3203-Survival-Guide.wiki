@@ -30,7 +30,7 @@ You have completed Iteration 1 (Prototype), which covers a subset of the basic S
 
 In Iterations 2 and 3, you are to extend the SPA system from the previous iteration until it covers the full (i.e., basic + advanced) set of SPA requirements as described in the Wiki page of full SPA Requirements. At the end of each iteration, your system should be fully operational and can be tested against (at least a subset of) the SPA requirements.
 
-In addition, you are required to define and implement some extensions of the specification.
+~~In addition, you are required to define and implement some extensions of the specification.~~
 
 The scope provided in this document for each iteration can be adjusted. Please use the opportunity of weekly consultations to discuss your plans with your consultation tutor.
 
