@@ -56,7 +56,7 @@ Here is a list of suggested activities for this revision stage:
 
 2. Revise your abstract APIs (if appropriate) and concrete APIs
 
-3. Revise your coding standards.
+3. Refactor your code base using iteration 1's code review feedback where appropriate.
 
 4. Propose and compare at least two alternative design decisions for each of the following:
 
