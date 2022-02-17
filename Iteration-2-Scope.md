@@ -6,11 +6,18 @@
 # General Requirements
 You are to revise your SPA prototype implemented in Iteration 1, and extend some features documented in the SPA requirements.
 
-Your team will **complete Basic SPA requirements, and decide on a subset of the Advanced SPA requirement** to implement.
+Your team will **complete the Basic SPA requirements**, and decide on a **subset of the Advanced SPA requirement** to implement.
 * The following sections are just some of the recommendations that your team can take.
 * The scope for this iteration can be adjusted, so please use the weekly consultations to discuss your plans with your consultation.
 
 General requirements stated in [Iteration 1 Scope](Iteration-1-Scope) still holds.
+
+## Restriction on Program Design Abstraction
+
+You are *not allowed* to pre-compute the program design abstractions Next*, Affect and Affect* during parsing time, i.e. these relationship must be calculated *on the fly* during query evaluation. 
+
+Note that you can cache computed results during the evaluation of a *single query*, i.e. calculated result can be used *between clauses* of the same query. The cache(s) should be *cleared after each query*.
+
 
 # Source Processor
 
@@ -27,9 +34,6 @@ The PKB should also store information on the following design abstractions:
 * `Uses` for statements and procedures
 * `Calls/Calls*`
 * `Next`
-
-<!--TODO: Autotester changes allows for precomputation of N*?-->
-Depending on your architectural design and efficiency considerations, you may also consider storing information on `Next*`.
 
 # Query Processing Subsystem
 
