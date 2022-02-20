@@ -120,7 +120,7 @@ To open the XML file, you would need to:
 
    `python -m http.server 8000`
 
-2. In your preferred browser (e.g. Chrome, Firefox, Edge etc.), type in `localhost: 8000` to access the file directory.
+2. In your preferred browser (e.g. Chrome, Firefox, Edge etc.), type in `localhost:8000` to access the file directory.
 
 3. Open the `.xml` file through the browser.
 
