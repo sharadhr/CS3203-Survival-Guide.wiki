@@ -4,7 +4,7 @@
 
 # Available Script
 
-You may wish (optional, not mandatory) to run a `check-submission.py` to check if your submission adhered to the basic requirements of our guidelines.
+You may wish (optional, not mandatory) to run a submission checker `check-submission.py` to check if your submission adhered to the basic requirements of our guidelines. This Python file is included at the top-level of your team's repository during initial setup.
 
 It will check for existence of certain required items and check of non-existence of certain excluded items.
 
