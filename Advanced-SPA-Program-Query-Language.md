@@ -127,3 +127,5 @@ A syntactically valid query is semantically invalid if it violates rules that ca
 2. `syn-while` must be declared as a synonym of an while-statement (design entity `while`).
 3. `syn-if` must be declared as a synonym of an if-statement (design entity `if`).
 4. For `attrCompare`, the two `ref` comparison must be of the same type (both `NAME`, or both `INTEGER`) <!--TODO: This actually can be captured by the grammar.-->
+5. If `BOOLEAN` is declared as a synonym in a PQL query, this declaration takes *precedence*, i.e. we can no longer get a boolean query result for that PQL query. e.g. 
+    * `stmt BOOLEAN; Select BOOLEAN`  gives the list of statements in the SIMPLE source.
