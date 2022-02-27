@@ -158,9 +158,10 @@ Brackets ( and ) are used for grouping
 ```
 LETTER: A-Z | a-z                - capital or small letter
 DIGIT: 0-9
+NZDIGIT: 1-9                          - non-zero digit
 NAME: LETTER (LETTER | DIGIT)*   - procedure names and variables are strings of
                                    letters, and digits, starting with a letter
-INTEGER: DIGIT+                  - constants are sequences of digits
+INTEGER : 0 | NZDIGIT ( DIGIT )*      - Constants are sequence of digits with no leading zero [Updated: 27th Feb]
 ```
 <!-- TODO: Should we change the rules to:
 NON_ZERO_DIGIT: 1-9
