@@ -8,7 +8,7 @@ You are encouraged to post your comments on MSTeams if you have any questions / 
 
 ### *Update on 27 Feb 2022*:
 
-Tighten the integer lexical rule in both SIMPLE and PQL so that leading zeroes are ruled out. Previously, "No leading zero" is a separate semantic rule.
+Tighten the lexical rule for _INTEGER_ in both SIMPLE and PQL so that leading zeroes are ruled out. Previously, "No leading zero" is a separate semantic rule.
 
 * SIMPLE Concrete Syntax Rule updated [here](Basic-SPA-SIMPLE-Programming-Language#concrete-syntax-grammar-csg)
 * Basic SPA - PQL Grammar Rule updated [here](Basic-SPA-Program-Query-Language#basic-pql-grammar)
