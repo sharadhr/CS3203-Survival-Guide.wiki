@@ -32,10 +32,11 @@ a | b     - a or b
 **Lexical tokens:**
 ```
 LETTER: A-Z | a-z                     - capital or small letter
-DIGIT: 0-9
+DIGIT: 0-9                           
+NZDIGIT: 1-9                          - non-zero digit
 IDENT : LETTER ( LETTER | DIGIT )*
 NAME : LETTER ( LETTER | DIGIT )*
-INTEGER : DIGIT+
+INTEGER : 0 | NZDIGIT ( DIGIT )*      - no leading zero [Updated: 27th Feb]
 
 synonym : IDENT
 stmtRef : synonym | '_' | INTEGER
