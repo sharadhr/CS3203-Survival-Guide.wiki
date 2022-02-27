@@ -6,7 +6,7 @@ You are encouraged to post your comments on MSTeams if you have any questions / 
 
 ## **Update History**
 
-### *Update on 27 Feb 2022*:
+### *Updated on 27 Feb 2022*:
 
 Tighten the lexical rule for _INTEGER_ in both SIMPLE and PQL so that leading zeroes are ruled out. Previously, "No leading zero" is a separate semantic rule.
 
@@ -14,6 +14,6 @@ Tighten the lexical rule for _INTEGER_ in both SIMPLE and PQL so that leading ze
 * Basic SPA - PQL Grammar Rule updated [here](Basic-SPA-Program-Query-Language#basic-pql-grammar)
 * Advanced SPA - PQL Grammar Rule updated [here](Advanced-SPA-Program-Query-Language#advanced-pql-grammar)
 
-### *Update on 1 Feb 2022*:
+### *Updated on 1 Feb 2022*:
 
 In an effort to reduce redundancy and improve readability (i.e. adhering to DRY, SRC principles in the context of wiki :P), content related to Basic SPA requirements and Iteration 1 requirements have been reorganized. There is no change in scope of your project.
