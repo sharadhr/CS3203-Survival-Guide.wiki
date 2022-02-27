@@ -4,6 +4,8 @@ In this Wiki, you will be able to find all the information / resources related t
 
 You are encouraged to post your comments on MSTeams if you have any questions / suggestions / issues with the Wiki (e.g. broken links) on any page.
 
-**Update on 1 Feb 2022**:
+## **Update History**
+
+### *Update on 1 Feb 2022*:
 
 In an effort to reduce redundancy and improve readability (i.e. adhering to DRY, SRC principles in the context of wiki :P), content related to Basic SPA requirements and Iteration 1 requirements have been reorganized. There is no change in scope of your project.
