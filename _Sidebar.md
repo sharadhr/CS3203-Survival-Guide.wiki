@@ -1,5 +1,5 @@
 [**Home**](.)
-* [Update History] (.)
+* [Update History](.)
 
 [**Team Formation**](Team-Formation)
 
