@@ -10,6 +10,7 @@ You are encouraged to post your comments on MSTeams if you have any questions / 
 
 Tighten the integer lexical rule in both SIMPLE and PQL so that leading zeroes are ruled out. Previously, "No leading zero" is a separate semantic rule.
 
+* PQL Grammar Rule updated [here](Advanced-SPA-Program-Query-Language#advanced-pql-grammar)
 
 ### *Update on 1 Feb 2022*:
 
