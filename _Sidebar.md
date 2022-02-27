@@ -1,5 +1,5 @@
 [**Home**](.)
-* [Update History (_last: 27th Feb_)](.)
+* [Update History (_last: 27th Feb_)](wiki#update-history)
 
 [**Team Formation**](Team-Formation)
 
