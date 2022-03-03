@@ -7,6 +7,9 @@ You are encouraged to post your comments on MSTeams if you have any questions / 
 ## **Update History**
 
 ### *Updated on 3 Mar 2022*:
+
+Added more specific [efficiency metrics information](Tools-Autotester-Integration-and-Testing#4-parsing-time-and-memory-usage)
+
 Added more specific [guidelines for oral presentation](Guidelines-Oral-Presentation).
 
 ### *Updated on 27 Feb 2022*:
