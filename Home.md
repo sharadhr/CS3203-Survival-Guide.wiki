@@ -6,6 +6,9 @@ You are encouraged to post your comments on MSTeams if you have any questions / 
 
 ## **Update History**
 
+### *Updated on 3 Mar 2022*:
+Added more specific [guidelines for oral presentation](Guidelines-Oral-Presentation).
+
 ### *Updated on 27 Feb 2022*:
 
 Tighten the lexical rule for _INTEGER_ in both SIMPLE and PQL so that leading zeroes are ruled out. Previously, "No leading zero" is a separate semantic rule. Note that this is for clarity and conciseness. There is no change to existing behavior.

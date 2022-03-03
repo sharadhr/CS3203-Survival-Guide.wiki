@@ -50,6 +50,7 @@
     * [Submission Format Checker](Guidelines-Submission-Format-Checker)
 * [Report Submission Guidelines](Guidelines-Report-Submission)
 * [Code Demonstration Guidelines](Guidelines-Code-Demonstration)
+* [Oral Presentation Guidelines](Guidelines-Oral-Presentation)
 * [Grading Guidelines](Guidelines-Grading)
 
 <!--
