@@ -6,6 +6,10 @@ You are encouraged to post your comments on MSTeams if you have any questions / 
 
 ## **Update History**
 
+### *Updated on 15 Mar 2022*:
+
+Added better navigation to the specific PQL discussion point in the side-bar. No change to any information.
+
 ### *Updated on 3 Mar 2022*:
 
 Added more specific [efficiency metrics information](Tools-Autotester-Integration-and-Testing#4-parsing-time-and-memory-usage).
