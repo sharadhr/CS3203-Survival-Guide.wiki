@@ -28,7 +28,11 @@
 * [Control Flow Graph](Advanced-SPA-Control-Flow-Graph)
 * [Design Abstractions](Advanced-SPA-More-Design-Abstractions)
 * [PQL](Advanced-SPA-Program-Query-Language)
-    * [Discussion](Advanced-SPA-PQL-Discussion)
+    * [Select Clauses](Advanced-SPA-PQL-Discussion#select-clause)
+    * [Such-That Clauses](Advanced-SPA-PQL-Discussion#such-that-clauses)
+    * [Pattern Clauses](Advanced-SPA-PQL-Discussion#pattern-clauses)
+    * [With Clauses](Advanced-SPA-PQL-Discussion#with-clauses)
+    * [Multi Clauses](Advanced-SPA-PQL-Discussion#multi-clause-queries)
     * [Example Queries](Advanced-SPA-Example-Queries)
 * [Format of Results](Advanced-SPA-Format-of-Results)
 
