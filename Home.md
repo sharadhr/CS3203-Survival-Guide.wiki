@@ -8,7 +8,7 @@ You are encouraged to post your comments on MSTeams if you have any questions / 
 
 ### *Updated on 21 Mar 2022*:
 
-Added information about [memory profiler](Tools-Autotester-Integration-and-Testing#4-parsing-time-and-memory-usage) for memory usage monitoring.
+Added information about [memory profiler](Tools-Autotester-Integration-and-Testing#memory-usage) for memory usage monitoring.
 
 ### *Updated on 15 Mar 2022*:
 
