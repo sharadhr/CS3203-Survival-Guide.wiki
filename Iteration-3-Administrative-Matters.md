@@ -23,7 +23,7 @@ Do refer to:
 Iteration 3 accounts for **45%** of the final grade.
 * **20%**: [Correctness](Guidelines-Grading#spa-correctness-grading) based on AutoTester evaluation
 * **5%**: [Efficiency](Guidelines-Grading#spa-efficiency-grading) based on AutoTester evaluation
-* **10%**: Code Review
+* **10%**: [Code Review](Guidelines-Grading#code-review)
     <!-- * Out of which, **10%** will be done via [Code Review](Guidelines-Grading#code-review)-->
 * **10%**: [Report](Guidelines-Grading#report-grading) & Final Presentation
 
