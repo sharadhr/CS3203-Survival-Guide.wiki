@@ -8,7 +8,7 @@ You are encouraged to post your comments on MSTeams if you have any questions / 
 
 ### *Updated on 30 Mar 2022*:
 
-Added suggestions for Iteration 3 report structure [here](Iteration-3-Administrative-Matters#deadlines).
+Added suggestions for Iteration 3 report structure [here](Guidelines-Report-Submission#report-format).
 
 ### *Updated on 21 Mar 2022*:
 
