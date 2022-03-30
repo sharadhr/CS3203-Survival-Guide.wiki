@@ -17,7 +17,7 @@ Each team should submit only **one** copy of the report. For multiple submission
 There is a [Project Report Template](../raw/main/report-template/report-template.docx) that you can follow.
 > Last updated: 9 Feb (Week 5 Wed)
 
-*Format additional suggestion [added on 30th Mar]*
+**Format additional suggestion [added on 30th Mar]**
 * Include a navigable *table of content* after the cover page.
 * Consider moving the Iteration 2 Extension proposal to the back of the report as an Appendix.
 
