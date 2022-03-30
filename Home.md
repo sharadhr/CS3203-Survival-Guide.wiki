@@ -6,6 +6,10 @@ You are encouraged to post your comments on MSTeams if you have any questions / 
 
 ## **Update History**
 
+### *Updated on 30 Mar 2022*:
+
+Added suggestions for Iteration 3 report structure [here](Iteration-3-Administrative-Matters#deadlines).
+
 ### *Updated on 21 Mar 2022*:
 
 Added information about [memory profiler](Tools-Autotester-Integration-and-Testing#memory-usage) for memory usage monitoring.
