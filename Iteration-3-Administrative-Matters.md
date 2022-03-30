@@ -10,6 +10,8 @@ Code Submission Deadline: **11 Apr (Week 13 Mon), 2pm**
 Report Submission Deadline: **11 Apr (Week 13 Mon), 2pm**
 * Penalty for late submission within 24 hours: **10% of the maximum score (i.e. 4.5% of your module grade)**
 * Submission after **12 Apr (Week 13 Tue), 2pm** will not be accepted, and no marks will be awarded.
+* [Suggestion, added on 30th Mar] Please include a navigable *table of content* after the cover page.
+* [Suggestion, added on 30th Mar] Consider moving the Iteration 2 Extension proposal to the back of the report as an Appendix.
 
 Final Presentation: **Week 13**, to be scheduled with your module coordinators.
 
