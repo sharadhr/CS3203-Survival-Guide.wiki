@@ -6,6 +6,10 @@ You are encouraged to post your comments on MSTeams if you have any questions / 
 
 ## **Update History**
 
+### *Updated on 6 Apr 2022*:
+
+Relaxed the test case organization folder structure (subfolder is ok!) [here](Guidelines-Code-Submission#code-submission-guidelines).
+
 ### *Updated on 30 Mar 2022*:
 
 Added suggestions for Iteration 3 report structure [here](Guidelines-Report-Submission#report-format).
