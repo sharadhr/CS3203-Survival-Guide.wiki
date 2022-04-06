@@ -22,7 +22,8 @@ In your repository, ensure that you have the following folders / files:
         - You can further organize the test cases with subfolders. Consider adding a short readme at the top folder to describe your test folder organization.
         - Label your test cases clearly, preferably including the test description as part of the name, e.g. `<TEST-DESCRIPTION>_queries.txt`.
         
-        ~~ - All your system test cases for at least **THREE** SIMPLE program. For each SIMPLE program, the test cases should cover features implemented in the iteration. Each test case should be a pair of files: ~~
+        ~~ - All your system test cases for at least **THREE** SIMPLE program. For each SIMPLE program, the test cases should cover features ~~ 
+        ~~ implemented  in the iteration. Each test case should be a pair of files: ~~
 
             - `<TEST-DESCRIPTION>_source.txt`, the SIMPLE program
             - `<TEST-DESCRIPTION>_queries.txt`, its corresponding query file
